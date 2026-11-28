@@ -58,7 +58,7 @@
    "needs_excerpt": null,
    "judge": {
     "verdict": "manual",
-    "why": "Requires printed notes and summary brought to class for in-person peer check; physical artifact."
+    "why": "On-paper printed notes+summary brought to class for in-class peer check; physical artifact."
    },
    "optional_ec": false,
    "surface": true,
@@ -444,5 +444,5 @@
   "final_score": 65.0,
   "final_grade": "D"
  },
- "built_at": "2026-11-28T22:58:48.715099+00:00"
+ "built_at": "2026-11-28T23:45:44.896184+00:00"
 }
