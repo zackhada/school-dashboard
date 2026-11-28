@@ -169,6 +169,6 @@
   }
  ],
  "ledger_gaps": [],
- "testing_center_error": "testing-center-no-chrome (could not reach a headless DevTools port)",
+ "testing_center_error": "login failed",
  "exam_windows_source": "registry"
 }
