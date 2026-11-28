@@ -58,6 +58,12 @@ jobs:
         continue-on-error: true
         env:
           CANVAS_TOKEN: ${{ secrets.CANVAS_TOKEN }}
+          # The Testing Center read is a CAS login on the shared profile; it
+          # needs the same credentials the class runners use. Without them the
+          # audit printed testing-center-not-available-here every day and the
+          # "never miss an exam" net was effectively off (2026-11-28).
+          BYU_NETID: ${{ secrets.BYU_NETID }}
+          BYU_PASSWORD: ${{ secrets.BYU_PASSWORD }}
         run: |
           # Built 2026-10-25 after the STRAT 392 midterm (150 pts, Testing
           # Center) was never sat because no Canvas row existed for it.

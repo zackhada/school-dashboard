@@ -24,7 +24,9 @@ import datetime
 import json
 import os
 import re
+import subprocess
 import sys
+import time
 import urllib.request
 
 try:
@@ -219,9 +221,77 @@ def _dashboard_pair(x, row):
     return True
 
 
+def _repo_parents():
+    """Folders that may hold the sibling repos, in priority order.
+
+    The Mac keeps the school folder on the Desktop; the self-hosted runner
+    keeps every repo under ~/school-repos. Hardcoding only the Desktop path
+    left the Testing Center read dead on the runner (2026-11-28: audit.json
+    carried testing-center-not-available-here every day), which silently
+    disabled the net built after the missed STRAT 392 midterm.
+    """
+    out = []
+    for p in (os.path.dirname(ROOT), os.path.join(HOME, "school-repos"), AGENT):
+        if p and p not in out and os.path.isdir(p):
+            out.append(p)
+    return out
+
+
+def _healer_scripts():
+    for parent in _repo_parents():
+        d = os.path.join(parent, "school-healer", "scripts")
+        if os.path.isfile(os.path.join(d, "testing_center.py")):
+            return d
+    return None
+
+
+def _ensure_browser():
+    """Attach (or start) the canonical headless Chrome before a CDP read.
+
+    Only ever uses ensure_browser.sh, which is idempotent, headless, and
+    refuses to put a second Chrome on the shared SSO profile.
+    """
+    port = os.environ.get("CDP_PORT") or "9222"
+    try:
+        urllib.request.urlopen("http://127.0.0.1:%s/json/version" % port,
+                               timeout=3).read()
+        return True
+    except Exception:
+        pass
+    for parent in _repo_parents():
+        for repo in sorted(os.listdir(parent)):
+            sh = os.path.join(parent, repo, "scripts", "ensure_browser.sh")
+            if not os.path.isfile(sh):
+                continue
+            try:
+                subprocess.run(["bash", sh], timeout=90,
+                               stdout=subprocess.DEVNULL,
+                               stderr=subprocess.DEVNULL)
+            except Exception:
+                continue
+            for _ in range(20):
+                try:
+                    urllib.request.urlopen(
+                        "http://127.0.0.1:%s/json/version" % port,
+                        timeout=3).read()
+                    return True
+                except Exception:
+                    time.sleep(1)
+            return False
+    return False
+
+
 def testing_center(term="20265"):
     try:
-        sys.path.insert(0, os.path.join(AGENT, "school-healer", "scripts"))
+        d = _healer_scripts()
+        if not d:
+            return {"error": "testing-center-helper-missing (no "
+                             "school-healer/scripts/testing_center.py next to "
+                             "this repo)"}
+        if not _ensure_browser():
+            return {"error": "testing-center-no-chrome (could not reach a "
+                             "headless DevTools port)"}
+        sys.path.insert(0, d)
         import testing_center as tc  # noqa: E402
         return asyncio.run(tc.gather(term, tc.COURSES))
     except ModuleNotFoundError as e:
