@@ -524,12 +524,12 @@
     "lock_at": null,
     "deadline": "2026-12-01T06:59:59Z",
     "points": 20.0,
-    "status": "unsubmitted",
-    "score": null,
-    "grade": null,
+    "status": "graded",
+    "score": 13.8,
+    "grade": "13.8",
     "missing": false,
-    "submitted_at": null,
-    "submission_type": null,
+    "submitted_at": "2026-11-28T04:09:56Z",
+    "submission_type": "external_tool",
     "my_submission": "",
     "comments": []
    },
@@ -628,10 +628,10 @@
  "needs_unassigned": false,
  "course_id": 38674,
  "overall": {
-  "current_score": 91.08,
+  "current_score": 90.29,
   "current_grade": "A-",
-  "final_score": 52.75,
+  "final_score": 54.17,
   "final_grade": "E"
  },
- "built_at": "2026-11-28T19:43:50.742339+00:00"
+ "built_at": "2026-11-28T19:52:05.435850+00:00"
 }

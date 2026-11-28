@@ -226,7 +226,7 @@
    "score": null,
    "grade": null,
    "missing": false,
-   "submitted_at": "2026-11-16T18:38:48Z",
+   "submitted_at": "2026-11-22T02:54:33Z",
    "submission_type": "online_upload",
    "my_submission": "",
    "comments": []
@@ -238,12 +238,12 @@
    "lock_at": "2026-11-25T06:59:59Z",
    "deadline": "2026-11-25T06:59:59Z",
    "points": 20.0,
-   "status": "unsubmitted",
-   "score": null,
-   "grade": null,
+   "status": "pending_review",
+   "score": 0.0,
+   "grade": "0",
    "missing": false,
-   "submitted_at": null,
-   "submission_type": null,
+   "submitted_at": "2026-11-23T01:59:47Z",
+   "submission_type": "online_quiz",
    "my_submission": "",
    "comments": []
   }

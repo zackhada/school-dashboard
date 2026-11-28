@@ -169,6 +169,6 @@
   }
  ],
  "ledger_gaps": [],
- "testing_center_error": "URLError: <urlopen error [Errno 61] Connection refused>",
+ "testing_center_error": "testing-center-no-chrome (could not reach a headless DevTools port)",
  "exam_windows_source": "registry"
 }
