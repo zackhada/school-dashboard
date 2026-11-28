@@ -245,38 +245,70 @@ def _healer_scripts():
     return None
 
 
-def _ensure_browser():
-    """Attach (or start) the canonical headless Chrome before a CDP read.
+PROFILE = (os.environ.get("CHROME_PROFILE_DIR")
+           or os.path.expanduser("~/.cache/chrome-devtools-mcp/chrome-profile"))
 
-    Only ever uses ensure_browser.sh, which is idempotent, headless, and
-    refuses to put a second Chrome on the shared SSO profile.
-    """
-    port = os.environ.get("CDP_PORT") or "9222"
+
+def _port_alive(port):
+    if not port:
+        return False
     try:
         urllib.request.urlopen("http://127.0.0.1:%s/json/version" % port,
                                timeout=3).read()
         return True
     except Exception:
-        pass
+        return False
+
+
+def _profile_port():
+    """The debug port a running Chrome on the shared SSO profile chose."""
+    try:
+        with open(os.path.join(PROFILE, "DevToolsActivePort")) as f:
+            return f.read().split()[0].strip()
+    except Exception:
+        return None
+
+
+def _ensure_browser():
+    """Attach (or start) a headless Chrome before a CDP read.
+
+    Only ever uses ensure_browser.sh, which is idempotent, headless, and
+    refuses to put a second Chrome on the shared SSO profile. If a Chrome is
+    already on that profile under a different debug port (the runners use
+    9240-9246), its DevToolsActivePort file is used instead of fighting it.
+    """
+    port = os.environ.get("CDP_PORT") or "9222"
+    if _port_alive(port):
+        return True
+    pp = _profile_port()
+    if _port_alive(pp):
+        os.environ["CDP_PORT"] = pp
+        return True
     for parent in _repo_parents():
-        for repo in sorted(os.listdir(parent)):
+        try:
+            entries = sorted(os.listdir(parent))
+        except OSError:
+            continue
+        for repo in entries:
             sh = os.path.join(parent, repo, "scripts", "ensure_browser.sh")
             if not os.path.isfile(sh):
                 continue
             try:
-                subprocess.run(["bash", sh], timeout=90,
+                subprocess.run(["bash", sh], timeout=120,
                                stdout=subprocess.DEVNULL,
                                stderr=subprocess.DEVNULL)
             except Exception:
                 continue
-            for _ in range(20):
-                try:
-                    urllib.request.urlopen(
-                        "http://127.0.0.1:%s/json/version" % port,
-                        timeout=3).read()
+            # Chrome needs 10-20s to open DevTools on a loaded host; give it
+            # 45s so a busy morning is not read as "no browser".
+            for _ in range(45):
+                if _port_alive(port):
                     return True
-                except Exception:
-                    time.sleep(1)
+                time.sleep(1)
+            pp = _profile_port()
+            if _port_alive(pp):
+                os.environ["CDP_PORT"] = pp
+                return True
             return False
     return False
 
