@@ -452,7 +452,11 @@ Promise.all(REPOS.map(function(pair){
     if (!h) return;
     var hb = h.heartbeat || {};
     var age = (hb.age_hours === undefined || hb.age_hours === null) ? null : hb.age_hours;
-    var asleep = (age !== null && age > 1);
+    // The runner Mac sleeps 22:00-10:00 MT on purpose (Zack, 2026-11-10). A
+    // stale heartbeat inside that window is expected, not an incident, and the
+    // 05:20 MT hosted refresh used to paint the banner red every morning.
+    var quietAsleep = !!hb.expected_asleep;
+    var asleep = (age !== null && age > 1 && !quietAsleep);
     var offline = (h.offline_repos || []).length;
     var unverified = (h.runners_online === null || h.runners_online === undefined)
                      && (h.unverified_repos || []).length;
@@ -462,6 +466,7 @@ Promise.all(REPOS.map(function(pair){
                          : (h.runners_online || 0) + ' of ' + (h.runners_checked || 0) + ' runners online');
     if (offline) bits.push(offline + ' repos with no online runner');
     if (asleep) bits.push('spare Mac silent for ' + Math.round(age) + ' hours');
+    if (quietAsleep) bits.push('quiet hours until 10am, Mac asleep by design');
     if (hb.free_gb) bits.push('free disk ' + hb.free_gb + ' GB');
     if (hb.bridge === false) bits.push('SMS bridge down');
     var hl = h.healer || {};
@@ -472,7 +477,8 @@ Promise.all(REPOS.map(function(pair){
     if (st.age_hours !== undefined && st.age_hours !== null && st.age_hours >= 16) bits.push('self-test silent for ' + Math.round(st.age_hours) + 'h');
     var stale = (h.stale_repos || []);
     var msg = ok ? 'Automation healthy'
-                 : (asleep ? 'Waiting for the spare Mac to wake' : 'Automation needs a look');
+                 : (quietAsleep ? 'Quiet hours, spare Mac asleep as expected'
+                 : (asleep ? 'Waiting for the spare Mac to wake' : 'Automation needs a look'));
     var html = '<div class="health ' + (ok ? 'ok' : 'bad') + '"><b>' + esc(msg) + '</b> ' +
                esc(bits.join(' \u00b7 ')) + '</div>';
     if (!ok && asleep) {

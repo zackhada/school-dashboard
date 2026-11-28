@@ -28,6 +28,36 @@ TOKEN = (os.environ.get("DISPATCH_TOKEN") or os.environ.get("GH_SYNC_TOKEN")
          or os.environ.get("GITHUB_TOKEN") or "")
 OWNER = "zackhada"
 
+# The runner Mac is deliberately silent 22:00-10:00 MT (Zack, 2026-11-10), and
+# it may genuinely sleep in that window. A heartbeat older than an hour at
+# 05:20 MT is therefore EXPECTED, not an outage. Without this, every morning
+# hosted refresh published healthy:false against a sleeping-but-fine Mac
+# (observed 2026-11-28: 3h-old heartbeat, 9/9 runners, self-test green).
+QUIET_START_HOUR = 22
+QUIET_END_HOUR = 10
+QUIET_STALE_HOURS = 13
+
+
+def _mountain_now():
+    try:
+        from zoneinfo import ZoneInfo
+        return datetime.datetime.now(ZoneInfo("America/Denver"))
+    except Exception:
+        # Zoneinfo missing or no tzdata: MST is UTC-7 in this window.
+        return datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=-7)))
+
+
+def in_quiet_hours(when=None):
+    h = (when or _mountain_now()).hour
+    return h >= QUIET_START_HOUR or h < QUIET_END_HOUR
+
+
+def expected_asleep(hb_age, quiet):
+    """True when a stale heartbeat is explained by the quiet window."""
+    return bool(quiet and hb_age is not None
+                and 1 <= hb_age < QUIET_STALE_HOURS)
+
+
 REPOS = ["econ110-automation", "fin201-automation", "hrm391-automation",
          "is515-automation", "pse390-automation", "rel-c-333-automation",
          "strat392-automation", "school-healer", "school-dashboard"]
@@ -200,6 +230,15 @@ def main():
     healer_ok = selftest_ok and (healer["consecutive_failures"] < 2
                  and not (healer["fallback_calls"] or 0))
 
+    # A stale heartbeat inside quiet hours proves the Mac is asleep exactly as
+    # designed, not that the fleet broke. Say so explicitly so the banner can
+    # render "quiet hours" instead of "needs a look".
+    hb_age = heartbeat.get("age_hours")
+    quiet = in_quiet_hours()
+    asleep_ok = expected_asleep(hb_age, quiet)
+    heartbeat["quiet_hours"] = quiet
+    heartbeat["expected_asleep"] = asleep_ok
+
     out = {
         "generated": now.strftime("%Y-%m-%dT%H:%MZ"),
         "healer": healer,
@@ -214,8 +253,7 @@ def main():
         "heartbeat": heartbeat,
         "errors": errors,
         "healthy": bool(not offline and not stale and healer_ok
-                        and (heartbeat.get("age_hours") is None
-                             or heartbeat.get("age_hours", 99) < 1)),
+                        and (hb_age is None or hb_age < 1 or asleep_ok)),
     }
     if online_total == 0 and not heartbeat:
         print("health: every runner reads offline AND no heartbeat was readable. "
