@@ -1266,9 +1266,9 @@
   },
   {
    "key": "FINAL_ASSIGNMENTS",
-   "status": "pending",
+   "status": "blocked_needs_zack",
    "date": "2026-12-06",
-   "note": "# Canvas 1520978 \"Final Assignments!\" 75pt, due 2026-12-06T06:59:59Z, lock 2026-12-18T06:59:59Z, online_text_entry/url/media/upload; personalized final project, Zack must pull his named row from the \"Final Assignments\" spreadsheet (link in description) and do real-world action; no proctoring signals. Needs Zack input/decision, never fabricate. (judged automatable 2026-11-11: online-submission-path-no-proctoring-evidence)",
+   "note": "# Canvas 1520978 \"Final Assignments!\" 75pt, due 2026-12-06T06:59:59Z, lock 2026-12-18T06:59:59Z, online_text_entry/url/media/upload. Personalized Final Project. Zack's row in the professor's \"Final Assignments\" sheet (read 2026-11-28, docs.google.com/spreadsheets/d/13XU7lkZQ-Vz9IhHa_2dATbfkaNmCW95epu_L8Mj7JRA): \"Build a Data Tool People Actually Use. Identify a reporting or data-workflow problem at a small organization. Build a prototype, demonstrate it to 3 potential users, and iterate based on feedback. Submit: working demo, user feedback, and estimated business value.\" Rubric: 30 initiative/real-world action, 20 execution/deliverables, 10 evidence of results and feedback, 10 ethics, 5 next steps. Automatable parts: the prototype, the demo write-up, the business-value estimate, and the ethics/next-steps sections in Zack's voice. NOT automatable: choosing the real organization, the 3 real users, and the demonstrations, because the rubric scores real-world action and real feedback. Never fabricate users, quotes, screenshots, or results. [manual:needs-zack-real-world-demos-and-real-user-feedback]",
    "title": "Canvas 1520978 \"Final Assignments!\"",
    "grade": {
     "canvas_id": 1520978,
@@ -1287,12 +1287,12 @@
     "comments": []
    },
    "drift": false,
-   "needs_zack": false,
-   "needs_excerpt": null,
+   "needs_zack": true,
+   "needs_excerpt": "Final Assignments (PSE 390, Canvas 1520978, 75 pts, due Sun Dec 6 11:59pm): your personalized challenge from the professor's spreadsheet is \"Build a Data Tool People Actually Use. Identify a reporting or data-workflow problem at a small organization. Build a prototype, demonstrate it to 3 potential users, and iterate based on feedback. Submit: working demo, user feedback, and estimated business value.\" I can build the prototype, the demo write-up, the business value estimate, and the ethics and next-steps sections in your voice. I cannot invent the 3 users or their feedback, and the rubric scores real-world action. Reply with (1) the small org or team to target (a team at Ascent works) and (2) the names of 3 people who would look at a short demo. Then I build the tool and a demo script you can send them, and we fold their real feedback into the submission.",
    "judge": null,
    "optional_ec": false,
-   "surface": false,
-   "actionable": false
+   "surface": true,
+   "actionable": true
   },
   {
    "key": "PARTICIPATION_QUIZ_12_08",
@@ -1392,7 +1392,7 @@
   }
  ],
  "unmatched_canvas": [],
- "needs": null,
+ "needs": "Final Assignments (PSE 390, Canvas 1520978, 75 pts, due Sun Dec 6 11:59pm): your personalized challenge from the professor's spreadsheet is \"Build a Data Tool People Actually Use. Identify a reporting or data-workflow problem at a small organization. Build a prototype, demonstrate it to 3 potential users, and iterate based on feedback. Submit: working demo, user feedback, and estimated business value.\" I can build the prototype, the demo write-up, the business value estimate, and the ethics and next-steps sections in your voice. I cannot invent the 3 users or their feedback, and the rubric scores real-world action. Reply with (1) the small org or team to target (a team at Ascent works) and (2) the names of 3 people who would look at a short demo. Then I build the tool and a demo script you can send them, and we fold their real feedback into the submission.",
  "needs_unassigned": false,
  "course_id": 38958,
  "overall": {
@@ -1401,5 +1401,5 @@
   "final_score": 43.85,
   "final_grade": "E"
  },
- "built_at": "2026-11-28T07:53:00.298677+00:00"
+ "built_at": "2026-11-28T19:43:50.736795+00:00"
 }
