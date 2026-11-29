@@ -302,12 +302,12 @@
    "lock_at": null,
    "deadline": "2026-12-02T06:59:59Z",
    "points": 10.0,
-   "status": "unsubmitted",
-   "score": null,
-   "grade": null,
+   "status": "graded",
+   "score": 10.0,
+   "grade": "10",
    "missing": false,
-   "submitted_at": null,
-   "submission_type": null,
+   "submitted_at": "2026-11-29T02:51:52Z",
+   "submission_type": "basic_lti_launch",
    "my_submission": "",
    "comments": []
   },
@@ -409,10 +409,10 @@
   }
  ],
  "overall": {
-  "current_score": 90.0,
+  "current_score": 90.28,
   "current_grade": "A-",
-  "final_score": 65.63,
-  "final_grade": "D"
+  "final_score": 67.71,
+  "final_grade": "D+"
  },
  "source": "canvas-api"
 }

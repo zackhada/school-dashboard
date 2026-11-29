@@ -554,12 +554,12 @@
     "lock_at": null,
     "deadline": "2026-12-01T06:59:59Z",
     "points": 25.0,
-    "status": "unsubmitted",
+    "status": "submitted",
     "score": null,
     "grade": null,
     "missing": false,
-    "submitted_at": null,
-    "submission_type": null,
+    "submitted_at": "2026-11-29T02:43:13Z",
+    "submission_type": "online_upload",
     "my_submission": "",
     "comments": []
    },
@@ -583,7 +583,7 @@
    "needs_excerpt": null,
    "judge": {
     "verdict": "manual",
-    "why": "In-class presentation to class or TA, sign-up required; student must present in person"
+    "why": "In-class presentation to TA; student must present in person"
    },
    "optional_ec": false,
    "surface": true,
@@ -616,7 +616,7 @@
    "needs_excerpt": null,
    "judge": {
     "verdict": "manual",
-    "why": "Named exam; hard rule makes any exam manual regardless of take-home timing or quiz tool"
+    "why": "Named exam; hard rule makes any exam manual despite take-home format"
    },
    "optional_ec": false,
    "surface": true,
@@ -633,5 +633,5 @@
   "final_score": 54.17,
   "final_grade": "E"
  },
- "built_at": "2026-11-29T20:34:27.018948+00:00"
+ "built_at": "2026-11-29T23:22:31.799538+00:00"
 }
