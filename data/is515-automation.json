@@ -123,9 +123,9 @@
   },
   {
    "key": "IS_PROJECT",
-   "status": "pending",
+   "status": "done",
    "date": "2026-11-30",
-   "note": "# Course Project, Canvas 1452627, 25pts, 5% of grade, due 2026-12-01T06:59:59Z (Nov 30 11:59pm MST)."
+   "note": "# Course Project, Canvas 1452627, 25pts, 5% of grade. Attempt 1 submitted 2026-11-29T02:43:13Z, not late, workflow_state submitted. Workbook IS515_Course_Project_Zack_Hada.xlsx: Instructions cover sheet filled (name, NetID, email, description, 6 concepts), UsageData and Pricing Excel Tables, Dashboard (SUMIFS, INDEX/MATCH, CF, charts), Monthly Summary cross-tabs, Scenario (data validation, PMT, NPV, IRR), Data Notes. Presentation remains Zack's (IS_PROJECT_PRESENT)."
   },
   {
    "key": "IS_PROJECT_PRESENT",
