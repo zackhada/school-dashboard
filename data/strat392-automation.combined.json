@@ -549,10 +549,10 @@
   },
   {
    "key": "PLATFORMS_AS_STRATEGY_READING_QUIZ",
-   "status": "pending",
+   "status": "done",
    "date": "2026-12-01",
-   "note": "# Canvas 1513165, 10pt, Platforms as Strategy Reading Quiz; online New Quizzes (no lockdown/access code), reclassified from blocked_inperson 2026-10-21",
-   "title": "Platforms as Strategy Reading Quiz; online New Quizzes (no lockdown/access code), reclassified from blocked_inperson 2026-10-21",
+   "note": "# Canvas 1513165, 10pt, Platforms as Strategy Reading Quiz; submitted 2026-11-29T02:51:52Z (attempt 1, 5m58s, graded 10/10, on time); read Platforms as Strategy Brief.docx (file 14106404, Session 24 module 429082). Online New Quizzes (no lockdown/access code), reclassified from blocked_inperson 2026-10-21",
+   "title": "Platforms as Strategy Reading Quiz; submitted 2026-11-29T02:51:52Z (attempt 1, 5m58s, graded 10/10, on time); read Platforms as Strategy Brief.docx (file 14106404, Session 24 module 429082). Online New Quizzes (no lockdown/access code), reclassified from blocked_inperson 2026-10-21",
    "grade": {
     "canvas_id": 1513165,
     "name": "Platforms as Strategy \u2014 Reading Quiz",
@@ -711,5 +711,5 @@
   "final_score": 65.63,
   "final_grade": "D"
  },
- "built_at": "2026-11-29T02:44:51.500184+00:00"
+ "built_at": "2026-11-29T02:52:59.800343+00:00"
 }
