@@ -267,16 +267,16 @@
   },
   {
    "key": "FIN_QUIZ_11",
-   "status": "pending",
+   "status": "done",
    "date": "2026-12-02",
-   "note": "# Topic 11 Quiz. closes=2026-12-02T10:00 MT, so the last usable window is Tue Dec 1 evening (quiet hours block 10pm-10am). MyEducator gradebook, read 2026-11-19.",
-   "title": "Topic 11 Quiz. closes=2026-12-02T10:00 MT",
+   "note": "# Topic 11 Quiz. Submitted 2026-11-28 19:22 MST, 10/10 (100%), attempt started 19:09, about 13 min elapsed, open book/notes, no time limit. closes=2026-12-02T10:00 MT.",
+   "title": "Topic 11 Quiz. Submitted 2026-11-28 19:22 MST",
    "grade": {
     "name": "Topic 11 Quiz",
     "due": "2026-12-02T10:00:00",
-    "points": null,
-    "score": null,
-    "status": "not_graded",
+    "points": 10.0,
+    "score": 10.0,
+    "status": "graded",
     "missing": false,
     "submission_type": "myeducator",
     "comments": []
@@ -337,5 +337,5 @@
  "needs_unassigned": false,
  "course_id": null,
  "overall": {},
- "built_at": "2026-11-29T02:23:00.738413+00:00"
+ "built_at": "2026-11-29T02:24:23.444669+00:00"
 }
