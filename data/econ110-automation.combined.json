@@ -1137,10 +1137,10 @@
   },
   {
    "key": "ECON_NEWS_NOV",
-   "status": "pending",
+   "status": "done",
    "date": "2026-12-02",
-   "note": "# Nov News Analysis",
-   "title": "Nov News Analysis",
+   "note": "# Nov News Analysis: news_nov_analysis.pdf submitted Nov 29 7:46pm MST (PCE 3.8% + Q3 GDP 4.3%, AD-AS + monetary policy)",
+   "title": "Nov News Analysis: news_nov_analysis.pdf submitted Nov 29 MST",
    "grade": {
     "name": "Nov News Analysis Participation",
     "due": "2026-12-02T23:00:00",
@@ -1363,5 +1363,5 @@
   "current_score": 68.71,
   "source": "learning-suite-points"
  },
- "built_at": "2026-11-30T02:47:25.659415+00:00"
+ "built_at": "2026-11-30T02:48:00.506048+00:00"
 }
