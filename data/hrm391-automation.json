@@ -96,6 +96,18 @@
    "status": "done",
    "date": "2026-11-25",
    "note": "# Canvas 1525925 / quiz 667758, 20pt, 9 questions, untimed, due 2026-11-25T06:59:59Z. Submitted 2026-11-23T01:59:47Z, attempt 1, on time (late=false), state pending_review (essay answers graded by hand). Q1 Group 19. Five peers rated: Kate Welton 9/9, Grecia Cirilo 8/8, Oliver Lamprecht 10/10, Samuel Cope 9/9, Caleb Taylor 10/10, each with a short reason grounded in observed facts (Breaking Bread paragraphs, group chat, Nov 15 Cove Point service). Q7-Q9 left as \"No additional group member to evaluate\" (Group 19 has 6 members). No invented specifics. Attempt time 4 min."
+  },
+  {
+   "key": "HRM_391_UNIT_3_EXAM_PART_2_OF_2_REMOTELY",
+   "status": "blocked_inperson",
+   "date": "2026-12-09",
+   "note": "# Canvas 1539537, 50pt, HRM 391 - Unit 3 Exam - Part 2 of 2 (Remotely Proctored) (proctored; drift-added 2026-12-01) [manual:proctored]"
+  },
+  {
+   "key": "UNIT_3_OBSERVATION_NOTEBOOK_DEFAULT_ORGA",
+   "status": "pending",
+   "date": "2026-12-09",
+   "note": "# Canvas 1537337, 30pt, Unit 3 Observation Notebook/Default Organization Entries (remote; drift-added 2026-12-01)"
   }
  ],
  "source": "progress.txt"
