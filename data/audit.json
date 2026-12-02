@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-01",
+ "generated": "2026-12-02",
  "missed": [],
  "exam_windows": [
   {
@@ -53,13 +53,6 @@
  ],
  "missing_from_ledger": [],
  "date_drift": [
-  {
-   "course": "HRM 391",
-   "assignment": "Unit 3 Observation Notebook/Default Organization Entries",
-   "canvas_due": "2026-12-08",
-   "ledger_date": "2026-09-09",
-   "ledger_key": "CHOOSE_DEFAULT_ORG"
-  },
   {
    "course": "PSE 390",
    "assignment": "Final Assignments! ",
@@ -136,18 +129,6 @@
  "closing_soon": [
   {
    "course": "PSE 390",
-   "assignment": "Participation Quiz 12.01",
-   "due": "2026-12-01",
-   "points": 3.0,
-   "canvas_id": 1511345,
-   "deadline_kind": "due",
-   "owner": "zack",
-   "covered": true,
-   "ledger_key": "PARTICIPATION_QUIZ_12_01",
-   "ledger_status": "blocked_inperson"
-  },
-  {
-   "course": "PSE 390",
    "assignment": "Participation Quiz 12.03",
    "due": "2026-12-03",
    "points": 3.0,
@@ -159,16 +140,16 @@
    "ledger_status": "blocked_inperson"
   },
   {
-   "course": "REL C 333",
-   "assignment": "12/1 - Attendance Check",
-   "due": "2026-12-01",
+   "course": "PSE 390",
+   "assignment": "Ethics and Public Quiz - Week 13",
+   "due": "2026-12-05",
    "points": 10.0,
-   "canvas_id": 1466185,
+   "canvas_id": 1495470,
    "deadline_kind": "due",
-   "owner": "zack",
+   "owner": "agent",
    "covered": true,
-   "ledger_key": "12_1_ATTENDANCE_CHECK",
-   "ledger_status": "blocked_inperson"
+   "ledger_key": "WEEKLY_QUIZ_WK13",
+   "ledger_status": "pending"
   },
   {
    "course": "REL C 333",
@@ -181,13 +162,106 @@
    "covered": true,
    "ledger_key": "12_3_ATTENDANCE_CHECK",
    "ledger_status": "blocked_inperson"
+  },
+  {
+   "course": "REL-C-333",
+   "assignment": "Canvas 1532494, 0pt extra credit, two-page conference theme analysis, online_upload, due 2",
+   "due": "2026-12-03",
+   "points": null,
+   "deadline_kind": "ledger close 23:59",
+   "owner": "agent",
+   "covered": true,
+   "ledger_key": "EXTRA_CREDIT_CONFERENCE_THEMES",
+   "ledger_status": "pending",
+   "source": "ledger",
+   "level": "DISPATCH",
+   "note": ""
+  },
+  {
+   "course": "ECON110",
+   "assignment": "NE Quiz #12 5pt",
+   "due": "2026-12-04",
+   "points": null,
+   "deadline_kind": "ledger close 23:59",
+   "owner": "agent",
+   "covered": true,
+   "ledger_key": "ECON_NEQ_12",
+   "ledger_status": "pending",
+   "source": "ledger",
+   "level": "WATCH",
+   "note": ""
+  },
+  {
+   "course": "ECON110",
+   "assignment": "NE Quiz #13 5pt",
+   "due": "2026-12-04",
+   "points": null,
+   "deadline_kind": "ledger close 23:59",
+   "owner": "agent",
+   "covered": true,
+   "ledger_key": "ECON_NEQ_13",
+   "ledger_status": "pending",
+   "source": "ledger",
+   "level": "WATCH",
+   "note": ""
+  },
+  {
+   "course": "ECON110",
+   "assignment": "Mankiw Bonus #11",
+   "due": "2026-12-04",
+   "points": null,
+   "deadline_kind": "ledger close 23:59",
+   "owner": "agent",
+   "covered": true,
+   "ledger_key": "ECON_MANKIW_11",
+   "ledger_status": "pending",
+   "source": "ledger",
+   "level": "WATCH",
+   "note": ""
   }
  ],
  "ledger_gaps": [],
  "testing_center_error": "testing-center-helper-missing (no school-healer/scripts/testing_center.py next to this repo)",
  "exam_windows_source": "registry",
  "ledger_deadlines": {
-  "generated": "2026-11-30T19:11:46.070717-07:00",
-  "items": []
+  "generated": "2026-12-02T03:56:49.839563-07:00",
+  "items": [
+   {
+    "repo": "rel-c-333-automation",
+    "key": "EXTRA_CREDIT_CONFERENCE_THEMES",
+    "title": "Canvas 1532494, 0pt extra credit, two-page conference theme analysis, online_upload, due 2",
+    "close": "2026-12-03T23:59-0700",
+    "close_local": "2026-12-03 23:59 MT",
+    "hours": 44.0,
+    "level": "DISPATCH"
+   },
+   {
+    "repo": "econ110-automation",
+    "key": "ECON_NEQ_12",
+    "title": "NE Quiz #12 5pt",
+    "close": "2026-12-04T23:59-0700",
+    "close_local": "2026-12-04 23:59 MT",
+    "hours": 68.0,
+    "level": "WATCH"
+   },
+   {
+    "repo": "econ110-automation",
+    "key": "ECON_NEQ_13",
+    "title": "NE Quiz #13 5pt",
+    "close": "2026-12-04T23:59-0700",
+    "close_local": "2026-12-04 23:59 MT",
+    "hours": 68.0,
+    "level": "WATCH"
+   },
+   {
+    "repo": "econ110-automation",
+    "key": "ECON_MANKIW_11",
+    "title": "Mankiw Bonus #11",
+    "close": "2026-12-04T23:59-0700",
+    "close_local": "2026-12-04 23:59 MT",
+    "hours": 68.0,
+    "level": "WATCH"
+   }
+  ]
  }
 }
