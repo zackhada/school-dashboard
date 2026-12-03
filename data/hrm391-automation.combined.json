@@ -58,7 +58,7 @@
    "needs_excerpt": null,
    "judge": {
     "verdict": "manual",
-    "why": "On-paper artifact: printed notes+summary handed in for in-class peer check"
+    "why": "On-paper; printed notes+summary must be brought to class for in-class peer check."
    },
    "optional_ec": false,
    "surface": true,
@@ -512,7 +512,10 @@
    "drift": false,
    "needs_zack": false,
    "needs_excerpt": null,
-   "judge": null,
+   "judge": {
+    "verdict": "manual",
+    "why": "Requires the student in person."
+   },
    "optional_ec": false,
    "surface": true,
    "actionable": true
@@ -575,5 +578,5 @@
   "final_score": 47.88,
   "final_grade": "E"
  },
- "built_at": "2026-12-03T19:05:59.457640+00:00"
+ "built_at": "2026-12-03T19:40:58.309953+00:00"
 }

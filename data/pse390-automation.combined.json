@@ -475,7 +475,7 @@
    "needs_excerpt": null,
    "judge": {
     "verdict": "manual",
-    "why": "Named participation quiz; participation earned in class, not automatable"
+    "why": "Named participation quiz; participation earned in class, no online path"
    },
    "optional_ec": false,
    "surface": true,
@@ -835,7 +835,7 @@
    "needs_excerpt": null,
    "judge": {
     "verdict": "manual",
-    "why": "Named participation quiz; participation earned in class"
+    "why": "Named participation quiz; participation is earned in class"
    },
    "optional_ec": false,
    "surface": true,
@@ -958,7 +958,7 @@
    "needs_excerpt": null,
    "judge": {
     "verdict": "manual",
-    "why": "Named participation quiz; participation earned in class"
+    "why": "Named participation quiz; participation is earned in class"
    },
    "optional_ec": false,
    "surface": true,
@@ -1021,7 +1021,7 @@
    "needs_excerpt": null,
    "judge": {
     "verdict": "manual",
-    "why": "Named participation quiz; participation earned in class"
+    "why": "Named participation quiz; participation is earned in class"
    },
    "optional_ec": false,
    "surface": true,
@@ -1054,7 +1054,7 @@
    "needs_excerpt": null,
    "judge": {
     "verdict": "manual",
-    "why": "Named participation quiz; participation earned in class"
+    "why": "Named participation quiz; participation is earned in class"
    },
    "optional_ec": false,
    "surface": true,
@@ -1117,7 +1117,7 @@
    "needs_excerpt": null,
    "judge": {
     "verdict": "manual",
-    "why": "Named participation quiz; participation earned in class"
+    "why": "Named participation quiz; participation is earned in class"
    },
    "optional_ec": false,
    "surface": true,
@@ -1178,10 +1178,7 @@
    "drift": false,
    "needs_zack": false,
    "needs_excerpt": null,
-   "judge": {
-    "verdict": "manual",
-    "why": "Named participation quiz; participation earned in class"
-   },
+   "judge": null,
    "optional_ec": false,
    "surface": false,
    "actionable": false
@@ -1213,7 +1210,7 @@
    "needs_excerpt": null,
    "judge": {
     "verdict": "manual",
-    "why": "Named participation quiz; participation earned in class"
+    "why": "Named participation quiz; participation is earned in class"
    },
    "optional_ec": false,
    "surface": true,
@@ -1306,7 +1303,7 @@
    "needs_excerpt": null,
    "judge": {
     "verdict": "manual",
-    "why": "Named participation quiz; participation earned in class"
+    "why": "Named participation quiz; participation is earned in class"
    },
    "optional_ec": false,
    "surface": true,
@@ -1339,7 +1336,7 @@
    "needs_excerpt": null,
    "judge": {
     "verdict": "manual",
-    "why": "Named participation quiz; participation earned in class"
+    "why": "Named participation quiz; participation is earned in class"
    },
    "optional_ec": false,
    "surface": true,
@@ -1386,5 +1383,5 @@
   "final_score": 50.4,
   "final_grade": "E"
  },
- "built_at": "2026-12-03T19:05:59.661743+00:00"
+ "built_at": "2026-12-03T19:40:58.496932+00:00"
 }

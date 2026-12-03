@@ -1381,7 +1381,7 @@
    "needs_excerpt": "In person (remaining):\n- Attendance Checks (10pts each) on 12/1, 12/3, 12/8, 12/10: in-class LTI checks TTh 12:00-12:50pm, Fox, MARB 109.\n- Pre-class study and Padlet sharing (10pts each) are remote and the agent does them.",
    "judge": {
     "verdict": "manual",
-    "why": "Named attendance check; attendance is recorded in the classroom."
+    "why": "Named attendance check; attendance is earned in the classroom"
    },
    "optional_ec": false,
    "surface": true,
@@ -1444,7 +1444,7 @@
    "needs_excerpt": "In person (remaining):\n- Attendance Checks (10pts each) on 12/1, 12/3, 12/8, 12/10: in-class LTI checks TTh 12:00-12:50pm, Fox, MARB 109.\n- Pre-class study and Padlet sharing (10pts each) are remote and the agent does them.",
    "judge": {
     "verdict": "manual",
-    "why": "Named attendance check; attendance is recorded in the classroom."
+    "why": "Named attendance check; attendance is earned in the classroom"
    },
    "optional_ec": false,
    "surface": true,
@@ -1477,7 +1477,7 @@
    "needs_excerpt": "In person (remaining):\n- Attendance Checks (10pts each) on 12/1, 12/3, 12/8, 12/10: in-class LTI checks TTh 12:00-12:50pm, Fox, MARB 109.\n- Pre-class study and Padlet sharing (10pts each) are remote and the agent does them.",
    "judge": {
     "verdict": "manual",
-    "why": "Named attendance check; attendance is recorded in the classroom."
+    "why": "Named attendance check; attendance is earned in the classroom"
    },
    "optional_ec": false,
    "surface": true,
@@ -1576,7 +1576,7 @@
    "needs_excerpt": "In person (remaining):\n- Attendance Checks (10pts each) on 12/1, 12/3, 12/8, 12/10: in-class LTI checks TTh 12:00-12:50pm, Fox, MARB 109.\n- Pre-class study and Padlet sharing (10pts each) are remote and the agent does them.",
    "judge": {
     "verdict": "manual",
-    "why": "Named attendance check; attendance is recorded in the classroom."
+    "why": "Named attendance check; attendance is earned in the classroom"
    },
    "optional_ec": false,
    "surface": true,
@@ -1623,5 +1623,5 @@
   "final_score": 64.92,
   "final_grade": "D"
  },
- "built_at": "2026-12-03T19:05:59.582388+00:00"
+ "built_at": "2026-12-03T19:40:58.423731+00:00"
 }
