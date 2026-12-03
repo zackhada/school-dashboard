@@ -1,9 +1,9 @@
 {
  "repo": "zackhada/econ110-automation",
  "source": "learning-suite",
- "url": "https://learningsuite.byu.edu/.KifO/cid-1YPOkgOMQjjk/student/home/assignments",
+ "url": "https://learningsuite.byu.edu/.JE56/cid-1YPOkgOMQjjk/student/home/assignments",
  "overall": {
-  "current_score": 68.71,
+  "current_score": 68.43,
   "source": "learning-suite-points"
  },
  "rows": [
@@ -361,8 +361,8 @@
    "name": "TA Passoff #10 (Extra Credit)",
    "due": "2026-11-24T23:59:00",
    "points": 2.0,
-   "score": null,
-   "status": "not_graded",
+   "score": 0.0,
+   "status": "graded",
    "missing": false,
    "submission_type": "learning_suite",
    "comments": []
@@ -371,8 +371,8 @@
    "name": "Bonus: Check Answers #10 (Extra Credit)",
    "due": "2026-11-24T23:59:00",
    "points": 2.0,
-   "score": null,
-   "status": "not_graded",
+   "score": 0.0,
+   "status": "graded",
    "missing": false,
    "submission_type": "learning_suite",
    "comments": []
@@ -889,7 +889,7 @@
   },
   {
    "name": "Nov News Analysis Participation",
-   "due": "2026-12-02T23:00:00",
+   "due": "2026-12-01T23:00:00",
    "points": 15.0,
    "score": null,
    "status": "not_graded",

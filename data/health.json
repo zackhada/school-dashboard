@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03T18:08Z",
+ "generated": "2026-12-03T19:05Z",
  "healer": {
   "recent": [
    {
@@ -26,13 +26,13 @@
   "consecutive_failures": 0,
   "fallback_calls": 0,
   "fallback_reason": null,
-  "judge_at": "2026-11-29T23:21:43.976489+00:00"
+  "judge_at": "2026-12-03T19:06:04.965533+00:00"
  },
  "selftest": {
   "ok": true,
   "host": "spare",
   "ts": "2026-12-03T10:03:34-07:00",
-  "age_hours": 1.1,
+  "age_hours": 2.0,
   "problems": [],
   "fixed": []
  },
@@ -40,12 +40,12 @@
  "runners_checked": 9,
  "unverified_repos": [],
  "offline_repos": [],
- "queued_runs": 0,
+ "queued_runs": 1,
  "stale_queued_runs": 0,
  "stale_repos": [],
  "heartbeat": {
   "ts": "2026-12-01T21:58:30-07:00",
-  "age_hours": 37.2,
+  "age_hours": 38.1,
   "free_gb": "16",
   "bridge": true,
   "guard": "up",
