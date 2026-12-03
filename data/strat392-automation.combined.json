@@ -500,10 +500,10 @@
     "lock_at": null,
     "deadline": "2026-11-18T06:59:59Z",
     "points": 60.0,
-    "status": "unsubmitted",
-    "score": null,
-    "grade": null,
-    "missing": true,
+    "status": "graded",
+    "score": 60.0,
+    "grade": "60",
+    "missing": false,
     "submitted_at": null,
     "submission_type": null,
     "my_submission": "",
@@ -706,10 +706,10 @@
  "needs_unassigned": false,
  "course_id": 39131,
  "overall": {
-  "current_score": 90.28,
+  "current_score": 91.67,
   "current_grade": "A-",
-  "final_score": 67.71,
-  "final_grade": "D+"
+  "final_score": 80.21,
+  "final_grade": "B-"
  },
- "built_at": "2026-12-03T15:05:55.931809+00:00"
+ "built_at": "2026-12-03T18:06:11.220833+00:00"
 }

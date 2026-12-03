@@ -749,7 +749,7 @@
    "status": "unsubmitted",
    "score": null,
    "grade": null,
-   "missing": false,
+   "missing": true,
    "submitted_at": null,
    "submission_type": null,
    "my_submission": "",
@@ -765,7 +765,7 @@
    "status": "unsubmitted",
    "score": null,
    "grade": null,
-   "missing": false,
+   "missing": true,
    "submitted_at": null,
    "submission_type": null,
    "my_submission": "",
@@ -872,6 +872,22 @@
      "created": "2026-11-06T17:49:10Z"
     }
    ]
+  },
+  {
+   "canvas_id": 1466692,
+   "name": "Become Project - Part C - Final Examination",
+   "due": "2026-12-18T00:00:00Z",
+   "lock_at": "2026-12-18T00:00:00Z",
+   "deadline": "2026-12-18T00:00:00Z",
+   "points": 100.0,
+   "status": "unsubmitted",
+   "score": null,
+   "grade": null,
+   "missing": false,
+   "submitted_at": null,
+   "submission_type": null,
+   "my_submission": "",
+   "comments": []
   },
   {
    "canvas_id": 1468128,
@@ -1117,8 +1133,8 @@
  "overall": {
   "current_score": 79.85,
   "current_grade": "C+",
-  "final_score": 76.02,
-  "final_grade": "C"
+  "final_score": 64.92,
+  "final_grade": "D"
  },
  "source": "canvas-api"
 }

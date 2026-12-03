@@ -1370,7 +1370,7 @@
     "status": "unsubmitted",
     "score": null,
     "grade": null,
-    "missing": false,
+    "missing": true,
     "submitted_at": null,
     "submission_type": null,
     "my_submission": "",
@@ -1403,7 +1403,7 @@
     "status": "unsubmitted",
     "score": null,
     "grade": null,
-    "missing": false,
+    "missing": true,
     "submitted_at": null,
     "submission_type": null,
     "my_submission": "",
@@ -1588,7 +1588,22 @@
    "date": "2026-12-18",
    "note": "# Canvas 1466692, 100pt, Become Project - Part C - Final Examination (remote; drift-added 2026-12-02)",
    "title": "Become Project - Part C - Final Examination",
-   "grade": null,
+   "grade": {
+    "canvas_id": 1466692,
+    "name": "Become Project - Part C - Final Examination",
+    "due": "2026-12-18T00:00:00Z",
+    "lock_at": "2026-12-18T00:00:00Z",
+    "deadline": "2026-12-18T00:00:00Z",
+    "points": 100.0,
+    "status": "unsubmitted",
+    "score": null,
+    "grade": null,
+    "missing": false,
+    "submitted_at": null,
+    "submission_type": null,
+    "my_submission": "",
+    "comments": []
+   },
    "drift": false,
    "needs_zack": false,
    "needs_excerpt": null,
@@ -1605,8 +1620,8 @@
  "overall": {
   "current_score": 79.85,
   "current_grade": "C+",
-  "final_score": 76.02,
-  "final_grade": "C"
+  "final_score": 64.92,
+  "final_grade": "D"
  },
- "built_at": "2026-12-03T15:05:55.976318+00:00"
+ "built_at": "2026-12-03T18:06:11.321389+00:00"
 }
