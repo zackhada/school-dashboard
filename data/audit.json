@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02",
+ "generated": "2026-12-03",
  "missed": [],
  "exam_windows": [
   {
@@ -81,13 +81,6 @@
    "assignment": "Unit 1 Mid-term Checkpoint",
    "due": "2026-11-11",
    "points": 1.0,
-   "score": null
-  },
-  {
-   "course": "STRAT 392",
-   "assignment": "Market Entry Strategy Assignment ",
-   "due": "2026-11-17",
-   "points": 60.0,
    "score": null
   },
   {
@@ -174,7 +167,7 @@
    "ledger_key": "EXTRA_CREDIT_CONFERENCE_THEMES",
    "ledger_status": "pending",
    "source": "ledger",
-   "level": "DISPATCH",
+   "level": "CRITICAL",
    "note": ""
   },
   {
@@ -188,7 +181,7 @@
    "ledger_key": "ECON_NEQ_12",
    "ledger_status": "pending",
    "source": "ledger",
-   "level": "WATCH",
+   "level": "DISPATCH",
    "note": ""
   },
   {
@@ -202,7 +195,7 @@
    "ledger_key": "ECON_NEQ_13",
    "ledger_status": "pending",
    "source": "ledger",
-   "level": "WATCH",
+   "level": "DISPATCH",
    "note": ""
   },
   {
@@ -216,6 +209,20 @@
    "ledger_key": "ECON_MANKIW_11",
    "ledger_status": "pending",
    "source": "ledger",
+   "level": "DISPATCH",
+   "note": ""
+  },
+  {
+   "course": "PSE390",
+   "assignment": "Canvas 1495470 Ethics and Public Quiz Week 13, online_text_entry/url, due 2026-12-06T06:59",
+   "due": "2026-12-05",
+   "points": null,
+   "deadline_kind": "ledger close 23:59",
+   "owner": "agent",
+   "covered": true,
+   "ledger_key": "WEEKLY_QUIZ_WK13",
+   "ledger_status": "pending",
+   "source": "ledger",
    "level": "WATCH",
    "note": ""
   }
@@ -224,7 +231,7 @@
  "testing_center_error": "testing-center-helper-missing (no school-healer/scripts/testing_center.py next to this repo)",
  "exam_windows_source": "registry",
  "ledger_deadlines": {
-  "generated": "2026-12-02T03:56:49.839563-07:00",
+  "generated": "2026-12-03T08:05:54.079079-07:00",
   "items": [
    {
     "repo": "rel-c-333-automation",
@@ -232,8 +239,8 @@
     "title": "Canvas 1532494, 0pt extra credit, two-page conference theme analysis, online_upload, due 2",
     "close": "2026-12-03T23:59-0700",
     "close_local": "2026-12-03 23:59 MT",
-    "hours": 44.0,
-    "level": "DISPATCH"
+    "hours": 15.9,
+    "level": "CRITICAL"
    },
    {
     "repo": "econ110-automation",
@@ -241,8 +248,8 @@
     "title": "NE Quiz #12 5pt",
     "close": "2026-12-04T23:59-0700",
     "close_local": "2026-12-04 23:59 MT",
-    "hours": 68.0,
-    "level": "WATCH"
+    "hours": 39.9,
+    "level": "DISPATCH"
    },
    {
     "repo": "econ110-automation",
@@ -250,8 +257,8 @@
     "title": "NE Quiz #13 5pt",
     "close": "2026-12-04T23:59-0700",
     "close_local": "2026-12-04 23:59 MT",
-    "hours": 68.0,
-    "level": "WATCH"
+    "hours": 39.9,
+    "level": "DISPATCH"
    },
    {
     "repo": "econ110-automation",
@@ -259,7 +266,16 @@
     "title": "Mankiw Bonus #11",
     "close": "2026-12-04T23:59-0700",
     "close_local": "2026-12-04 23:59 MT",
-    "hours": 68.0,
+    "hours": 39.9,
+    "level": "DISPATCH"
+   },
+   {
+    "repo": "pse390-automation",
+    "key": "WEEKLY_QUIZ_WK13",
+    "title": "Canvas 1495470 Ethics and Public Quiz Week 13, online_text_entry/url, due 2026-12-06T06:59",
+    "close": "2026-12-05T23:59-0700",
+    "close_local": "2026-12-05 23:59 MT",
+    "hours": 63.9,
     "level": "WATCH"
    }
   ]
