@@ -1,10 +1,10 @@
 {
  "fallback_calls": 0,
  "fallback_reason": null,
- "generated_at": "2026-11-29T23:21:43.976489+00:00",
+ "generated_at": "2026-12-03T19:06:04.965533+00:00",
  "model": "opencode-go/deepseek-v4.1-flash",
  "models_used": {
-  "opencode-go/deepseek-v4.1-flash": 8
+  "opencode-go/deepseek-v4.1-flash": 7
  },
  "repos": {
   "econ110-automation": {
@@ -13,11 +13,11 @@
    "verdicts": {
     "ECON_FINAL": {
      "verdict": "manual",
-     "why": "Final exam in Testing Center, requires student in person"
+     "why": "Testing Center final exam, requires student in person."
     },
     "ECON_MEET_TA": {
      "verdict": "manual",
-     "why": "In-person TA lab in B090 JFSB with no online submission path"
+     "why": "In-person TA lab in B090 JFSB, no online submission path."
     }
    }
   },
@@ -27,85 +27,85 @@
    "verdicts": {
     "FIN_FINAL": {
      "verdict": "manual",
-     "why": "Requires the student in person."
+     "why": "Testing Center exam with fixed Dec 12-17 window; explicitly requires the student in person"
     },
     "FIN_MIDTERM_3": {
      "verdict": "manual",
-     "why": "Requires the student in person."
+     "why": "Testing Center exam with fixed window and late fee; explicitly requires the student in person"
     }
    }
   },
   "hrm391-automation": {
    "detail": null,
-   "judged": 2,
+   "judged": 3,
    "verdicts": {
+    "HRM_391_UNIT_3_EXAM_PART_2_OF_2_REMOTELY": {
+     "verdict": "manual",
+     "why": "Requires the student in person."
+    },
     "HRM_REMAINING_EXAMS_AND_FINAL": {
      "verdict": "manual",
      "why": "Requires the student in person."
     },
     "PROF_PERSPECTIVE_INTERVIEW": {
      "verdict": "manual",
-     "why": "On-paper artifact: printed notes+summary handed in for in-class peer check"
+     "why": "On-paper; printed notes+summary must be brought to class for in-class peer check."
     }
    }
   },
   "is515-automation": {
-   "detail": "no verdict array in model output",
+   "detail": null,
    "judged": 2,
    "verdicts": {
     "IS_EXAM2": {
      "verdict": "manual",
-     "why": "Named exam; hard rule makes any exam manual despite take-home format"
+     "why": "Name is Exam 2; hard rule makes any exam manual despite take-home format and external_tool."
     },
     "IS_PROJECT_PRESENT": {
      "verdict": "manual",
-     "why": "In-class presentation to TA; student must present in person"
+     "why": "In-class course project presentation to TA; student must present in person."
     }
    }
   },
   "pse390-automation": {
    "detail": null,
-   "judged": 10,
+   "judged": 9,
    "verdicts": {
     "PARTICIPATION_QUIZ_10_13_2": {
      "verdict": "manual",
-     "why": "Named participation quiz; participation earned in class, not automatable"
+     "why": "Named participation quiz; participation earned in class, no online path"
     },
     "PARTICIPATION_QUIZ_11_03": {
      "verdict": "manual",
-     "why": "Named participation quiz; participation earned in class"
+     "why": "Named participation quiz; participation is earned in class"
     },
     "PARTICIPATION_QUIZ_11_12": {
      "verdict": "manual",
-     "why": "Named participation quiz; participation earned in class"
+     "why": "Named participation quiz; participation is earned in class"
     },
     "PARTICIPATION_QUIZ_11_17": {
      "verdict": "manual",
-     "why": "Named participation quiz; participation earned in class"
+     "why": "Named participation quiz; participation is earned in class"
     },
     "PARTICIPATION_QUIZ_11_19": {
      "verdict": "manual",
-     "why": "Named participation quiz; participation earned in class"
+     "why": "Named participation quiz; participation is earned in class"
     },
     "PARTICIPATION_QUIZ_11_24": {
      "verdict": "manual",
-     "why": "Named participation quiz; participation earned in class"
-    },
-    "PARTICIPATION_QUIZ_12_01": {
-     "verdict": "manual",
-     "why": "Named participation quiz; participation earned in class"
+     "why": "Named participation quiz; participation is earned in class"
     },
     "PARTICIPATION_QUIZ_12_03": {
      "verdict": "manual",
-     "why": "Named participation quiz; participation earned in class"
+     "why": "Named participation quiz; participation is earned in class"
     },
     "PARTICIPATION_QUIZ_12_08": {
      "verdict": "manual",
-     "why": "Named participation quiz; participation earned in class"
+     "why": "Named participation quiz; participation is earned in class"
     },
     "PARTICIPATION_QUIZ_12_10": {
      "verdict": "manual",
-     "why": "Named participation quiz; participation earned in class"
+     "why": "Named participation quiz; participation is earned in class"
     }
    }
   },
@@ -115,19 +115,19 @@
    "verdicts": {
     "12_10_ATTENDANCE_CHECK": {
      "verdict": "manual",
-     "why": "Named attendance check; attendance is recorded in the classroom."
+     "why": "Named attendance check; attendance is earned in the classroom"
     },
     "12_1_ATTENDANCE_CHECK": {
      "verdict": "manual",
-     "why": "Named attendance check; attendance is recorded in the classroom."
+     "why": "Named attendance check; attendance is earned in the classroom"
     },
     "12_3_ATTENDANCE_CHECK": {
      "verdict": "manual",
-     "why": "Named attendance check; attendance is recorded in the classroom."
+     "why": "Named attendance check; attendance is earned in the classroom"
     },
     "12_8_ATTENDANCE_CHECK": {
      "verdict": "manual",
-     "why": "Named attendance check; attendance is recorded in the classroom."
+     "why": "Named attendance check; attendance is earned in the classroom"
     }
    }
   },
@@ -137,11 +137,11 @@
    "verdicts": {
     "SESSION1_WHAT_IS_STRATEGY": {
      "verdict": "manual",
-     "why": "No online submission; deliverable was bringing examples to the Sep 8 in-person class."
+     "why": "submission_types=none; deliverable was bringing examples to class, no online submission path"
     },
     "STRAT_FINAL_EXAM": {
      "verdict": "manual",
-     "why": "Requires the student in person."
+     "why": "In-person cumulative final exam scheduled per university finals schedule, not posted online"
     }
    }
   }
