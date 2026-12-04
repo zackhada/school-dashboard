@@ -1,35 +1,18 @@
 {
  "dispatches": {
-  "rel-c-333-automation/EXTRA_CREDIT_CONFERENCE_THEMES": "2026-12-03T08:05:54.079079-07:00"
+  "rel-c-333-automation/EXTRA_CREDIT_CONFERENCE_THEMES": "2026-12-03T08:05:54.079079-07:00",
+  "econ110-automation/ECON_NEQ_13": "2026-12-04T06:27:12.756746-07:00"
  },
- "generated": "2026-12-03T08:05:54.079079-07:00",
+ "generated": "2026-12-04T06:27:12.756746-07:00",
  "items": [
-  {
-   "repo": "rel-c-333-automation",
-   "key": "EXTRA_CREDIT_CONFERENCE_THEMES",
-   "title": "Canvas 1532494, 0pt extra credit, two-page conference theme analysis, online_upload, due 2",
-   "close": "2026-12-03T23:59-0700",
-   "close_local": "2026-12-03 23:59 MT",
-   "hours": 15.9,
-   "level": "CRITICAL"
-  },
-  {
-   "repo": "econ110-automation",
-   "key": "ECON_NEQ_12",
-   "title": "NE Quiz #12 5pt",
-   "close": "2026-12-04T23:59-0700",
-   "close_local": "2026-12-04 23:59 MT",
-   "hours": 39.9,
-   "level": "DISPATCH"
-  },
   {
    "repo": "econ110-automation",
    "key": "ECON_NEQ_13",
    "title": "NE Quiz #13 5pt",
    "close": "2026-12-04T23:59-0700",
    "close_local": "2026-12-04 23:59 MT",
-   "hours": 39.9,
-   "level": "DISPATCH"
+   "hours": 17.5,
+   "level": "CRITICAL"
   },
   {
    "repo": "econ110-automation",
@@ -37,17 +20,8 @@
    "title": "Mankiw Bonus #11",
    "close": "2026-12-04T23:59-0700",
    "close_local": "2026-12-04 23:59 MT",
-   "hours": 39.9,
-   "level": "DISPATCH"
-  },
-  {
-   "repo": "pse390-automation",
-   "key": "WEEKLY_QUIZ_WK13",
-   "title": "Canvas 1495470 Ethics and Public Quiz Week 13, online_text_entry/url, due 2026-12-06T06:59",
-   "close": "2026-12-05T23:59-0700",
-   "close_local": "2026-12-05 23:59 MT",
-   "hours": 63.9,
-   "level": "WATCH"
+   "hours": 17.5,
+   "level": "CRITICAL"
   }
  ]
 }
