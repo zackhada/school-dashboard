@@ -583,7 +583,7 @@
    "needs_excerpt": null,
    "judge": {
     "verdict": "manual",
-    "why": "In-class course project presentation to TA; student must present in person."
+    "why": "In-class presentation with sign-up; student must present in person."
    },
    "optional_ec": false,
    "surface": true,
@@ -616,7 +616,7 @@
    "needs_excerpt": null,
    "judge": {
     "verdict": "manual",
-    "why": "Name is Exam 2; hard rule makes any exam manual despite take-home format and external_tool."
+    "why": "Named 'Exam 2'; hard rule makes any exam item manual despite take-home tool."
    },
    "optional_ec": false,
    "surface": true,
@@ -633,5 +633,5 @@
   "final_score": 54.17,
   "final_grade": "E"
  },
- "built_at": "2026-12-03T19:40:58.508143+00:00"
+ "built_at": "2026-12-04T02:02:32.456625+00:00"
 }

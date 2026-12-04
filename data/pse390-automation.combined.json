@@ -475,7 +475,7 @@
    "needs_excerpt": null,
    "judge": {
     "verdict": "manual",
-    "why": "Named participation quiz; participation earned in class, no online path"
+    "why": "Named participation quiz; participation earned in class, item deleted upstream 404"
    },
    "optional_ec": false,
    "surface": true,
@@ -1383,5 +1383,5 @@
   "final_score": 50.4,
   "final_grade": "E"
  },
- "built_at": "2026-12-03T19:40:58.496932+00:00"
+ "built_at": "2026-12-04T02:02:32.444204+00:00"
 }
