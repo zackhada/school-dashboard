@@ -315,7 +315,7 @@
   },
   {
    "key": "EXTRA_CREDIT_CONFERENCE_THEMES",
-   "status": "pending",
+   "status": "done",
    "date": "2026-12-03",
    "note": "# Canvas 1532494, 0pt extra credit, two-page conference theme analysis, online_upload, due 2026-12-04T06:59:59Z (drift-added 2026-11-28)"
   },
@@ -327,9 +327,9 @@
   },
   {
    "key": "BECOME_PROJECT_PART_C_FINAL_EXAMINATION",
-   "status": "pending",
+   "status": "blocked_inperson",
    "date": "2026-12-18",
-   "note": "# Canvas 1466692, 100pt, Become Project - Part C - Final Examination (remote; drift-added 2026-12-02)"
+   "note": "# Canvas 1466692, 100pt, Become Project - Part C - Final Examination (remote online_upload; drift-added 2026-12-02) [manual:final-exam-content-is-never-automated-per-hard-rule-zack-writes-and-submits]"
   }
  ],
  "source": "progress.txt"
