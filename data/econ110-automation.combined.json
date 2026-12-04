@@ -1161,7 +1161,7 @@
   },
   {
    "key": "ECON_NEQ_12",
-   "status": "pending",
+   "status": "done",
    "date": "2026-12-04",
    "note": "# NE Quiz #12 5pt",
    "title": "NE Quiz #12",
@@ -1363,9 +1363,5 @@
   "current_score": 68.43,
   "source": "learning-suite-points"
  },
-<<<<<<< Updated upstream
- "built_at": "2026-12-04T02:02:32.562043+00:00"
-=======
- "built_at": "2026-12-04T02:02:52.486820+00:00"
->>>>>>> Stashed changes
+ "built_at": "2026-12-04T02:06:20.627232+00:00"
 }
