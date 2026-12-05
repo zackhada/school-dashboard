@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05T07:51Z",
+ "generated": "2026-12-05T20:32Z",
  "healer": {
   "recent": [
    {
@@ -31,8 +31,8 @@
  "selftest": {
   "ok": true,
   "host": "spare",
-  "ts": "2026-12-04T20:58:50-07:00",
-  "age_hours": 3.9,
+  "ts": "2026-12-05T12:13:00-07:00",
+  "age_hours": 1.3,
   "problems": [],
   "fixed": []
  },
@@ -45,11 +45,11 @@
  "stale_repos": [],
  "heartbeat": {
   "ts": "2026-12-01T21:58:30-07:00",
-  "age_hours": 74.9,
+  "age_hours": 87.6,
   "free_gb": "16",
   "bridge": true,
   "guard": "up",
-  "quiet_hours": true,
+  "quiet_hours": false,
   "expected_asleep": false
  },
  "errors": [],
