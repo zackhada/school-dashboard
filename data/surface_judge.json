@@ -1,7 +1,7 @@
 {
  "fallback_calls": 0,
  "fallback_reason": null,
- "generated_at": "2026-12-05T00:12:50.578898+00:00",
+ "generated_at": "2026-12-05T23:29:54.561555+00:00",
  "model": "opencode-go/deepseek-v4.1-flash",
  "models_used": {
   "opencode-go/deepseek-v4.1-flash": 7
@@ -17,7 +17,7 @@
     },
     "ECON_MEET_TA": {
      "verdict": "manual",
-     "why": "In-person TA lab B090 JFSB; no online submission path"
+     "why": "In-person TA lab in B090 JFSB, no online submission path; requires student in the room."
     }
    }
   },
@@ -49,7 +49,7 @@
     },
     "PROF_PERSPECTIVE_INTERVIEW": {
      "verdict": "manual",
-     "why": "On-paper; printed notes+summary must be brought to class for in-class peer check"
+     "why": "Requires printed notes+summary brought to class for in-class peer check; physical artifact"
     }
    }
   },
@@ -59,11 +59,11 @@
    "verdicts": {
     "IS_EXAM2": {
      "verdict": "manual",
-     "why": "Named exam; exam hard rule makes it manual despite take-home external_tool format"
+     "why": "Name is 'Exam 2'; hard rule makes any named exam manual despite take-home external_tool."
     },
     "IS_PROJECT_PRESENT": {
      "verdict": "manual",
-     "why": "In-class presentation to class or TA; student must present in person"
+     "why": "In-class/TA presentation with sign-up; student must present in person."
     }
    }
   },
@@ -73,39 +73,39 @@
    "verdicts": {
     "PARTICIPATION_QUIZ_10_13_2": {
      "verdict": "manual",
-     "why": "Named participation quiz; participation is earned in class, manual per rule"
+     "why": "Named participation quiz; participation earned in class, item deleted upstream remains manual"
     },
     "PARTICIPATION_QUIZ_11_03": {
      "verdict": "manual",
-     "why": "Named participation quiz; participation is earned in class, manual per rule"
+     "why": "Named participation quiz; participation earned in class despite online_quiz tool"
     },
     "PARTICIPATION_QUIZ_11_12": {
      "verdict": "manual",
-     "why": "Named participation quiz; participation is earned in class, manual per rule"
+     "why": "Named participation quiz; participation earned in class despite online_quiz tool"
     },
     "PARTICIPATION_QUIZ_11_17": {
      "verdict": "manual",
-     "why": "Named participation quiz; participation is earned in class, manual per rule"
+     "why": "Named participation quiz; participation earned in class despite online_quiz tool"
     },
     "PARTICIPATION_QUIZ_11_19": {
      "verdict": "manual",
-     "why": "Named participation quiz; participation is earned in class, manual per rule"
+     "why": "Named participation quiz; participation earned in class despite online_quiz tool"
     },
     "PARTICIPATION_QUIZ_11_24": {
      "verdict": "manual",
-     "why": "Named participation quiz; participation is earned in class, manual per rule"
+     "why": "Named participation quiz; participation earned in class; no online submission path"
     },
     "PARTICIPATION_QUIZ_12_03": {
      "verdict": "manual",
-     "why": "Named participation quiz; participation is earned in class, manual per rule"
+     "why": "Named participation quiz; participation earned in class despite online_quiz tool"
     },
     "PARTICIPATION_QUIZ_12_08": {
      "verdict": "manual",
-     "why": "Named participation quiz; participation is earned in class, manual per rule"
+     "why": "Named participation quiz; participation earned in class despite online_quiz tool"
     },
     "PARTICIPATION_QUIZ_12_10": {
      "verdict": "manual",
-     "why": "Named participation quiz; participation is earned in class, manual per rule"
+     "why": "Named participation quiz; participation earned in class despite online_quiz tool"
     }
    }
   },
@@ -123,7 +123,7 @@
     },
     "BECOME_PROJECT_PART_C_FINAL_EXAMINATION": {
      "verdict": "manual",
-     "why": "Name is a Final Examination; exams are manual regardless of upload path"
+     "why": "Name is a final examination; exams are manual even with online_upload"
     }
    }
   },
@@ -133,11 +133,11 @@
    "verdicts": {
     "SESSION1_WHAT_IS_STRATEGY": {
      "verdict": "manual",
-     "why": "submission_types=none; deliverable was bringing examples to Sep 8 class, no online submission path"
+     "why": "submission_types=none; deliverable is bringing examples to Sep 8 class, no online path"
     },
     "STRAT_FINAL_EXAM": {
      "verdict": "manual",
-     "why": "Final exam, in-person per university final schedule; exam name and no online submission"
+     "why": "Requires the student in person."
     }
    }
   }
