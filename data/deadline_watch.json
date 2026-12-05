@@ -3,25 +3,6 @@
   "rel-c-333-automation/EXTRA_CREDIT_CONFERENCE_THEMES": "2026-12-03T08:05:54.079079-07:00",
   "econ110-automation/ECON_NEQ_13": "2026-12-04T06:27:12.756746-07:00"
  },
- "generated": "2026-12-04T06:27:12.756746-07:00",
- "items": [
-  {
-   "repo": "econ110-automation",
-   "key": "ECON_NEQ_13",
-   "title": "NE Quiz #13 5pt",
-   "close": "2026-12-04T23:59-0700",
-   "close_local": "2026-12-04 23:59 MT",
-   "hours": 17.5,
-   "level": "CRITICAL"
-  },
-  {
-   "repo": "econ110-automation",
-   "key": "ECON_MANKIW_11",
-   "title": "Mankiw Bonus #11",
-   "close": "2026-12-04T23:59-0700",
-   "close_local": "2026-12-04 23:59 MT",
-   "hours": 17.5,
-   "level": "CRITICAL"
-  }
- ]
+ "generated": "2026-12-05T00:51:32.595754-07:00",
+ "items": []
 }

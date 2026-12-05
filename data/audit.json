@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04",
+ "generated": "2026-12-05",
  "missed": [],
  "exam_windows": [
   {
@@ -114,18 +114,82 @@
  "closing_soon": [
   {
    "course": "HRM 391",
-   "assignment": "Graduation Survey",
-   "due": "2026-12-07",
-   "points": 1.0,
-   "canvas_id": 1541641,
+   "assignment": "HRM 391 - Unit 3 Exam - Part 1 of 2 (Remotely Proctored)",
+   "due": "2026-12-08",
+   "points": 50.0,
+   "canvas_id": 1539377,
+   "deadline_kind": "locks",
+   "owner": "agent",
+   "covered": true,
+   "ledger_key": "HRM_REMAINING_EXAMS_AND_FINAL",
+   "ledger_status": "blocked_ask_zack"
+  },
+  {
+   "course": "HRM 391",
+   "assignment": "HRM 391 - Unit 3 Exam - Part 2 of 2 (Remotely Proctored)",
+   "due": "2026-12-08",
+   "points": 50.0,
+   "canvas_id": 1539537,
+   "deadline_kind": "locks",
+   "owner": "zack",
+   "covered": true,
+   "ledger_key": "HRM_391_UNIT_3_EXAM_PART_2_OF_2_REMOTELY",
+   "ledger_status": "blocked_inperson"
+  },
+  {
+   "course": "HRM 391",
+   "assignment": "Unit 3 Observation Notebook/Default Organization Entries",
+   "due": "2026-12-08",
+   "points": 30.0,
+   "canvas_id": 1537337,
    "deadline_kind": "due",
    "owner": "agent",
    "covered": true,
-   "ledger_key": "GRADUATION_SURVEY",
+   "ledger_key": "UNIT_3_OBSERVATION_NOTEBOOK_DEFAULT_ORGA",
+   "ledger_status": "pending"
+  },
+  {
+   "course": "PSE 390",
+   "assignment": "Participation Quiz 12.08",
+   "due": "2026-12-08",
+   "points": 3.0,
+   "canvas_id": 1511347,
+   "deadline_kind": "due",
+   "owner": "zack",
+   "covered": true,
+   "ledger_key": "PARTICIPATION_QUIZ_12_08",
+   "ledger_status": "blocked_inperson"
+  },
+  {
+   "course": "REL C 333",
+   "assignment": "12/8 - Attendance Check",
+   "due": "2026-12-08",
+   "points": 10.0,
+   "canvas_id": 1466191,
+   "deadline_kind": "due",
+   "owner": "zack",
+   "covered": true,
+   "ledger_key": "12_8_ATTENDANCE_CHECK",
+   "ledger_status": "blocked_inperson"
+  },
+  {
+   "course": "STRAT 392",
+   "assignment": "Strategy and Innovation \u2014 Reading Quiz",
+   "due": "2026-12-08",
+   "points": 10.0,
+   "canvas_id": 1513613,
+   "deadline_kind": "due",
+   "owner": "agent",
+   "covered": true,
+   "ledger_key": "STRATEGY_AND_INNOVATION_READING_QUIZ",
    "ledger_status": "pending"
   }
  ],
  "ledger_gaps": [],
- "testing_center_error": "testing-center-no-chrome (could not reach a headless DevTools port)",
- "exam_windows_source": "registry"
+ "testing_center_error": "testing-center-helper-missing (no school-healer/scripts/testing_center.py next to this repo)",
+ "exam_windows_source": "registry",
+ "ledger_deadlines": {
+  "generated": "2026-12-05T00:51:32.595754-07:00",
+  "items": []
+ }
 }
