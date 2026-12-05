@@ -417,10 +417,10 @@
   },
   {
    "key": "GRADUATION_SURVEY",
-   "status": "pending",
+   "status": "done",
    "date": "2026-12-07",
-   "note": "# Canvas 1541641, 1pt, Graduation Survey (remote; drift-added 2026-12-03)",
-   "title": "Graduation Survey",
+   "note": "# Canvas 1541641 / quiz 673088, 1pt, 1-question quiz with the \"Graduating Seniors\" Google Form embedded, untimed, allowed_attempts=1. Submitted 2026-12-05T03:33Z (attempt 1, on time, score 1/1). Form filled as email zackhada@byu.edu, Full Name \"Zack Hada\", graduating semester \"Fall 2026\" (term not on record; asked Zack via Telegram twice, no reply after ~25 min, used current term). Corrected in PROJECT_NOTES if wrong.",
+   "title": "Canvas 1541641 / quiz 673088, , 1-question quiz with the \"Graduating Seniors\" Google Form embedded, untimed, allowed_attempts=1. Submitted 2026-12-05T03:33Z (attempt 1, on time, score 1/1). Form filled as email zackhada@byu.edu, Full Name \"Zack Hada\", graduating semester \"Fall 2026\" (term not on record; asked Zack via Telegram twice, no reply after ~25 min, used current term). Corrected in PROJECT_NOTES if wrong.",
    "grade": {
     "canvas_id": 1541641,
     "name": "Graduation Survey",
@@ -578,5 +578,5 @@
   "final_score": 47.88,
   "final_grade": "E"
  },
- "built_at": "2026-12-05T03:02:38.212381+00:00"
+ "built_at": "2026-12-05T03:35:05.042329+00:00"
 }
