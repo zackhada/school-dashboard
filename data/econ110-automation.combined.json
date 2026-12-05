@@ -1185,7 +1185,7 @@
   },
   {
    "key": "ECON_NEQ_13",
-   "status": "pending",
+   "status": "done",
    "date": "2026-12-04",
    "note": "# NE Quiz #13 5pt",
    "title": "NE Quiz #13",
@@ -1363,5 +1363,5 @@
   "current_score": 68.02,
   "source": "learning-suite-points"
  },
- "built_at": "2026-12-05T01:20:52.431121+00:00"
+ "built_at": "2026-12-05T02:02:07.906883+00:00"
 }
