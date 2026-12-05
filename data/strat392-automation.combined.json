@@ -619,7 +619,7 @@
    "needs_excerpt": null,
    "judge": {
     "verdict": "manual",
-    "why": "In-person cumulative final exam scheduled per university finals week"
+    "why": "Final exam, in-person per university final schedule; exam name and no online submission"
    },
    "optional_ec": false,
    "surface": true,
@@ -711,5 +711,5 @@
   "final_score": 80.21,
   "final_grade": "B-"
  },
- "built_at": "2026-12-04T13:27:14.329566+00:00"
+ "built_at": "2026-12-05T00:15:30.992233+00:00"
 }
