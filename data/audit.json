@@ -186,10 +186,6 @@
   }
  ],
  "ledger_gaps": [],
- "testing_center_error": "testing-center-helper-missing (no school-healer/scripts/testing_center.py next to this repo)",
- "exam_windows_source": "registry",
- "ledger_deadlines": {
-  "generated": "2026-12-05T13:32:54.220398-07:00",
-  "items": []
- }
+ "testing_center_error": "testing-center-no-chrome (could not reach a headless DevTools port)",
+ "exam_windows_source": "registry"
 }

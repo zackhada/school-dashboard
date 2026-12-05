@@ -428,12 +428,12 @@
     "lock_at": null,
     "deadline": "2026-12-07T18:00:00Z",
     "points": 1.0,
-    "status": "unsubmitted",
-    "score": null,
-    "grade": null,
+    "status": "graded",
+    "score": 1.0,
+    "grade": "1",
     "missing": false,
-    "submitted_at": null,
-    "submission_type": null,
+    "submitted_at": "2026-12-05T03:33:41Z",
+    "submission_type": "online_quiz",
     "my_submission": "",
     "comments": []
    },
@@ -575,8 +575,8 @@
  "overall": {
   "current_score": 86.49,
   "current_grade": "B",
-  "final_score": 47.88,
+  "final_score": 48.27,
   "final_grade": "E"
  },
- "built_at": "2026-12-05T20:32:54.271308+00:00"
+ "built_at": "2026-12-05T23:30:26.790522+00:00"
 }

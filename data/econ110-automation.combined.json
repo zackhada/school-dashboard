@@ -1193,8 +1193,8 @@
     "name": "NE - Quiz #13",
     "due": "2026-12-04T23:59:00",
     "points": 5.0,
-    "score": null,
-    "status": "not_graded",
+    "score": 5.0,
+    "status": "graded",
     "missing": false,
     "submission_type": "learning_suite",
     "comments": []
@@ -1360,8 +1360,8 @@
  "needs_unassigned": false,
  "course_id": null,
  "overall": {
-  "current_score": 68.02,
+  "current_score": 68.18,
   "source": "learning-suite-points"
  },
- "built_at": "2026-12-05T20:32:54.444979+00:00"
+ "built_at": "2026-12-05T23:30:27.098957+00:00"
 }
