@@ -1,7 +1,7 @@
 {
  "fallback_calls": 0,
  "fallback_reason": null,
- "generated_at": "2026-12-03T23:37:42.427163+00:00",
+ "generated_at": "2026-12-05T00:12:50.578898+00:00",
  "model": "opencode-go/deepseek-v4.1-flash",
  "models_used": {
   "opencode-go/deepseek-v4.1-flash": 7
@@ -13,11 +13,11 @@
    "verdicts": {
     "ECON_FINAL": {
      "verdict": "manual",
-     "why": "Testing Center exam requiring the student in person."
+     "why": "Requires the student in person."
     },
     "ECON_MEET_TA": {
      "verdict": "manual",
-     "why": "In-person TA lab B090 JFSB, no online submission path; requires physical presence."
+     "why": "In-person TA lab B090 JFSB; no online submission path"
     }
    }
   },
@@ -49,7 +49,7 @@
     },
     "PROF_PERSPECTIVE_INTERVIEW": {
      "verdict": "manual",
-     "why": "On-paper printed notes+summary brought to class for in-class peer check; physical in-person artifact."
+     "why": "On-paper; printed notes+summary must be brought to class for in-class peer check"
     }
    }
   },
@@ -59,11 +59,11 @@
    "verdicts": {
     "IS_EXAM2": {
      "verdict": "manual",
-     "why": "Named 'Exam 2'; hard rule makes any exam item manual despite take-home tool."
+     "why": "Named exam; exam hard rule makes it manual despite take-home external_tool format"
     },
     "IS_PROJECT_PRESENT": {
      "verdict": "manual",
-     "why": "In-class presentation with sign-up; student must present in person."
+     "why": "In-class presentation to class or TA; student must present in person"
     }
    }
   },
@@ -73,61 +73,57 @@
    "verdicts": {
     "PARTICIPATION_QUIZ_10_13_2": {
      "verdict": "manual",
-     "why": "Named participation quiz; participation earned in class, item deleted upstream 404"
+     "why": "Named participation quiz; participation is earned in class, manual per rule"
     },
     "PARTICIPATION_QUIZ_11_03": {
      "verdict": "manual",
-     "why": "Named participation quiz; participation is earned in class"
+     "why": "Named participation quiz; participation is earned in class, manual per rule"
     },
     "PARTICIPATION_QUIZ_11_12": {
      "verdict": "manual",
-     "why": "Named participation quiz; participation is earned in class"
+     "why": "Named participation quiz; participation is earned in class, manual per rule"
     },
     "PARTICIPATION_QUIZ_11_17": {
      "verdict": "manual",
-     "why": "Named participation quiz; participation is earned in class"
+     "why": "Named participation quiz; participation is earned in class, manual per rule"
     },
     "PARTICIPATION_QUIZ_11_19": {
      "verdict": "manual",
-     "why": "Named participation quiz; participation is earned in class"
+     "why": "Named participation quiz; participation is earned in class, manual per rule"
     },
     "PARTICIPATION_QUIZ_11_24": {
      "verdict": "manual",
-     "why": "Named participation quiz; participation is earned in class"
+     "why": "Named participation quiz; participation is earned in class, manual per rule"
     },
     "PARTICIPATION_QUIZ_12_03": {
      "verdict": "manual",
-     "why": "Named participation quiz; participation is earned in class"
+     "why": "Named participation quiz; participation is earned in class, manual per rule"
     },
     "PARTICIPATION_QUIZ_12_08": {
      "verdict": "manual",
-     "why": "Named participation quiz; participation is earned in class"
+     "why": "Named participation quiz; participation is earned in class, manual per rule"
     },
     "PARTICIPATION_QUIZ_12_10": {
      "verdict": "manual",
-     "why": "Named participation quiz; participation is earned in class"
+     "why": "Named participation quiz; participation is earned in class, manual per rule"
     }
    }
   },
   "rel-c-333-automation": {
    "detail": null,
-   "judged": 4,
+   "judged": 3,
    "verdicts": {
     "12_10_ATTENDANCE_CHECK": {
-     "verdict": "manual",
-     "why": "Named attendance check; attendance is recorded in the classroom"
-    },
-    "12_1_ATTENDANCE_CHECK": {
-     "verdict": "manual",
-     "why": "Named attendance check; attendance is recorded in the classroom"
-    },
-    "12_3_ATTENDANCE_CHECK": {
      "verdict": "manual",
      "why": "Named attendance check; attendance is recorded in the classroom"
     },
     "12_8_ATTENDANCE_CHECK": {
      "verdict": "manual",
      "why": "Named attendance check; attendance is recorded in the classroom"
+    },
+    "BECOME_PROJECT_PART_C_FINAL_EXAMINATION": {
+     "verdict": "manual",
+     "why": "Name is a Final Examination; exams are manual regardless of upload path"
     }
    }
   },
@@ -137,11 +133,11 @@
    "verdicts": {
     "SESSION1_WHAT_IS_STRATEGY": {
      "verdict": "manual",
-     "why": "submission_types=none; required bringing examples to class, no online submission path"
+     "why": "submission_types=none; deliverable was bringing examples to Sep 8 class, no online submission path"
     },
     "STRAT_FINAL_EXAM": {
      "verdict": "manual",
-     "why": "In-person cumulative final exam scheduled per university finals week"
+     "why": "Final exam, in-person per university final schedule; exam name and no online submission"
     }
    }
   }
