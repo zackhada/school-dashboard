@@ -1603,7 +1603,7 @@
    "needs_excerpt": null,
    "judge": {
     "verdict": "manual",
-    "why": "Name is a Final Examination; exams are manual regardless of upload path"
+    "why": "Name is a final examination; exams are manual even with online_upload"
    },
    "optional_ec": false,
    "surface": true,
@@ -1620,5 +1620,5 @@
   "final_score": 66.05,
   "final_grade": "D"
  },
- "built_at": "2026-12-05T23:30:26.909072+00:00"
+ "built_at": "2026-12-06T00:16:15.259777+00:00"
 }

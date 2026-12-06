@@ -619,7 +619,7 @@
    "needs_excerpt": null,
    "judge": {
     "verdict": "manual",
-    "why": "Final exam, in-person per university final schedule; exam name and no online submission"
+    "why": "Requires the student in person."
    },
    "optional_ec": false,
    "surface": true,
@@ -711,5 +711,5 @@
   "final_score": 80.21,
   "final_grade": "B-"
  },
- "built_at": "2026-12-05T23:30:26.816162+00:00"
+ "built_at": "2026-12-06T00:16:15.173032+00:00"
 }
