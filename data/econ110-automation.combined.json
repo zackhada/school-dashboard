@@ -1233,7 +1233,7 @@
   },
   {
    "key": "ECON_NAKED_ESSAY_2",
-   "status": "pending",
+   "status": "done",
    "date": "2026-12-08",
    "note": "# Naked Economics Essay 2 (20pt)",
    "title": "Naked Economics Essay 2",
@@ -1363,5 +1363,5 @@
   "current_score": 68.18,
   "source": "learning-suite-points"
  },
- "built_at": "2026-12-06T04:12:25.193300+00:00"
+ "built_at": "2026-12-06T04:48:41.951811+00:00"
 }
