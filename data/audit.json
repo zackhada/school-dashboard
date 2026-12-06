@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05",
+ "generated": "2026-12-06",
  "missed": [],
  "exam_windows": [
   {
@@ -171,21 +171,13 @@
    "covered": true,
    "ledger_key": "12_8_ATTENDANCE_CHECK",
    "ledger_status": "blocked_inperson"
-  },
-  {
-   "course": "STRAT 392",
-   "assignment": "Strategy and Innovation \u2014 Reading Quiz",
-   "due": "2026-12-08",
-   "points": 10.0,
-   "canvas_id": 1513613,
-   "deadline_kind": "due",
-   "owner": "agent",
-   "covered": true,
-   "ledger_key": "STRATEGY_AND_INNOVATION_READING_QUIZ",
-   "ledger_status": "pending"
   }
  ],
  "ledger_gaps": [],
- "testing_center_error": "testing-center-no-chrome (could not reach a headless DevTools port)",
- "exam_windows_source": "registry"
+ "testing_center_error": "testing-center-helper-missing (no school-healer/scripts/testing_center.py next to this repo)",
+ "exam_windows_source": "registry",
+ "ledger_deadlines": {
+  "generated": "2026-12-06T00:38:28.321305-07:00",
+  "items": []
+ }
 }
