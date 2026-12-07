@@ -659,8 +659,8 @@
    "key": "STRATEGY_JOURNAL_1",
    "status": "pending",
    "date": "2026-12-15",
-   "note": "# Canvas 1524494, 25pt online_upload. Draft ready at journal/Strategy_Journal_1_Hada.docx. UNLOCKED as of 2026-12-06; upload the existing file and verify the attachment. Do not rewrite.",
-   "title": "Canvas 1524494, online_upload. Draft ready at journal/Strategy_Journal_1_Hada.docx. UNLOCKED as of 2026-12-06; upload the existing file and verify the attachment. Do not rewrite.",
+   "note": "# Strategy Journal 1, due Tue 2026-12-15 11:59pm MT. Canvas 1524494, 25pt online_upload. Draft ready at journal/Strategy_Journal_1_Hada.docx (1,890 words). UNLOCKED as of 2026-12-06; upload the existing file and verify the attachment. Do not rewrite.",
+   "title": "Strategy Journal 1",
    "grade": {
     "canvas_id": 1524497,
     "name": "Strategy Journal 2",
@@ -689,8 +689,8 @@
    "key": "STRATEGY_JOURNAL_2",
    "status": "pending",
    "date": "2026-12-15",
-   "note": "# Canvas 1524497, 25pt online_upload. Draft ready at journal/Strategy_Journal_2_Hada.docx. UNLOCKED as of 2026-12-06; upload the existing file and verify the attachment. Do not rewrite.",
-   "title": "Canvas 1524497, online_upload. Draft ready at journal/Strategy_Journal_2_Hada.docx. UNLOCKED as of 2026-12-06; upload the existing file and verify the attachment. Do not rewrite.",
+   "note": "# Strategy Journal 2, due Tue 2026-12-15 11:59pm MT. Canvas 1524497, 25pt online_upload. Draft ready at journal/Strategy_Journal_2_Hada.docx (1,265 words). UNLOCKED as of 2026-12-06; upload the existing file and verify the attachment. Do not rewrite.",
+   "title": "Strategy Journal 2",
    "grade": null,
    "drift": false,
    "needs_zack": false,
@@ -711,5 +711,5 @@
   "final_score": 82.29,
   "final_grade": "B-"
  },
- "built_at": "2026-12-07T02:03:40.695326+00:00"
+ "built_at": "2026-12-07T02:03:59.356961+00:00"
 }
