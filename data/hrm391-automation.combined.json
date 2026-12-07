@@ -510,7 +510,7 @@
   },
   {
    "key": "UNIT_3_OBSERVATION_NOTEBOOK_DEFAULT_ORGA",
-   "status": "blocked_ask_zack",
+   "status": "blocked_needs_zack",
    "date": "2026-12-08",
    "note": "# Unit 3 Observation Notebook, due Tue 2026-12-08 11:59pm MT. Canvas 1537337, 30pt. Needs Zack's own three journal entries (Power/influence/leadership, Culture trace, Organizational Alignment), scanned or photographed and attached as ONE PDF. The agent cannot write or fabricate in-class journaling. [manual:needs-zacks-own-scanned-journal-entries]",
    "title": "Unit 3 Observation Notebook",
@@ -564,5 +564,5 @@
   "final_score": 48.27,
   "final_grade": "E"
  },
- "built_at": "2026-12-07T01:43:26.141477+00:00"
+ "built_at": "2026-12-07T01:46:44.416245+00:00"
 }
