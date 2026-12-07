@@ -181,5 +181,5 @@
   }
  ],
  "ledger_gaps": [],
- "exam_windows_source": "testing-center"
+ "exam_windows_source": "testing-center + registry"
 }

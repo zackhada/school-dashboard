@@ -507,6 +507,7 @@ def main():
                 "closes": end.strftime("%b %d, %Y %I:%M %p"),
                 "score": "",
                 "source": "registry"})
+            findings["exam_windows_source"] = "testing-center + registry"
 
     # 2/3/4. Canvas + ledger
     for repo, (label, cid, _code) in COURSES.items():
