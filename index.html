@@ -182,7 +182,7 @@ function commentsCell(g){
   return g.comments.map(function(m){ return '<div class="cm">' + esc(m.comment||'') + ' <span class="small">— ' + esc(m.author||'grader') + '</span></div>'; }).join('');
 }
 Promise.all(REPOS.map(function(pair){
-  return fetch('data/' + pair[1] + '.combined.json').then(function(r){
+  return fetch('data/' + pair[1] + '.combined.json', {cache:'no-store'}).then(function(r){
     if (!r.ok) throw new Error('no combined');
     return r.json();
   }).then(function(c){
@@ -197,8 +197,8 @@ Promise.all(REPOS.map(function(pair){
       overall: c.overall || null,
       drift: c.unmatched_canvas || []};
   }).catch(function(){
-    var led = fetch('data/' + pair[1] + '.json').then(function(r){ return r.ok ? r.json() : {rows:[]}; }).catch(function(){ return {rows:[]}; });
-    var grd = fetch('data/' + pair[1] + '.grades.json').then(function(r){ return r.ok ? r.json() : {rows:[]}; }).catch(function(){ return {rows:[]}; });
+    var led = fetch('data/' + pair[1] + '.json', {cache:'no-store'}).then(function(r){ return r.ok ? r.json() : {rows:[]}; }).catch(function(){ return {rows:[]}; });
+    var grd = fetch('data/' + pair[1] + '.grades.json', {cache:'no-store'}).then(function(r){ return r.ok ? r.json() : {rows:[]}; }).catch(function(){ return {rows:[]}; });
     return Promise.all([led, grd]).then(function(p){ return {name: pair[0], repo: pair[1], rows: p[0].rows || [], grows: p[1].rows || [], overall: (p[1] && p[1].overall) || null, drift: []}; });
   });
 })).then(function(classes){
@@ -365,7 +365,7 @@ Promise.all(REPOS.map(function(pair){
   // item can have a ledger row, be parked as manual, or even read "done" in the
   // ledger and still be unsubmitted in Canvas. Anything worth points with a real
   // deadline inside three days shows here until Canvas says it is submitted.
-  fetch('data/audit.json').then(function(r){ return r.ok ? r.json() : null; }).then(function(a){
+  fetch('data/audit.json', {cache:'no-store'}).then(function(r){ return r.ok ? r.json() : null; }).then(function(a){
     if (!a) return;
     // Exams first: these are the dates that cannot be recovered if they slip.
     // Windows come from the live Testing Center read, or from the verified
@@ -453,7 +453,7 @@ Promise.all(REPOS.map(function(pair){
   // the runner fleet was dark for a day and a half while this page rendered
   // normally, because only the coursework data was shown, never whether the
   // thing doing the work was alive.
-  fetch('data/health.json').then(function(r){ return r.ok ? r.json() : null; }).then(function(h){
+  fetch('data/health.json', {cache:'no-store'}).then(function(r){ return r.ok ? r.json() : null; }).then(function(h){
     if (!h) return;
     var hb = h.heartbeat || {};
     var age = (hb.age_hours === undefined || hb.age_hours === null) ? null : hb.age_hours;
