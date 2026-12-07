@@ -81,15 +81,15 @@
   },
   {
    "key": "FIN_MIDTERM_3",
-   "status": "blocked_inperson",
+   "status": "done",
    "date": "2026-11-16",
-   "note": "# Testing Center verified: opens Fri Nov 13 8:00am, $5 late fee from Mon Nov 16 11:00am, closes Mon Nov 16 6:00pm. Test 1 45%, Test 2 56%: this exam decides the course [manual:requires-the-student-in-person]"
+   "note": "# Testing Center: TAKEN Fri 2026-11-13 11:11am, scored 12/25 = 48% (testing.byu.edu /personal-report, read 2026-12-06). Window was Nov 13 8:00am to Nov 16 6:00pm. Test 1 45%, Test 2 56%, Test 3 48%."
   },
   {
    "key": "FIN_FINAL",
    "status": "blocked_inperson",
    "date": "2026-12-17",
-   "note": "# Testing Center verified: opens Dec 12 8:00am, closes Dec 17 8:00pm, no late fee window. At least 400 of 1200 pts [manual:requires-the-student-in-person]"
+   "note": "# FIN 201 Final Exam, due Thu 2026-12-17 8:00pm MT at the Testing Center. Opens Sat 2026-12-12 8:00am, no late fee window. 400 of 1200 points. Test 1 45%, Test 2 56%, Test 3 48% (taken Fri 2026-11-13), so the final is the last 400 points. [manual:requires-the-student-in-person]"
   }
  ],
  "source": "progress.txt"

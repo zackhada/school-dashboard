@@ -80,10 +80,10 @@
    "note": "# Canvas 1513919, 100pt group paper. Service completed Sun 2026-11-15 4:00-6:00pm at Cove Point Retirement (1988 N Cove Point Ln, Provo): Zack, Sam, Caleb, Kate and Oliver served; Grecia was ill and stayed home. Paper (project summary, participation record 10 service person-hours, all 33 concept entries) built by scripts/build_service_project_paper.py and submitted 2026-11-16T18:38:48Z, attempt 2, on time, attachment HRM391_Group19_Service_Project_Part2.docx (file 14422219, 46581 bytes, sha256 verified against the built doc). Details in GROUP_PROJECT_PLAN.md. Remaining: Part 3 Performance Evaluation is not published yet."
   },
   {
-   "key": "HRM_REMAINING_EXAMS_AND_FINAL",
-   "status": "blocked_ask_zack",
-   "date": "2026-12-09",
-   "note": "# Exam 3 opens Wed Dec 9, closes Tue Dec 15. Final opens Sat Dec 12, closes Thu Dec 17. Both are Proctorio in Canvas and not published in Canvas yet, so this row has no Canvas link; they are Zack's own and the agent never answers or submits exam content. Exam 2 is DONE, 68/100 (2026-11-10). Verified 2026-11-11. TA FIRST: Julia Gazdik jgazdik3@student.byu.edu or Elise Owens eliselo@student.byu.edu. [manual:proctored-in-canvas-exams-zack-takes]"
+   "key": "HRM_FINAL_EXAM",
+   "status": "blocked_inperson",
+   "date": "2026-12-17",
+   "note": "# HRM 391 Final Exam, due Thu 2026-12-17 11:59pm MT (Canvas Proctorio). Canvas module \"Final Exam | Open Dec. 9 - 17\": opens Wed 2026-12-09. Not published as an assignment yet (no Canvas link). 20% of the grade. Zack takes it; the agent never answers or submits exam content. [manual:proctored-final-exam-zack-takes]"
   },
   {
    "key": "UNIT_2_OBSERVATION_NOTEBOOK_DEFAULT_ORGA",
@@ -98,16 +98,22 @@
    "note": "# Canvas 1525925 / quiz 667758, 20pt, 9 questions, untimed, due 2026-11-25T06:59:59Z. Submitted 2026-11-23T01:59:47Z, attempt 1, on time (late=false), state pending_review (essay answers graded by hand). Q1 Group 19. Five peers rated: Kate Welton 9/9, Grecia Cirilo 8/8, Oliver Lamprecht 10/10, Samuel Cope 9/9, Caleb Taylor 10/10, each with a short reason grounded in observed facts (Breaking Bread paragraphs, group chat, Nov 15 Cove Point service). Q7-Q9 left as \"No additional group member to evaluate\" (Group 19 has 6 members). No invented specifics. Attempt time 4 min."
   },
   {
+   "key": "HRM_391_UNIT_3_EXAM_PART_1_OF_2_REMOTELY",
+   "status": "blocked_inperson",
+   "date": "2026-12-08",
+   "note": "# HRM 391 Unit 3 Exam Part 1 of 2, due Tue 2026-12-08 11:59pm MT. Canvas 1539377, 50pt, remotely proctored. Opens Wed 2026-12-02 11:00am MT (unlock 2026-12-02T18:00Z, lock 2026-12-09T06:59:59Z). Zack takes BOTH parts. [manual:proctored]"
+  },
+  {
    "key": "HRM_391_UNIT_3_EXAM_PART_2_OF_2_REMOTELY",
    "status": "blocked_inperson",
-   "date": "2026-12-09",
-   "note": "# Canvas 1539537, 50pt, HRM 391 - Unit 3 Exam - Part 2 of 2 (Remotely Proctored) (proctored; drift-added 2026-12-01) [manual:proctored]"
+   "date": "2026-12-08",
+   "note": "# HRM 391 Unit 3 Exam Part 2 of 2, due Tue 2026-12-08 11:59pm MT. Canvas 1539537, 50pt, remotely proctored, same window as Part 1. Zack takes BOTH parts. [manual:proctored]"
   },
   {
    "key": "UNIT_3_OBSERVATION_NOTEBOOK_DEFAULT_ORGA",
-   "status": "pending",
-   "date": "2026-12-09",
-   "note": "# Canvas 1537337, 30pt, Unit 3 Observation Notebook/Default Organization Entries (remote; drift-added 2026-12-01)"
+   "status": "blocked_ask_zack",
+   "date": "2026-12-08",
+   "note": "# Unit 3 Observation Notebook, due Tue 2026-12-08 11:59pm MT. Canvas 1537337, 30pt. Needs Zack's own three journal entries (Power/influence/leadership, Culture trace, Organizational Alignment), scanned or photographed and attached as ONE PDF. The agent cannot write or fabricate in-class journaling. [manual:needs-zacks-own-scanned-journal-entries]"
   },
   {
    "key": "GRADUATION_SURVEY",

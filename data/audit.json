@@ -3,17 +3,24 @@
  "missed": [],
  "exam_windows": [
   {
+   "course": "FIN 201",
+   "test": "FIN 201 Final Exam (Testing Center)",
+   "opens": "Dec 12, 2026 8:00 AM",
+   "closes": "Dec 17, 2026 8:00 PM",
+   "score": ""
+  },
+  {
    "course": "HRM 391",
-   "test": "HRM 391 Exam 3 (Canvas, Proctorio)",
-   "opens": "Dec 09, 2026 12:00 AM",
-   "closes": "Dec 15, 2026 11:59 PM",
+   "test": "HRM 391 Exam 3 (Canvas, Proctorio) - BOTH parts",
+   "opens": "Dec 02, 2026 11:00 AM",
+   "closes": "Dec 08, 2026 11:59 PM",
    "score": "",
    "source": "registry"
   },
   {
    "course": "HRM 391",
    "test": "HRM 391 Final Exam (Canvas, Proctorio)",
-   "opens": "Dec 12, 2026 12:00 AM",
+   "opens": "Dec 09, 2026 12:00 AM",
    "closes": "Dec 17, 2026 11:59 PM",
    "score": "",
    "source": "registry"
@@ -21,24 +28,16 @@
   {
    "course": "ECON 110",
    "test": "ECON 110 Final Exam (Testing Center)",
-   "opens": "Dec 12, 2026 08:00 AM",
-   "closes": "Dec 17, 2026 05:00 PM",
-   "score": "",
-   "source": "registry"
-  },
-  {
-   "course": "FIN 201",
-   "test": "FIN 201 Final Exam (Testing Center)",
-   "opens": "Dec 12, 2026 08:00 AM",
-   "closes": "Dec 17, 2026 08:00 PM",
+   "opens": "Dec 10, 2026 06:00 PM",
+   "closes": "Dec 10, 2026 06:00 PM",
    "score": "",
    "source": "registry"
   },
   {
    "course": "IS 515",
    "test": "IS 515 Exam 2 (take-home, non-collaborative)",
-   "opens": "Dec 12, 2026 08:00 AM",
-   "closes": "Dec 18, 2026 11:59 PM",
+   "opens": "Dec 12, 2026 12:00 AM",
+   "closes": "Dec 17, 2026 11:59 PM",
    "score": "",
    "source": "registry"
   },
@@ -47,6 +46,14 @@
    "test": "STRAT 392 Final Exam (date per university schedule)",
    "opens": "Dec 14, 2026 08:00 AM",
    "closes": "Dec 18, 2026 05:00 PM",
+   "score": "",
+   "source": "registry"
+  },
+  {
+   "course": "REL C 333",
+   "test": "REL C 333 Become Project Part C - Final Examination",
+   "opens": "Dec 17, 2026 05:00 PM",
+   "closes": "Dec 17, 2026 05:00 PM",
    "score": "",
    "source": "registry"
   }
@@ -119,10 +126,10 @@
    "points": 50.0,
    "canvas_id": 1539377,
    "deadline_kind": "locks",
-   "owner": "agent",
+   "owner": "zack",
    "covered": true,
-   "ledger_key": "HRM_REMAINING_EXAMS_AND_FINAL",
-   "ledger_status": "blocked_ask_zack"
+   "ledger_key": "HRM_391_UNIT_3_EXAM_PART_1_OF_2_REMOTELY",
+   "ledger_status": "blocked_inperson"
   },
   {
    "course": "HRM 391",
@@ -146,7 +153,7 @@
    "owner": "agent",
    "covered": true,
    "ledger_key": "UNIT_3_OBSERVATION_NOTEBOOK_DEFAULT_ORGA",
-   "ledger_status": "pending"
+   "ledger_status": "blocked_ask_zack"
   },
   {
    "course": "PSE 390",
@@ -174,6 +181,5 @@
   }
  ],
  "ledger_gaps": [],
- "testing_center_error": "login failed",
- "exam_windows_source": "registry"
+ "exam_windows_source": "testing-center"
 }

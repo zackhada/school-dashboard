@@ -417,48 +417,71 @@ def main():
 
     # 1. Testing Center
     tc = testing_center()
-    if "error" in tc:
-        findings["testing_center_error"] = tc["error"]
-        # Fallback (2026-11-04): the Testing Center needs a live CAS session, and
-        # when Chrome or Duo is down the dashboard lost every exam date, which is
-        # the worst thing to lose. Loop the verified exam registry in instead and
-        # label the source, so the exam list is never empty just because a login
-        # failed. The live Testing Center read still wins whenever it works.
-        findings["exam_windows_source"] = "registry"
-        # Prefer the school-root registry (kept in sync by hand), then the copy
-        # committed in this repo so the exam list survives on a machine that
-        # does not have the school folder (GitHub-hosted runners, 2026-11-04).
+    # Registry of exams that do not live in the Testing Center (Canvas,
+    # take-home, syllabus-only). Loaded once so a working Testing Center read
+    # cannot hide them, and so a resolved make-up is not reported as missed.
+    def load_registry():
         reg = os.path.join(AGENT, "scripts", "in_person_required.json")
         if not os.path.exists(reg):
             reg = os.path.join(DATA, "exam_registry.json")
-        if os.path.exists(reg):
-            try:
-                regd = json.load(open(reg))
-            except Exception:
-                regd = {}
-            for it in regd.get("items") or []:
-                if it.get("kind") != "exam":
-                    continue
-                try:
-                    start = datetime.datetime.fromisoformat(it["start"])
-                    end = datetime.datetime.fromisoformat(it["end"])
-                except Exception:
-                    continue
-                if end.date() < today:
-                    continue
-                findings["exam_windows"].append({
-                    "course": it.get("course"),
-                    "test": it.get("title"),
-                    "opens": start.strftime("%b %d, %Y %I:%M %p"),
-                    "closes": end.strftime("%b %d, %Y %I:%M %p"),
-                    "score": "",
-                    "source": "registry"})
+        try:
+            return json.load(open(reg)).get("items") or []
+        except Exception:
+            return []
+
+    def words(s):
+        return {w for w in re.findall(r"[a-z]+", str(s or "").lower())
+                if len(w) >= 4 and w not in ("exam", "test", "final", "canvas",
+                                             "testing", "center", "part")}
+
+    def resolved_missed(course, test):
+        """A blank Testing Center score is not a miss if the registry records
+        the sitting as done (the STRAT 392 emailed make-up, 2026-11-02)."""
+        tw = words(test)
+        for it in registry:
+            if it.get("status") != "done" or str(it.get("course")) != str(course):
+                continue
+            if tw & words((it.get("title") or "") + " " + (it.get("note") or "")):
+                return True
+        return False
+
+    registry = load_registry()
+    reg_windows = []
+    for it in registry:
+        if it.get("kind") != "exam":
+            continue
+        try:
+            start = datetime.datetime.fromisoformat(it["start"])
+            end = datetime.datetime.fromisoformat(it["end"])
+        except Exception:
+            continue
+        if end.date() < today:
+            continue
+        reg_windows.append((it, start, end))
+
+    if "error" in tc:
+        findings["testing_center_error"] = tc["error"]
+        findings["exam_windows_source"] = "registry"
+        for it, start, end in reg_windows:
+            findings["exam_windows"].append({
+                "course": it.get("course"),
+                "test": it.get("title"),
+                "opens": start.strftime("%b %d, %Y %I:%M %p"),
+                "closes": end.strftime("%b %d, %Y %I:%M %p"),
+                "score": "",
+                "source": "registry"})
     else:
         findings["exam_windows_source"] = "testing-center"
+        seen = set()
         for course, rows in (tc.get("exams") or {}).items():
             for r in rows:
                 name = r.get("test") or "(unnamed, opens %s)" % r.get("opens")
                 closes = parse_date(r.get("closes"))
+                if name.startswith("(unnamed") and closes:
+                    for it, _s, _e in reg_windows:
+                        if it.get("course") == course and _e.date() == closes:
+                            name = it.get("title") or name
+                            break
                 score = (r.get("score") or "").strip()
                 rec = {"course": course, "test": name,
                        "opens": r.get("opens"), "closes": r.get("closes"),
@@ -466,9 +489,24 @@ def main():
                 if score:
                     continue
                 if closes and closes < today:
-                    findings["missed"].append(rec)
+                    if not resolved_missed(course, name):
+                        findings["missed"].append(rec)
                 elif closes:
                     findings["exam_windows"].append(rec)
+                    seen.add((course, closes))
+        # Merge registry exams the Testing Center does not carry (Canvas,
+        # take-home, syllabus-only) or has not posted yet. Same course + close
+        # day means the live row already covers it (FIN 201's row is unnamed).
+        for it, start, end in reg_windows:
+            if (it.get("course"), end.date()) in seen:
+                continue
+            findings["exam_windows"].append({
+                "course": it.get("course"),
+                "test": it.get("title"),
+                "opens": start.strftime("%b %d, %Y %I:%M %p"),
+                "closes": end.strftime("%b %d, %Y %I:%M %p"),
+                "score": "",
+                "source": "registry"})
 
     # 2/3/4. Canvas + ledger
     for repo, (label, cid, _code) in COURSES.items():

@@ -575,8 +575,8 @@
    "key": "IS_PROJECT_PRESENT",
    "status": "blocked_ask_zack",
    "date": "2026-12-09",
-   "note": "# Course Project presentation: in class Dec 9 or to a TA, sign-up required. Zack must present. [manual:in-person-presentation]",
-   "title": "Course Project presentation: in class Dec 9 or to a TA, sign-up required. Zack must present.",
+   "note": "# IS 515 Course Project Presentation, due Wed 2026-12-09 (in class or to a TA, sign-up required). NOT SIGNED UP as of 2026-12-06: the sign-up sheet has no Zack Hada. Pick an open Dec 8/9 slot (or record a video if none work) and present. Sheet: https://docs.google.com/spreadsheets/d/1ILPE1nMy5UJzoevTJ2lrs-TCPfwmD6kEahFFnb6zt8I/edit [manual:in-person-presentation-sign-up-missing]",
+   "title": "IS 515 Course Project Presentation",
    "grade": null,
    "drift": false,
    "needs_zack": false,
@@ -593,8 +593,8 @@
    "key": "IS_EXAM2",
    "status": "blocked_inperson",
    "date": "2026-12-17",
-   "note": "# Canvas 1452629, Exam 2, 100pts, due 2026-12-18T06:59:59Z (Dec 17 11:59pm MT), timed comprehensive take-home, NOT collaborative. Locked until Dec 12. Zack takes manually in a quiet window after Dec 12. [manual:named-exam-hard-rule-makes-any-exam-manual-despite-take-home]",
-   "title": "Canvas 1452629, Exam 2",
+   "note": "# IS 515 Exam 2, due Thu 2026-12-17 11:59pm MT. Canvas 1452629, 100pt. Unlocks Sat 2026-12-12 12:00am MT. Timed comprehensive take-home, NOT collaborative. Zack takes it manually in a quiet window between Dec 12 and Dec 17. [manual:named-exam-hard-rule-makes-any-exam-manual-despite-take-home]",
+   "title": "IS 515 Exam 2",
    "grade": {
     "canvas_id": 1452629,
     "name": "Exam 2",
@@ -633,5 +633,5 @@
   "final_score": 54.17,
   "final_grade": "E"
  },
- "built_at": "2026-12-07T00:23:48.466565+00:00"
+ "built_at": "2026-12-07T01:43:26.237150+00:00"
 }

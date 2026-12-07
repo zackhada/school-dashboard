@@ -446,11 +446,11 @@
    "actionable": false
   },
   {
-   "key": "CANVAS_1539377",
-   "status": "missing_from_ledger",
+   "key": "HRM_391_UNIT_3_EXAM_PART_1_OF_2_REMOTELY",
+   "status": "blocked_inperson",
    "date": "2026-12-08",
-   "note": "# In Canvas but no ledger row; runner must add it",
-   "title": "HRM 391 - Unit 3 Exam - Part 1 of 2 (Remotely Proctored)",
+   "note": "# HRM 391 Unit 3 Exam Part 1 of 2, due Tue 2026-12-08 11:59pm MT. Canvas 1539377, 50pt, remotely proctored. Opens Wed 2026-12-02 11:00am MT (unlock 2026-12-02T18:00Z, lock 2026-12-09T06:59:59Z). Zack takes BOTH parts. [manual:proctored]",
+   "title": "HRM 391 Unit 3 Exam Part 1 of 2",
    "grade": {
     "canvas_id": 1539377,
     "name": "HRM 391 - Unit 3 Exam - Part 1 of 2 (Remotely Proctored)",
@@ -467,22 +467,10 @@
     "my_submission": "",
     "comments": []
    },
-   "drift": true
-  },
-  {
-   "key": "HRM_REMAINING_EXAMS_AND_FINAL",
-   "status": "blocked_ask_zack",
-   "date": "2026-12-09",
-   "note": "# Exam 3 opens Wed Dec 9, closes Tue Dec 15. Final opens Sat Dec 12, closes Thu Dec 17. Both are Proctorio in Canvas and not published in Canvas yet, so this row has no Canvas link; they are Zack's own and the agent never answers or submits exam content. Exam 2 is DONE, 68/100 (2026-11-10). Verified 2026-11-11. TA FIRST: Julia Gazdik jgazdik3@student.byu.edu or Elise Owens eliselo@student.byu.edu. [manual:proctored-in-canvas-exams-zack-takes]",
-   "title": "Exam 3 opens Wed Dec 9",
-   "grade": null,
    "drift": false,
    "needs_zack": false,
    "needs_excerpt": null,
-   "judge": {
-    "verdict": "manual",
-    "why": "Requires the student in person."
-   },
+   "judge": null,
    "optional_ec": false,
    "surface": true,
    "actionable": true
@@ -490,9 +478,9 @@
   {
    "key": "HRM_391_UNIT_3_EXAM_PART_2_OF_2_REMOTELY",
    "status": "blocked_inperson",
-   "date": "2026-12-09",
-   "note": "# Canvas 1539537, 50pt, HRM 391 - Unit 3 Exam - Part 2 of 2 (Remotely Proctored) (proctored; drift-added 2026-12-01) [manual:proctored]",
-   "title": "HRM 391 - Unit 3 Exam - Part 2 of 2 (Remotely Proctored)",
+   "date": "2026-12-08",
+   "note": "# HRM 391 Unit 3 Exam Part 2 of 2, due Tue 2026-12-08 11:59pm MT. Canvas 1539537, 50pt, remotely proctored, same window as Part 1. Zack takes BOTH parts. [manual:proctored]",
+   "title": "HRM 391 Unit 3 Exam Part 2 of 2",
    "grade": {
     "canvas_id": 1539537,
     "name": "HRM 391 - Unit 3 Exam - Part 2 of 2 (Remotely Proctored)",
@@ -522,10 +510,10 @@
   },
   {
    "key": "UNIT_3_OBSERVATION_NOTEBOOK_DEFAULT_ORGA",
-   "status": "pending",
-   "date": "2026-12-09",
-   "note": "# Canvas 1537337, 30pt, Unit 3 Observation Notebook/Default Organization Entries (remote; drift-added 2026-12-01)",
-   "title": "Unit 3 Observation Notebook/Default Organization Entries",
+   "status": "blocked_ask_zack",
+   "date": "2026-12-08",
+   "note": "# Unit 3 Observation Notebook, due Tue 2026-12-08 11:59pm MT. Canvas 1537337, 30pt. Needs Zack's own three journal entries (Power/influence/leadership, Culture trace, Organizational Alignment), scanned or photographed and attached as ONE PDF. The agent cannot write or fabricate in-class journaling. [manual:needs-zacks-own-scanned-journal-entries]",
+   "title": "Unit 3 Observation Notebook",
    "grade": {
     "canvas_id": 1537337,
     "name": "Unit 3 Observation Notebook/Default Organization Entries",
@@ -547,28 +535,26 @@
    "needs_excerpt": null,
    "judge": null,
    "optional_ec": false,
-   "surface": false,
-   "actionable": false
-  }
- ],
- "unmatched_canvas": [
+   "surface": true,
+   "actionable": true
+  },
   {
-   "canvas_id": 1539377,
-   "name": "HRM 391 - Unit 3 Exam - Part 1 of 2 (Remotely Proctored)",
-   "due": null,
-   "lock_at": "2026-12-09T06:59:59Z",
-   "deadline": "2026-12-09T06:59:59Z",
-   "points": 50.0,
-   "status": "unsubmitted",
-   "score": null,
+   "key": "HRM_FINAL_EXAM",
+   "status": "blocked_inperson",
+   "date": "2026-12-17",
+   "note": "# HRM 391 Final Exam, due Thu 2026-12-17 11:59pm MT (Canvas Proctorio). Canvas module \"Final Exam | Open Dec. 9 - 17\": opens Wed 2026-12-09. Not published as an assignment yet (no Canvas link). 20% of the grade. Zack takes it; the agent never answers or submits exam content. [manual:proctored-final-exam-zack-takes]",
+   "title": "HRM 391 Final Exam",
    "grade": null,
-   "missing": false,
-   "submitted_at": null,
-   "submission_type": null,
-   "my_submission": "",
-   "comments": []
+   "drift": false,
+   "needs_zack": false,
+   "needs_excerpt": null,
+   "judge": null,
+   "optional_ec": false,
+   "surface": true,
+   "actionable": true
   }
  ],
+ "unmatched_canvas": [],
  "needs": null,
  "needs_unassigned": false,
  "course_id": 37899,
@@ -578,5 +564,5 @@
   "final_score": 48.27,
   "final_grade": "E"
  },
- "built_at": "2026-12-07T00:23:48.265790+00:00"
+ "built_at": "2026-12-07T01:43:26.141477+00:00"
 }

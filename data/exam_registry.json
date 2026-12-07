@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-12 (mirror of scripts/in_person_required.json)",
+ "updated": "2026-12-06 (live Canvas/Testing Center re-check: HRM Exam 3 closes Dec 8, HRM final opens Dec 9, IS Exam 2 due Dec 17, FIN Test 3 taken 48%, ECON final deadline per LS)",
  "items": [
   {
    "id": "strat-midterm-missed",
@@ -74,8 +74,8 @@
    "start": "2026-10-29T09:00:00",
    "end": "2026-10-29T09:30:00",
    "location": "",
-   "status": "upcoming",
-   "note": "Due Nov 1. Part A scored 85/100. It is a personal reflection on your own progress, so the draft needs your voice and your facts, not mine. Block 20 minutes to review and submit before Sunday night.",
+   "status": "done",
+   "note": "Part B submitted 2026-10-31 (Canvas 1466689, 100 pts).",
    "source": "Canvas assignment 1466689",
    "kind": "task"
   },
@@ -100,8 +100,8 @@
    "start": "2026-11-01T09:00:00",
    "end": "2026-11-01T10:00:00",
    "location": "",
-   "status": "upcoming",
-   "note": "Mid-term reflection, individual upload. Part A scored 85/100. In the ledger as automatable, but it is a reflection about his own progress so it may need his input.",
+   "status": "done",
+   "note": "Part B submitted 2026-10-31 (Canvas 1466689, 100 pts).",
    "source": "Canvas assignment 1466689",
    "kind": "task"
   },
@@ -139,9 +139,9 @@
    "start": "2026-11-13T08:00:00",
    "end": "2026-11-16T18:00:00",
    "location": "BYU Testing Center",
-   "status": "upcoming",
-   "note": "Testing Center: opens Fri Nov 13 8:00am, $5.00 late fee from Mon Nov 16 11:00am, closes Mon Nov 16 6:00pm. This is the exam that decides FIN 201: Test 1 was 45% and Test 2 was 56%, and the three tests plus the final are about 82% of the grade. Covers Topics 2, 3, 4.",
-   "source": "testing.byu.edu /my-exams?course=FIN201002 and /personal-report, read 2026-10-25",
+   "status": "done",
+   "note": "TAKEN Fri 2026-11-13 11:11am, scored 12/25 = 48% (testing.byu.edu /personal-report, read 2026-12-06). Window was Nov 13 8:00am to Nov 16 6:00pm.",
+   "source": "testing.byu.edu /personal-report, read 2026-12-06",
    "kind": "exam"
   },
   {
@@ -152,8 +152,8 @@
    "start": "2026-11-17T09:00:00",
    "end": "2026-11-17T23:59:00",
    "location": "",
-   "status": "upcoming",
-   "note": "CORRECTED 2026-11-04 from live Canvas: assignment 1517xxx style row \"Market Entry Strategy Assignment\" is 60 pts, due Tue Nov 17 11:59pm MT, submission is a video upload and only one team member submits. The syllabus said Session 19 (Thu Nov 5); Canvas is the authority and gives two extra weeks. Deck plus one-take script already built in strat392/market_entry_lab/ (Raising Cane's -> Japan). Team is Group 19. Remaining: record, upload, then two peer responses.",
+   "status": "done",
+   "note": "Team video submitted 2026-11-17 by Calvin Skinner; Zack's segment and the 8-slide deck were used (Canvas 1519226, 60 pts).",
    "source": "strat392 Canvas syllabus body, Assignments section",
    "kind": "task"
   },
@@ -165,22 +165,22 @@
    "start": "2026-11-22T09:00:00",
    "end": "2026-11-21T23:59:00",
    "location": "",
-   "status": "upcoming",
-   "note": "Canvas 1513919, 100 pts, group analysis plus individual reflection, due Sat Nov 21 11:59pm MT (Canvas due_at read 2026-11-04). Needs the group inputs and his own accounting before upload.",
+   "status": "done",
+   "note": "Part 2 group paper submitted 2026-11-16 (Canvas 1513919, 100 pts).",
    "source": "Canvas assignments API 2026-10-25",
    "kind": "task"
   },
   {
    "id": "is-course-project",
    "course": "IS 515",
-   "title": "IS 515 Course Project workbook (25 pts) due Nov 30; present Dec 9",
+   "title": "IS 515 Course Project workbook (submitted) + presentation Dec 9",
    "points": 0,
    "start": "2026-11-30T09:00:00",
-   "end": "2026-11-30T23:59:00",
+   "end": "2026-12-09T23:59:00",
    "location": "",
    "status": "upcoming",
-   "note": "Canvas row now exists: \"Course Project\", 25 pts, online_upload, due Mon Nov 30 11:59pm MT. Must also present in class Dec 9 or to a TA, sign-up required.",
-   "source": "Canvas page Course Project Overview, course 38674",
+   "note": "Workbook submitted 2026-11-29 (Canvas 1452627, 25 pts). STILL OPEN: in-class presentation Dec 9 or to a TA, sign-up required. Zack is NOT on the sign-up sheet as of 2026-12-06.",
+   "source": "Canvas 1452627 + the course presentation sign-up sheet, read 2026-12-06",
    "kind": "task"
   },
   {
@@ -199,14 +199,14 @@
   {
    "id": "hrm-exam3",
    "course": "HRM 391",
-   "title": "HRM 391 Exam 3 (Canvas, Proctorio)",
-   "points": 0,
-   "start": "2026-12-09T00:00:00",
-   "end": "2026-12-15T23:59:00",
+   "title": "HRM 391 Exam 3 (Canvas, Proctorio) - BOTH parts",
+   "points": 100,
+   "start": "2026-12-02T11:00:00",
+   "end": "2026-12-08T23:59:00",
    "location": "Canvas, Proctorio",
    "status": "upcoming",
-   "note": "Window from the Canvas module title \"Exam 3 | Open Dec. 9 - 15\". Proctored, Zack takes it.",
-   "source": "Canvas API courses/37899 modules 428264, read 2026-11-04",
+   "note": "LIVE NOW and CLOSES Tue 2026-12-08 11:59pm MT. Canvas 1539377 (Part 1 of 2) + 1539537 (Part 2 of 2), 50 pts each, Proctorio. Opens Wed Dec 2 11:00am (Canvas unlock 2026-12-02T18:00Z, lock 2026-12-09T06:59:59Z; TA announcement 2026-12-02). Zack must take BOTH parts. TA FIRST: Julia Gazdik jgazdik3@student.byu.edu or Elise Owens eliselo@student.byu.edu.",
+   "source": "Canvas API courses/37899 assignments 1539377/1539537 + announcement 2026-12-02, read 2026-12-06",
    "kind": "exam"
   },
   {
@@ -240,12 +240,12 @@
    "course": "HRM 391",
    "title": "HRM 391 Final Exam (Canvas, Proctorio)",
    "points": 0,
-   "start": "2026-12-12T00:00:00",
+   "start": "2026-12-09T00:00:00",
    "end": "2026-12-17T23:59:00",
    "location": "Canvas, Proctorio",
    "status": "upcoming",
-   "note": "Window from the Canvas module title \"Final Exam | Open Dec. 12 - 17\". Proctored, Zack takes it.",
-   "source": "Canvas API courses/37899 modules 428265, read 2026-11-04",
+   "note": "Canvas module \"Final Exam | Open Dec. 9 - 17\": opens Wed 2026-12-09, closes Thu 2026-12-17 11:59pm MT. Proctored; not published as an assignment yet. Zack takes it.",
+   "source": "Canvas API courses/37899 module 428265, read 2026-12-06",
    "kind": "exam"
   },
   {
@@ -253,12 +253,12 @@
    "course": "ECON 110",
    "title": "ECON 110 Final Exam (Testing Center)",
    "points": 225,
-   "start": "2026-12-12T08:00:00",
-   "end": "2026-12-17T17:00:00",
+   "start": "2026-12-10T18:00:00",
+   "end": "2026-12-10T18:00:00",
    "location": "BYU Testing Center",
    "status": "upcoming",
-   "note": "Comprehensive, in the Testing Center during finals week, window Dec 12-17. 35% of the course. Late fee after 2pm on the last day.",
-   "source": "econ110 Syllabus.txt lines 165-168, 279",
+   "note": "Learning Suite gradebook due Thu 2026-12-10 6:00pm MST, and LS says the final is administered by the Testing Center. The Testing Center /my-exams page has NOT posted an ECON 110 final row yet (only Midterm 1/2 as of 2026-12-06). The syllabus outline says finals week Dec 12-17 with a $5 late fee after 2pm on the last day. Treat Dec 10 6:00pm as the safe deadline and confirm the posted window at testing.byu.edu before then. Comprehensive, 225 pts, 35% of grade.",
+   "source": "Learning Suite gradebook + Testing Center /my-exams, read 2026-12-06",
    "kind": "exam"
   },
   {
@@ -279,12 +279,12 @@
    "course": "IS 515",
    "title": "IS 515 Exam 2 (take-home, non-collaborative)",
    "points": 100,
-   "start": "2026-12-12T08:00:00",
-   "end": "2026-12-18T23:59:00",
+   "start": "2026-12-12T00:00:00",
+   "end": "2026-12-17T23:59:00",
    "location": "",
    "status": "upcoming",
-   "note": "Timed comprehensive take-home, individual only, 100 pts. Locked until Dec 12, due Dec 18. Zack takes it in one quiet block, not automatable.",
-   "source": "Canvas assignment Exam 2, course 38674",
+   "note": "Canvas 1452629, 100 pts. Unlocks Sat 2026-12-12 12:00am MT, due Thu 2026-12-17 11:59pm MT (due_at 2026-12-18T06:59:59Z). Timed comprehensive take-home, individual only. Zack takes it in one quiet block, not automatable.",
+   "source": "Canvas assignment 1452629, read 2026-12-06",
    "kind": "exam"
   },
   {
@@ -296,7 +296,7 @@
    "end": "2026-12-18T17:00:00",
    "location": "",
    "status": "unconfirmed",
-   "note": "210 of 700 points (30%). Cumulative with emphasis on Sessions 14-27. Date and location follow the university final exam schedule and are not posted yet. Confirm on Canvas or the BYU final schedule.",
+   "note": "210 of 700 points (30%). Cumulative with emphasis on Sessions 14-27. Date and location follow the university final exam schedule (finals week Dec 14-18); the exact slot is not posted in Canvas yet. Last class is Tue Dec 15. Confirm with the TA/professor.",
    "source": "strat392 Canvas syllabus body, Final Exam (210 points)",
    "kind": "exam"
   },
@@ -306,12 +306,25 @@
    "title": "STRAT 392 Strategy Journal due (50 pts)",
    "points": 50,
    "start": "2026-12-15T09:00:00",
-   "end": "2026-12-15T10:00:00",
+   "end": "2026-12-15T23:59:00",
    "location": "TNRB 1051",
    "status": "upcoming",
-   "note": "Due the last day of class, Tuesday Dec 15. Personal entries on applying strategy to his own life. Not in Canvas yet.",
-   "source": "strat392 Canvas syllabus body, Strategy Journal (50 points)",
+   "note": "Due the last day of class, Tue 2026-12-15 11:59pm MT. Canvas 1524494 + 1524497, 25 pts each. Both UNLOCKED as of 2026-12-06; drafts are ready in strat392/journal/.",
+   "source": "Canvas assignments 1524494/1524497, read 2026-12-06",
    "kind": "task"
+  },
+  {
+   "id": "rel-become-part-c",
+   "course": "REL C 333",
+   "title": "REL C 333 Become Project Part C - Final Examination",
+   "points": 100,
+   "start": "2026-12-17T17:00:00",
+   "end": "2026-12-17T17:00:00",
+   "location": "",
+   "status": "upcoming",
+   "note": "Canvas 1466692, 100 pts, online_upload. due_at/lock_at 2026-12-18T00:00:00Z = Thu 2026-12-17 5:00pm MT. Final exam content: Zack writes and submits it; the agent never does.",
+   "source": "Canvas assignment 1466692, read 2026-12-06",
+   "kind": "exam"
   }
  ]
 }
