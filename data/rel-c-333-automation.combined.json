@@ -1471,7 +1471,7 @@
    "needs_excerpt": "In person (remaining):\n- Attendance Checks (10pts each) on 12/1, 12/3, 12/8, 12/10: in-class LTI checks TTh 12:00-12:50pm, Fox, MARB 109.\n- Pre-class study and Padlet sharing (10pts each) are remote and the agent does them.",
    "judge": {
     "verdict": "manual",
-    "why": "Named attendance check; attendance is recorded in the classroom"
+    "why": "Named attendance check; attendance is recorded in the classroom, so manual per hard rule."
    },
    "optional_ec": false,
    "surface": true,
@@ -1570,7 +1570,7 @@
    "needs_excerpt": "In person (remaining):\n- Attendance Checks (10pts each) on 12/1, 12/3, 12/8, 12/10: in-class LTI checks TTh 12:00-12:50pm, Fox, MARB 109.\n- Pre-class study and Padlet sharing (10pts each) are remote and the agent does them.",
    "judge": {
     "verdict": "manual",
-    "why": "Named attendance check; attendance is recorded in the classroom"
+    "why": "Named attendance check; attendance is recorded in the classroom, so manual per hard rule."
    },
    "optional_ec": false,
    "surface": true,
@@ -1603,7 +1603,7 @@
    "needs_excerpt": null,
    "judge": {
     "verdict": "manual",
-    "why": "Name is a final examination; exams are manual even with online_upload"
+    "why": "Named final examination; an item named as an exam is manual even with an online upload box."
    },
    "optional_ec": false,
    "surface": true,
@@ -1620,5 +1620,5 @@
   "final_score": 66.05,
   "final_grade": "D"
  },
- "built_at": "2026-12-06T23:40:12.624186+00:00"
+ "built_at": "2026-12-07T00:23:48.382609+00:00"
 }
