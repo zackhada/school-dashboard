@@ -153,7 +153,7 @@
    "owner": "agent",
    "covered": true,
    "ledger_key": "UNIT_3_OBSERVATION_NOTEBOOK_DEFAULT_ORGA",
-   "ledger_status": "blocked_ask_zack"
+   "ledger_status": "blocked_needs_zack"
   },
   {
    "course": "PSE 390",

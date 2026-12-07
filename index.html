@@ -395,6 +395,11 @@ Promise.all(REPOS.map(function(pair){
     }
     var all = [];
     (a.closing_soon || []).forEach(function(x){
+      // Attendance and participation quizzes are class presence, not a task
+      // (Zack 2026-12-06: "everything other than attendance"). They are graded
+      // in the room and cannot be submitted online, so keep them out of this
+      // list even though the audit still records them as a safety net.
+      if (/attendance|participation quiz/i.test(x.assignment || '')) return;
       all.push({cls: x.course, title: x.assignment, d: x.due, when: mtnDay(x.due),
                 kind: x.deadline_kind || 'due', pts: x.points,
                 st: (x.owner === 'zack' ? 'you have to do this one \u00b7 ' : '') +
