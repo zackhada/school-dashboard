@@ -129,9 +129,9 @@
   },
   {
    "key": "STRATEGY_JOURNAL",
-   "status": "pending",
+   "status": "done",
    "date": "2026-12-15",
-   "note": "# Canvas has this as two uploads, 1524494 and 1524497, 25 pts each, both due Tue 2026-12-15 11:59pm MT. Both are UNLOCKED as of 2026-12-06 (locked_for_user=false). DRAFTS DONE 2026-11-19 in Zack's voice from his 2020 seminary writing and Sept 2021 talk: journal/Strategy_Journal_1_Hada.docx (1,890 words) and journal/Strategy_Journal_2_Hada.docx (1,265 words), builder journal/build_strategy_journal.py. Upload the two docx files as they are and verify the attachments. Do not rewrite them."
+   "note": "# HISTORY PLACEHOLDER row for the 50-pt Strategy Journal; the real uploads are STRATEGY_JOURNAL_1 (Canvas 1524494) and STRATEGY_JOURNAL_2 (Canvas 1524497), both due Tue 2026-12-15 11:59pm MT. Both are UNLOCKED as of 2026-12-06. Drafts: journal/Strategy_Journal_1_Hada.docx and journal/Strategy_Journal_2_Hada.docx. Marked done so the runner does not upload the same journal a third time."
   },
   {
    "key": "STRATEGY_JOURNAL_1",

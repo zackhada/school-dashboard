@@ -627,11 +627,26 @@
   },
   {
    "key": "STRATEGY_JOURNAL",
-   "status": "pending",
+   "status": "done",
    "date": "2026-12-15",
-   "note": "# Canvas has this as two uploads, 1524494 and 1524497, 25 pts each, both due Tue 2026-12-15 11:59pm MT. Both are UNLOCKED as of 2026-12-06 (locked_for_user=false). DRAFTS DONE 2026-11-19 in Zack's voice from his 2020 seminary writing and Sept 2021 talk: journal/Strategy_Journal_1_Hada.docx (1,890 words) and journal/Strategy_Journal_2_Hada.docx (1,265 words), builder journal/build_strategy_journal.py. Upload the two docx files as they are and verify the attachments. Do not rewrite them.",
-   "title": "Canvas has this as two uploads, 1524494 and 1524497, each, both",
-   "grade": null,
+   "note": "# HISTORY PLACEHOLDER row for the 50-pt Strategy Journal; the real uploads are STRATEGY_JOURNAL_1 (Canvas 1524494) and STRATEGY_JOURNAL_2 (Canvas 1524497), both due Tue 2026-12-15 11:59pm MT. Both are UNLOCKED as of 2026-12-06. Drafts: journal/Strategy_Journal_1_Hada.docx and journal/Strategy_Journal_2_Hada.docx. Marked done so the runner does not upload the same journal a third time.",
+   "title": "HISTORY PLACEHOLDER row for the 50-pt Strategy Journal; the real uploads are STRATEGY_JOURNAL_1 (Canvas 1524494) and STRATEGY_JOURNAL_2 (Canvas 1524497), both",
+   "grade": {
+    "canvas_id": 1524494,
+    "name": "Strategy Journal 1",
+    "due": "2026-12-16T06:59:59Z",
+    "lock_at": null,
+    "deadline": "2026-12-16T06:59:59Z",
+    "points": 25.0,
+    "status": "unsubmitted",
+    "score": null,
+    "grade": null,
+    "missing": false,
+    "submitted_at": null,
+    "submission_type": null,
+    "my_submission": "",
+    "comments": []
+   },
    "drift": false,
    "needs_zack": false,
    "needs_excerpt": null,
@@ -647,8 +662,8 @@
    "note": "# Canvas 1524494, 25pt online_upload. Draft ready at journal/Strategy_Journal_1_Hada.docx. UNLOCKED as of 2026-12-06; upload the existing file and verify the attachment. Do not rewrite.",
    "title": "Canvas 1524494, online_upload. Draft ready at journal/Strategy_Journal_1_Hada.docx. UNLOCKED as of 2026-12-06; upload the existing file and verify the attachment. Do not rewrite.",
    "grade": {
-    "canvas_id": 1524494,
-    "name": "Strategy Journal 1",
+    "canvas_id": 1524497,
+    "name": "Strategy Journal 2",
     "due": "2026-12-16T06:59:59Z",
     "lock_at": null,
     "deadline": "2026-12-16T06:59:59Z",
@@ -676,22 +691,7 @@
    "date": "2026-12-15",
    "note": "# Canvas 1524497, 25pt online_upload. Draft ready at journal/Strategy_Journal_2_Hada.docx. UNLOCKED as of 2026-12-06; upload the existing file and verify the attachment. Do not rewrite.",
    "title": "Canvas 1524497, online_upload. Draft ready at journal/Strategy_Journal_2_Hada.docx. UNLOCKED as of 2026-12-06; upload the existing file and verify the attachment. Do not rewrite.",
-   "grade": {
-    "canvas_id": 1524497,
-    "name": "Strategy Journal 2",
-    "due": "2026-12-16T06:59:59Z",
-    "lock_at": null,
-    "deadline": "2026-12-16T06:59:59Z",
-    "points": 25.0,
-    "status": "unsubmitted",
-    "score": null,
-    "grade": null,
-    "missing": false,
-    "submitted_at": null,
-    "submission_type": null,
-    "my_submission": "",
-    "comments": []
-   },
+   "grade": null,
    "drift": false,
    "needs_zack": false,
    "needs_excerpt": null,
@@ -711,5 +711,5 @@
   "final_score": 82.29,
   "final_grade": "B-"
  },
- "built_at": "2026-12-07T01:46:44.429090+00:00"
+ "built_at": "2026-12-07T02:03:40.695326+00:00"
 }
