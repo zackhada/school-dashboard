@@ -447,9 +447,9 @@
   },
   {
    "key": "HRM_391_UNIT_3_EXAM_PART_1_OF_2_REMOTELY",
-   "status": "blocked_inperson",
+   "status": "done",
    "date": "2026-12-08",
-   "note": "# HRM 391 Unit 3 Exam Part 1 of 2, due Tue 2026-12-08 11:59pm MT. Canvas 1539377, 50pt, remotely proctored. Opens Wed 2026-12-02 11:00am MT (unlock 2026-12-02T18:00Z, lock 2026-12-09T06:59:59Z). Zack takes BOTH parts. [manual:proctored]",
+   "note": "# HRM 391 Unit 3 Exam Part 1 of 2, due Tue 2026-12-08 11:59pm MT. Canvas 1539377, 50pt, remotely proctored. Opens Wed 2026-12-02 11:00am MT (unlock 2026-12-02T18:00Z, lock 2026-12-09T06:59:59Z). Zack takes BOTH parts. [manual:proctored] (audited 2026-12-07: already graded in Canvas)",
    "title": "HRM 391 Unit 3 Exam Part 1 of 2",
    "grade": {
     "canvas_id": 1539377,
@@ -472,14 +472,14 @@
    "needs_excerpt": null,
    "judge": null,
    "optional_ec": false,
-   "surface": true,
-   "actionable": true
+   "surface": false,
+   "actionable": false
   },
   {
    "key": "HRM_391_UNIT_3_EXAM_PART_2_OF_2_REMOTELY",
-   "status": "blocked_inperson",
+   "status": "done",
    "date": "2026-12-08",
-   "note": "# HRM 391 Unit 3 Exam Part 2 of 2, due Tue 2026-12-08 11:59pm MT. Canvas 1539537, 50pt, remotely proctored, same window as Part 1. Zack takes BOTH parts. [manual:proctored]",
+   "note": "# HRM 391 Unit 3 Exam Part 2 of 2, due Tue 2026-12-08 11:59pm MT. Canvas 1539537, 50pt, remotely proctored, same window as Part 1. Zack takes BOTH parts. [manual:proctored] (audited 2026-12-07: already graded in Canvas)",
    "title": "HRM 391 Unit 3 Exam Part 2 of 2",
    "grade": {
     "canvas_id": 1539537,
@@ -505,8 +505,8 @@
     "why": "Requires the student in person."
    },
    "optional_ec": false,
-   "surface": true,
-   "actionable": true
+   "surface": false,
+   "actionable": false
   },
   {
    "key": "UNIT_3_OBSERVATION_NOTEBOOK_DEFAULT_ORGA",
@@ -564,5 +564,5 @@
   "final_score": 48.27,
   "final_grade": "E"
  },
- "built_at": "2026-12-07T08:18:48.768843+00:00"
+ "built_at": "2026-12-08T02:03:59.902980+00:00"
 }

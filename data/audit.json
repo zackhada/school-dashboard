@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07",
+ "generated": "2026-12-08",
  "missed": [],
  "exam_windows": [
   {
@@ -121,42 +121,6 @@
  ],
  "closing_soon": [
   {
-   "course": "HRM 391",
-   "assignment": "HRM 391 - Unit 3 Exam - Part 1 of 2 (Remotely Proctored)",
-   "due": "2026-12-08",
-   "points": 50.0,
-   "canvas_id": 1539377,
-   "deadline_kind": "locks",
-   "owner": "zack",
-   "covered": true,
-   "ledger_key": "HRM_391_UNIT_3_EXAM_PART_1_OF_2_REMOTELY",
-   "ledger_status": "blocked_inperson"
-  },
-  {
-   "course": "HRM 391",
-   "assignment": "HRM 391 - Unit 3 Exam - Part 2 of 2 (Remotely Proctored)",
-   "due": "2026-12-08",
-   "points": 50.0,
-   "canvas_id": 1539537,
-   "deadline_kind": "locks",
-   "owner": "zack",
-   "covered": true,
-   "ledger_key": "HRM_391_UNIT_3_EXAM_PART_2_OF_2_REMOTELY",
-   "ledger_status": "blocked_inperson"
-  },
-  {
-   "course": "HRM 391",
-   "assignment": "Unit 3 Observation Notebook/Default Organization Entries",
-   "due": "2026-12-08",
-   "points": 30.0,
-   "canvas_id": 1537337,
-   "deadline_kind": "due",
-   "owner": "agent",
-   "covered": true,
-   "ledger_key": "UNIT_3_OBSERVATION_NOTEBOOK_DEFAULT_ORGA",
-   "ledger_status": "blocked_needs_zack"
-  },
-  {
    "course": "PSE 390",
    "assignment": "Participation Quiz 12.08",
    "due": "2026-12-08",
@@ -223,7 +187,7 @@
  "testing_center_error": "testing-center-helper-missing (no school-healer/scripts/testing_center.py next to this repo)",
  "exam_windows_source": "registry",
  "ledger_deadlines": {
-  "generated": "2026-12-07T01:18:48.704103-07:00",
+  "generated": "2026-12-07T19:03:59.844368-07:00",
   "items": [
    {
     "repo": "econ110-automation",
@@ -231,7 +195,7 @@
     "title": "Christensen Quiz 5pt",
     "close": "2026-12-09T23:59-0700",
     "close_local": "2026-12-09 23:59 MT",
-    "hours": 70.7,
+    "hours": 52.9,
     "level": "WATCH"
    }
   ]
