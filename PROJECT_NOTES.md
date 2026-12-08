@@ -250,3 +250,30 @@ queue drain when it wakes. Two changes so the system matches that:
   codes (the 2026-10-09 lockout). A hash-based version was tried first and
   collided into only three distinct offsets, so the offsets are hardcoded off
   the 9240-9246 port assignment.
+
+## 2026-12-08 dashboard refresh: four things were wrong, all fixed
+1. **audit.json was not valid JSON.** A concurrent write left git conflict
+   markers (`<<<<<<< Updated upstream`) in the published file, so anything
+   parsing it would throw. `push_data.sh` reported "pushed on attempt 1", which
+   is why this went unnoticed: only 3 lines were added instead of the file being
+   replaced. Restored the clean scrape output and verified origin parses.
+   LESSON: after any dashboard data push, fetch the published JSON and parse it.
+2. **The Canvas token in the secret was dead** (HTTP 401 on all five courses,
+   reported in `canvas_errors`). The local `mcom/.env` token still worked, so the
+   secret had drifted. Re-set `CANVAS_TOKEN` on school-dashboard and the five
+   Canvas class repos. `canvas_errors` is now 0.
+3. **date_drift had a false-positive bug.** It compared `abs(ledger - due)`, so
+   the deliberate day-before scheduling (STRAT journals at 12-13 against a 12-15
+   due date) was reported as drift, and it paired the HRM final row with the
+   already-graded Unit 3 Part 1. Now it only reports when the ledger date is
+   LATER than the Canvas due (the dangerous direction) or more than 14 days
+   early, and never for a `done` row or a scored item.
+4. **health.json said the spare Mac was silent** because the host-agent
+   heartbeat was a week old. The agent reported `state = running` but had stopped
+   writing, so `healthy` was false with 9/9 runners online. `launchctl kickstart`
+   through the `host-command.yml` channel fixed it: heartbeat is live again and
+   `healthy: true`.
+- Exam registry corrected at the same time: IS workbook + video and the STRAT
+  journals marked done, the ECON final relabelled (the Testing Center has no
+  ECON final, only Midterms 1 and 2), and PHY S 100 marked resolved with the $20
+  fee left as a billing item.
