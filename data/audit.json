@@ -100,7 +100,7 @@
  ],
  "closing_soon": [],
  "ledger_gaps": [],
- "testing_center_error": "testing-center-helper-missing (no school-healer/scripts/testing_center.py next to this repo)",
+ "testing_center_error": "testing-center-no-chrome (could not reach a headless DevTools port)",
  "exam_windows_source": "registry",
  "canvas_errors": [
   {
@@ -118,9 +118,13 @@
   {
    "strat392-automation": "HTTP Error 401: Unauthorized"
   }
+<<<<<<< Updated upstream
  ],
  "ledger_deadlines": {
   "generated": "2026-12-08T13:13:18.621141-07:00",
   "items": []
  }
+=======
+ ]
+>>>>>>> Stashed changes
 }
