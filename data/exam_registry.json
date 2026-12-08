@@ -204,9 +204,9 @@
    "start": "2026-12-02T11:00:00",
    "end": "2026-12-08T23:59:00",
    "location": "Canvas, Proctorio",
-   "status": "upcoming",
-   "note": "LIVE NOW and CLOSES Tue 2026-12-08 11:59pm MT. Canvas 1539377 (Part 1 of 2) + 1539537 (Part 2 of 2), 50 pts each, Proctorio. Opens Wed Dec 2 11:00am (Canvas unlock 2026-12-02T18:00Z, lock 2026-12-09T06:59:59Z; TA announcement 2026-12-02). Zack must take BOTH parts. TA FIRST: Julia Gazdik jgazdik3@student.byu.edu or Elise Owens eliselo@student.byu.edu.",
-   "source": "Canvas API courses/37899 assignments 1539377/1539537 + announcement 2026-12-02, read 2026-12-06",
+   "status": "done",
+   "note": "TAKEN 2026-12-07. Canvas 1539377 (Part 1 of 2) submitted 05:33pm MT, graded 42.5/50; Canvas 1539537 (Part 2 of 2) submitted 05:43pm MT, graded 30/50. Total 72.5/100. Real window was Dec 2 11:00am - Dec 8 11:59pm MT (unlock 2026-12-02T18:00Z, lock 2026-12-09T06:59:59Z), not Dec 9-15. Nothing left to do.",
+   "source": "Canvas API courses/37899 assignments 1539377/1539537 + submissions, read 2026-12-07",
    "kind": "exam"
   },
   {
@@ -239,13 +239,13 @@
    "id": "hrm-final-exam",
    "course": "HRM 391",
    "title": "HRM 391 Final Exam (Canvas, Proctorio)",
-   "points": 0,
+   "points": 100,
    "start": "2026-12-09T00:00:00",
    "end": "2026-12-17T23:59:00",
    "location": "Canvas, Proctorio",
    "status": "upcoming",
-   "note": "Canvas module \"Final Exam | Open Dec. 9 - 17\": opens Wed 2026-12-09, closes Thu 2026-12-17 11:59pm MT. Proctored; not published as an assignment yet. Zack takes it.",
-   "source": "Canvas API courses/37899 module 428265, read 2026-12-06",
+   "note": "Window is Dec 9 - Dec 17 11:59pm MT (Canvas module \"Final Exam | Open Dec. 9 - 17\" plus the \"Key Dates this Semester\" page), so Dec 9-12 is available and sitting it before the 13th is confirmed feasible. NOT a corrected Dec 12 start. Format from the course's own study guide: 100 points, seven major questions, short written responses in separate answer fields, 120 minutes, closed-book, proctored, completed independently, Summit Home Services case supplied inside the exam. Proctorio verified installed and working on Zack's Chrome (extension 1.5.26177.67; he took a Proctorio exam 20 minutes earlier). STILL NOT PUBLISHED: as of Dec 7 06:00pm MT there is no final exam quiz or assignment in Canvas at all (checked assignments + quizzes endpoints), so no attempt can be started until it appears. Dry run available: Canvas 1548204 \"HRM 391 - Final Exam Practice\" (0 points, Proctorio external tool, closes Dec 17) to confirm the proctoring flow. Prep files downloaded to hrm391/final_exam_prep/. Zack takes the final; the agent never answers or submits exam content.",
+   "source": "Canvas API courses/37899 modules + assignments + quizzes + files 14645609/14645610, read 2026-12-07",
    "kind": "exam"
   },
   {
