@@ -1281,10 +1281,10 @@
   },
   {
    "key": "ECON_CHRISTENSEN_QUIZ",
-   "status": "pending",
+   "status": "done",
    "date": "2026-12-09",
-   "note": "# Christensen Quiz 5pt",
-   "title": "Christensen Quiz",
+   "note": "# Christensen Quiz 5pt: submitted Dec 8 11:10am MST, 5/5 (reading self-report True + three-idea essay on purpose, resource allocation, marginal-cost trap)",
+   "title": "Christensen Quiz : submitted Dec 8 MST, 5/5",
    "grade": {
     "name": "Christensen Quiz --",
     "due": "2026-12-09T15:00:00",
@@ -1363,5 +1363,5 @@
   "current_score": 68.18,
   "source": "learning-suite-points"
  },
- "built_at": "2026-12-08T02:04:00.088045+00:00"
+ "built_at": "2026-12-08T18:11:25.195865+00:00"
 }

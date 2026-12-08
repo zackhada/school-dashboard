@@ -608,32 +608,14 @@
    "actionable": false
   },
   {
-   "key": "STRAT_FINAL_EXAM",
-   "status": "blocked_inperson",
-   "date": "2026-12-14",
-   "note": "# STRAT 392 Final Exam, due date per the university final exam schedule (finals week Dec 14-18). 210 pts, 30% of the grade, cumulative with emphasis on Sessions 14-27. Exact slot not posted in Canvas yet; last class is Tue Dec 15. Confirm room/time with the TA/professor. Zack takes it in person. [manual:in-person-final-exam-syllabus-date]",
-   "title": "STRAT 392 Final Exam",
-   "grade": null,
-   "drift": false,
-   "needs_zack": false,
-   "needs_excerpt": null,
-   "judge": {
-    "verdict": "manual",
-    "why": "Name is Final Exam; syllabus marks in-person cumulative final, no online submission"
-   },
-   "optional_ec": false,
-   "surface": true,
-   "actionable": true
-  },
-  {
    "key": "STRATEGY_JOURNAL_1",
    "status": "pending",
-   "date": "2026-12-15",
-   "note": "# Strategy Journal 1, due Tue 2026-12-15 11:59pm MT. Canvas 1524494, 25pt online_upload. Draft ready at journal/Strategy_Journal_1_Hada.docx (1,890 words). UNLOCKED as of 2026-12-06; upload the existing file and verify the attachment. Do not rewrite.",
+   "date": "2026-12-13",
+   "note": "# Strategy Journal 1, due Tue 2026-12-15 11:59pm MT. Canvas 1524494, 25pt online_upload. Draft ready at journal/Strategy_Journal_1_Hada.docx (1,890 words). UNLOCKED as of 2026-12-06; upload the existing file and verify the attachment. Do not rewrite. | moved from 12-15 to 12-13: due 2026-12-16T06:59Z and the day-before rule needs it finished 24h early; 50 pts total and STRAT is already a credit risk.",
    "title": "Strategy Journal 1",
    "grade": {
-    "canvas_id": 1524494,
-    "name": "Strategy Journal 1",
+    "canvas_id": 1524497,
+    "name": "Strategy Journal 2",
     "due": "2026-12-16T06:59:59Z",
     "lock_at": null,
     "deadline": "2026-12-16T06:59:59Z",
@@ -658,12 +640,27 @@
   {
    "key": "STRATEGY_JOURNAL_2",
    "status": "pending",
-   "date": "2026-12-15",
-   "note": "# Strategy Journal 2, due Tue 2026-12-15 11:59pm MT. Canvas 1524497, 25pt online_upload. Draft ready at journal/Strategy_Journal_2_Hada.docx (1,265 words). UNLOCKED as of 2026-12-06; upload the existing file and verify the attachment. Do not rewrite.",
+   "date": "2026-12-13",
+   "note": "# Strategy Journal 2, due Tue 2026-12-15 11:59pm MT. Canvas 1524497, 25pt online_upload. Draft ready at journal/Strategy_Journal_2_Hada.docx (1,265 words). UNLOCKED as of 2026-12-06; upload the existing file and verify the attachment. Do not rewrite. | moved from 12-15 to 12-13: due 2026-12-16T06:59Z and the day-before rule needs it finished 24h early; 50 pts total and STRAT is already a credit risk.",
    "title": "Strategy Journal 2",
+   "grade": null,
+   "drift": false,
+   "needs_zack": false,
+   "needs_excerpt": null,
+   "judge": null,
+   "optional_ec": false,
+   "surface": false,
+   "actionable": false
+  },
+  {
+   "key": "STRAT_FINAL_EXAM",
+   "status": "blocked_inperson",
+   "date": "2026-12-14",
+   "note": "# STRAT 392 Final Exam, due date per the university final exam schedule (finals week Dec 14-18). 210 pts, 30% of the grade, cumulative with emphasis on Sessions 14-27. Exact slot not posted in Canvas yet; last class is Tue Dec 15. Confirm room/time with the TA/professor. Zack takes it in person. [manual:in-person-final-exam-syllabus-date]",
+   "title": "STRAT 392 Final Exam",
    "grade": {
-    "canvas_id": 1524497,
-    "name": "Strategy Journal 2",
+    "canvas_id": 1524494,
+    "name": "Strategy Journal 1",
     "due": "2026-12-16T06:59:59Z",
     "lock_at": null,
     "deadline": "2026-12-16T06:59:59Z",
@@ -680,10 +677,13 @@
    "drift": false,
    "needs_zack": false,
    "needs_excerpt": null,
-   "judge": null,
+   "judge": {
+    "verdict": "manual",
+    "why": "Name is Final Exam; syllabus marks in-person cumulative final, no online submission"
+   },
    "optional_ec": false,
-   "surface": false,
-   "actionable": false
+   "surface": true,
+   "actionable": true
   }
  ],
  "unmatched_canvas": [],
@@ -696,5 +696,5 @@
   "final_score": 82.29,
   "final_grade": "B-"
  },
- "built_at": "2026-12-08T02:03:59.916160+00:00"
+ "built_at": "2026-12-08T18:11:24.911089+00:00"
 }

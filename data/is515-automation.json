@@ -119,19 +119,19 @@
    "key": "IS_EXAM2",
    "status": "blocked_inperson",
    "date": "2026-12-17",
-   "note": "# IS 515 Exam 2, due Thu 2026-12-17 11:59pm MT. Canvas 1452629, 100pt. Unlocks Sat 2026-12-12 12:00am MT. Timed comprehensive take-home, NOT collaborative. Zack takes it manually in a quiet window between Dec 12 and Dec 17. [manual:named-exam-hard-rule-makes-any-exam-manual-despite-take-home]"
+   "note": "# Canvas 1452629, Exam 2, 100pts, due 2026-12-18T06:59:59Z (Dec 17 11:59pm MT), timed comprehensive take-home, NOT collaborative. Locked until Dec 12. Zack takes manually in a quiet window after Dec 12. [manual:named-exam-hard-rule-makes-any-exam-manual-despite-take-home]"
   },
   {
    "key": "IS_PROJECT",
    "status": "done",
    "date": "2026-11-30",
-   "note": "# Course Project, Canvas 1452627, 25pts, 5% of grade. Attempt 1 submitted 2026-11-29T02:43:13Z, not late, workflow_state submitted. Workbook IS515_Course_Project_Zack_Hada.xlsx: Instructions cover sheet filled (name, NetID, email, description, 6 concepts), UsageData and Pricing Excel Tables, Dashboard (SUMIFS, INDEX/MATCH, CF, charts), Monthly Summary cross-tabs, Scenario (data validation, PMT, NPV, IRR), Data Notes. Presentation remains Zack's (IS_PROJECT_PRESENT)."
+   "note": "# Course Project, Canvas 1452627, 25pts. FINAL submission attempt 9 at 2026-12-08T16:12:44Z carries the video (Hada_Zack_IS515_Project-2.mp4, video/mp4, 11,878,905 B, sha256 d2067c16...4ca0178) and the workbook (37,886 B, Instructions!C39 holds the video URL, B2 reads 'IS 515 Project - Video'), plus two submission comments. Comment 2 quotes the course page permission: an online section may screen capture and submit, and must either put the URL in the cover sheet or upload the video on the assignment page in addition to the Excel file. Both were done. Workbook was originally on time 2026-11-29T02:43:13Z (attempt 1, still in history). Canvas flags the newest attempt late (due_at 2026-12-01T06:59:59Z) while the presentation window runs Dec 7-9; only the instructor can clear it. TA contact is unresolved: no TA role in Canvas (222 students, 2 teachers), the sign-up sheet lists TAs by first name only. INSTRUCTOR CLEARED THE LATE FLAG 2026-12-08 09:41 MT: Bob Carroll replied \"No worries. You won't lose any points for a \"late\" submission. I'll be grading them this week, so you're good!\" Nothing further to chase on this assignment."
   },
   {
    "key": "IS_PROJECT_PRESENT",
-   "status": "blocked_ask_zack",
+   "status": "done",
    "date": "2026-12-09",
-   "note": "# IS 515 Course Project Presentation, due Wed 2026-12-09 (in class or to a TA, sign-up required). NOT SIGNED UP as of 2026-12-06: the sign-up sheet has no Zack Hada. Pick an open Dec 8/9 slot (or record a video if none work) and present. Sheet: https://docs.google.com/spreadsheets/d/1ILPE1nMy5UJzoevTJ2lrs-TCPfwmD6kEahFFnb6zt8I/edit [manual:in-person-presentation-sign-up-missing]"
+   "note": "# Course Project presentation, 9 of 25 project points. SUBMITTED 2026-12-08: the 3:59 screen-capture video is attached to the Course Project assignment and linked from Instructions!C39 and from the public page. Built from Zack's own voice memo (faster-whisper transcript) synced to real renders of the submitted workbook. Instructor confirmed 2026-12-08 that the submission is fine and he grades this week."
   }
  ],
  "source": "progress.txt"
