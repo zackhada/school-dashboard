@@ -20,7 +20,7 @@
   },
   {
    "course": "ECON 110",
-   "test": "ECON 110 Final Exam (Testing Center)",
+   "test": "ECON 110 Final Exam (Dec 10, 6:00pm MT; location to confirm)",
    "opens": "Dec 10, 2026 06:00 PM",
    "closes": "Dec 10, 2026 06:00 PM",
    "score": "",
@@ -63,27 +63,6 @@
  "date_drift": [],
  "zero_watch": [
   {
-   "course": "HRM 391",
-   "assignment": "Student Information Questionnaire",
-   "due": "2026-09-05",
-   "points": 1.0,
-   "score": null
-  },
-  {
-   "course": "HRM 391",
-   "assignment": "Professional Perspective Interview",
-   "due": "2026-09-08",
-   "points": 1.0,
-   "score": null
-  },
-  {
-   "course": "HRM 391",
-   "assignment": "Unit 1 Mid-term Checkpoint",
-   "due": "2026-11-11",
-   "points": 1.0,
-   "score": null
-  },
-  {
    "course": "ECON 110",
    "assignment": "Meet Your TA",
    "due": "2026-09-11",
@@ -119,85 +98,29 @@
    "score": 0.0
   }
  ],
- "closing_soon": [
-  {
-   "course": "PSE 390",
-   "assignment": "Participation Quiz 12.08",
-   "due": "2026-12-08",
-   "points": 3.0,
-   "canvas_id": 1511347,
-   "deadline_kind": "due",
-   "owner": "zack",
-   "covered": true,
-   "ledger_key": "PARTICIPATION_QUIZ_12_08",
-   "ledger_status": "blocked_inperson"
-  },
-  {
-   "course": "PSE 390",
-   "assignment": "Participation Quiz 12.10",
-   "due": "2026-12-10",
-   "points": 3.0,
-   "canvas_id": 1511348,
-   "deadline_kind": "due",
-   "owner": "zack",
-   "covered": true,
-   "ledger_key": "PARTICIPATION_QUIZ_12_10",
-   "ledger_status": "blocked_inperson"
-  },
-  {
-   "course": "REL C 333",
-   "assignment": "12/8 - Attendance Check",
-   "due": "2026-12-08",
-   "points": 10.0,
-   "canvas_id": 1466191,
-   "deadline_kind": "due",
-   "owner": "zack",
-   "covered": true,
-   "ledger_key": "12_8_ATTENDANCE_CHECK",
-   "ledger_status": "blocked_inperson"
-  },
-  {
-   "course": "REL C 333",
-   "assignment": "12/10 - Attendance Check",
-   "due": "2026-12-10",
-   "points": 10.0,
-   "canvas_id": 1466192,
-   "deadline_kind": "due",
-   "owner": "zack",
-   "covered": true,
-   "ledger_key": "12_10_ATTENDANCE_CHECK",
-   "ledger_status": "blocked_inperson"
-  },
-  {
-   "course": "ECON110",
-   "assignment": "Christensen Quiz 5pt",
-   "due": "2026-12-09",
-   "points": null,
-   "deadline_kind": "ledger close 23:59",
-   "owner": "agent",
-   "covered": true,
-   "ledger_key": "ECON_CHRISTENSEN_QUIZ",
-   "ledger_status": "pending",
-   "source": "ledger",
-   "level": "WATCH",
-   "note": ""
-  }
- ],
+ "closing_soon": [],
  "ledger_gaps": [],
  "testing_center_error": "testing-center-helper-missing (no school-healer/scripts/testing_center.py next to this repo)",
  "exam_windows_source": "registry",
+ "canvas_errors": [
+  {
+   "hrm391-automation": "HTTP Error 401: Unauthorized"
+  },
+  {
+   "is515-automation": "HTTP Error 401: Unauthorized"
+  },
+  {
+   "pse390-automation": "HTTP Error 401: Unauthorized"
+  },
+  {
+   "rel-c-333-automation": "HTTP Error 401: Unauthorized"
+  },
+  {
+   "strat392-automation": "HTTP Error 401: Unauthorized"
+  }
+ ],
  "ledger_deadlines": {
-  "generated": "2026-12-07T19:03:59.844368-07:00",
-  "items": [
-   {
-    "repo": "econ110-automation",
-    "key": "ECON_CHRISTENSEN_QUIZ",
-    "title": "Christensen Quiz 5pt",
-    "close": "2026-12-09T23:59-0700",
-    "close_local": "2026-12-09 23:59 MT",
-    "hours": 52.9,
-    "level": "WATCH"
-   }
-  ]
+  "generated": "2026-12-08T13:13:18.621141-07:00",
+  "items": []
  }
 }
