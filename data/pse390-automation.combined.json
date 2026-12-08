@@ -1278,10 +1278,10 @@
   },
   {
    "key": "PARTICIPATION_QUIZ_12_08",
-   "status": "blocked_inperson",
+   "status": "done",
    "date": "2026-12-08",
-   "note": "# Canvas 1511347, 3pt, Participation Quiz 12.08 (in-class/participation; drift-added 2026-10-14) [manual:named-participation-quiz-participation-is-earned-in-class-no]",
-   "title": "Participation Quiz 12.08",
+   "note": "# Canvas 1511347, 3pt, Participation Quiz 12.08 (in-class/participation; drift-added 2026-10-14) [manual:named-participation-quiz-participation-is-earned-in-class-no] (audited 2026-12-08: already graded in Canvas)",
+   "title": "Participation Quiz 12.08 (in-class/participation; drift-added 2026-10-14)",
    "grade": {
     "canvas_id": 1511347,
     "name": "Participation Quiz 12.08",
@@ -1306,7 +1306,7 @@
     "why": "Named participation quiz; participation is earned in class regardless of quiz tool"
    },
    "optional_ec": false,
-   "surface": true,
+   "surface": false,
    "actionable": false
   },
   {
@@ -1389,5 +1389,5 @@
   "final_score": 50.4,
   "final_grade": "E"
  },
- "built_at": "2026-12-08T20:29:49.783476+00:00"
+ "built_at": "2026-12-08T23:35:38.091769+00:00"
 }
