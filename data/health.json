@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T20:25Z",
+ "generated": "2026-12-08T20:29Z",
  "healer": {
   "recent": [
    {
@@ -44,14 +44,14 @@
  "stale_queued_runs": 0,
  "stale_repos": [],
  "heartbeat": {
-  "ts": "2026-12-01T21:58:30-07:00",
-  "age_hours": 159.4,
-  "free_gb": "16",
+  "ts": "2026-12-08T13:28:05-07:00",
+  "age_hours": 0.0,
+  "free_gb": "18",
   "bridge": true,
   "guard": "up",
   "quiet_hours": false,
   "expected_asleep": false
  },
  "errors": [],
- "healthy": false
+ "healthy": true
 }
