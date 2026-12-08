@@ -1344,10 +1344,10 @@
   },
   {
    "key": "WEEKLY_QUIZ_WK14",
-   "status": "pending",
+   "status": "done",
    "date": "2026-12-11",
-   "note": "# Canvas 1495474 Ethics and Public Quiz Week 14, online_text_entry/url, due 2026-12-13T06:59:59Z | moved from 12-12 to 12-11 for the day-before rule (due 2026-12-13T06:59Z).",
-   "title": "Canvas 1495474 Ethics and Public Quiz Week 14, online_text_entry/url",
+   "note": "# Canvas 1495474 Ethics and Public Quiz Week 14, 10pt, online_url. New public X post https://x.com/zack_hada/status/2130361703561089086 (257 chars, no em dash, public verified without login via og:description), submitted 2026-12-08T18:02:03Z, attempt 1, late=false, url recorded in the submission. Topic rotated away from the WK13 pipeline post to model assumptions and client transparency.",
+   "title": "Canvas 1495474 Ethics and Public Quiz Week 14, , online_url. New public X post https://x.com/zack_hada/status/2130361703561089086 (257 chars, no em dash, public verified without login via og:description), submitted 2026-12-08T18:02:03Z, attempt 1, late=false, url recorded in the submission. Topic rotated away from the WK13 pipeline post to model assumptions and client transparency.",
    "grade": {
     "canvas_id": 1495474,
     "name": "Ethics and Public Quiz - Week 14",
@@ -1383,5 +1383,5 @@
   "final_score": 50.4,
   "final_grade": "E"
  },
- "built_at": "2026-12-08T18:11:25.075300+00:00"
+ "built_at": "2026-12-08T18:24:13.152845+00:00"
 }

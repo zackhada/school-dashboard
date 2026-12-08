@@ -609,26 +609,11 @@
   },
   {
    "key": "STRATEGY_JOURNAL_1",
-   "status": "pending",
+   "status": "done",
    "date": "2026-12-13",
-   "note": "# Strategy Journal 1, due Tue 2026-12-15 11:59pm MT. Canvas 1524494, 25pt online_upload. Draft ready at journal/Strategy_Journal_1_Hada.docx (1,890 words). UNLOCKED as of 2026-12-06; upload the existing file and verify the attachment. Do not rewrite. | moved from 12-15 to 12-13: due 2026-12-16T06:59Z and the day-before rule needs it finished 24h early; 50 pts total and STRAT is already a credit risk.",
-   "title": "Strategy Journal 1",
-   "grade": {
-    "canvas_id": 1524497,
-    "name": "Strategy Journal 2",
-    "due": "2026-12-16T06:59:59Z",
-    "lock_at": null,
-    "deadline": "2026-12-16T06:59:59Z",
-    "points": 25.0,
-    "status": "unsubmitted",
-    "score": null,
-    "grade": null,
-    "missing": false,
-    "submitted_at": null,
-    "submission_type": null,
-    "my_submission": "",
-    "comments": []
-   },
+   "note": "# Canvas 1524494, 25pt, VRIO journal. SUBMITTED 2026-12-08T17:57:55Z, attempt 1, late=false, attachment Hada_Strategy_Journal_1.docx 39,062 bytes (verified in submission_history). VRIO on real record: analyst-to-solution-engineer combination at Ascent/Snowflake, Thailand mission, and the honest O gap (the IS 515 cost model never shown to his own team).",
+   "title": "VRIO journal. SUBMITTED 2026-12-08T17:57:55Z, attempt 1, late=false, attachment Hada_Strategy_Journal_1.docx 39,062 bytes (verified in submission_history). VRIO on real record: analyst-to-solution-engineer combination at Ascent/Snowflake, Thailand mission, and the honest O gap (the IS 515 cost model never shown to his own team).",
+   "grade": null,
    "drift": false,
    "needs_zack": false,
    "needs_excerpt": null,
@@ -639,10 +624,10 @@
   },
   {
    "key": "STRATEGY_JOURNAL_2",
-   "status": "pending",
+   "status": "done",
    "date": "2026-12-13",
-   "note": "# Strategy Journal 2, due Tue 2026-12-15 11:59pm MT. Canvas 1524497, 25pt online_upload. Draft ready at journal/Strategy_Journal_2_Hada.docx (1,265 words). UNLOCKED as of 2026-12-06; upload the existing file and verify the attachment. Do not rewrite. | moved from 12-15 to 12-13: due 2026-12-16T06:59Z and the day-before rule needs it finished 24h early; 50 pts total and STRAT is already a credit risk.",
-   "title": "Strategy Journal 2",
+   "note": "# Canvas 1524497, 25pt, attention-allocation journal. SUBMITTED 2026-12-08T17:58:08Z, attempt 1, late=false, attachment Hada_Strategy_Journal_2.docx 38,559 bytes (verified). Center of strategy, honest reactive-attention diagnosis, three concrete changes, and what he is deliberately not doing.",
+   "title": "attention-allocation journal. SUBMITTED 2026-12-08T17:58:08Z, attempt 1, late=false, attachment Hada_Strategy_Journal_2.docx 38,559 bytes (verified). Center of strategy, honest reactive-attention diagnosis, three concrete changes, and what he is deliberately not doing.",
    "grade": null,
    "drift": false,
    "needs_zack": false,
@@ -684,9 +669,50 @@
    "optional_ec": false,
    "surface": true,
    "actionable": true
+  },
+  {
+   "key": "CANVAS_1524497",
+   "status": "missing_from_ledger",
+   "date": "2026-12-15",
+   "note": "# In Canvas but no ledger row; runner must add it",
+   "title": "Strategy Journal 2",
+   "grade": {
+    "canvas_id": 1524497,
+    "name": "Strategy Journal 2",
+    "due": "2026-12-16T06:59:59Z",
+    "lock_at": null,
+    "deadline": "2026-12-16T06:59:59Z",
+    "points": 25.0,
+    "status": "unsubmitted",
+    "score": null,
+    "grade": null,
+    "missing": false,
+    "submitted_at": null,
+    "submission_type": null,
+    "my_submission": "",
+    "comments": []
+   },
+   "drift": true
   }
  ],
- "unmatched_canvas": [],
+ "unmatched_canvas": [
+  {
+   "canvas_id": 1524497,
+   "name": "Strategy Journal 2",
+   "due": "2026-12-16T06:59:59Z",
+   "lock_at": null,
+   "deadline": "2026-12-16T06:59:59Z",
+   "points": 25.0,
+   "status": "unsubmitted",
+   "score": null,
+   "grade": null,
+   "missing": false,
+   "submitted_at": null,
+   "submission_type": null,
+   "my_submission": "",
+   "comments": []
+  }
+ ],
  "needs": null,
  "needs_unassigned": false,
  "course_id": 39131,
@@ -696,5 +722,5 @@
   "final_score": 82.29,
   "final_grade": "B-"
  },
- "built_at": "2026-12-08T18:11:24.911089+00:00"
+ "built_at": "2026-12-08T18:24:12.984773+00:00"
 }
