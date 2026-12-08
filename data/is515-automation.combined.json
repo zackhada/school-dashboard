@@ -558,10 +558,21 @@
     "score": null,
     "grade": null,
     "missing": false,
-    "submitted_at": "2026-11-29T02:43:13Z",
+    "submitted_at": "2026-12-08T16:12:44Z",
     "submission_type": "online_upload",
     "my_submission": "",
-    "comments": []
+    "comments": [
+     {
+      "author": "Zack Hada",
+      "comment": "Resubmitting to add the presentation video. The workbook was submitted on time on Nov 29: instructions sheet, six concepts, three tables, two charts, and the scenario model. This attempt adds the 3:59 screen-capture walkthrough and puts its link on the Instructions tab, cell C39, so cell B2 now reads IS 515 Project - Video. The video also plays at https://zackhada.github.io/is515-project-video/ . Both files are attached here so the workbook and the walkthrough are in one submission.",
+      "created": "2026-12-08T15:41:41Z"
+     },
+     {
+      "author": "Zack Hada",
+      "comment": "Resubmitting so the record is clear. The Course Project Overview page allows the video route: if you are in an online section you may screen capture your presentation and submit it, and if you do a screen capture you either include the URL in the project cover sheet or upload the video on the assignment page in addition to the Excel file. I did both. The workbook was submitted on time on Nov 29 and is unchanged; this attempt adds the 3:59 video and the link in Instructions cell C39. The video also plays at https://zackhada.github.io/is515-project-video/ . Canvas flags this attempt late because the assignment due date is Nov 30, even though the presentation window runs Dec 7 to 9.",
+      "created": "2026-12-08T16:12:44Z"
+     }
+    ]
    },
    "drift": false,
    "needs_zack": false,
@@ -633,5 +644,5 @@
   "final_score": 54.17,
   "final_grade": "E"
  },
- "built_at": "2026-12-08T20:13:18.780176+00:00"
+ "built_at": "2026-12-08T20:25:05.149795+00:00"
 }

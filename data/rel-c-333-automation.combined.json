@@ -1457,12 +1457,12 @@
     "lock_at": "2026-12-08T19:50:00Z",
     "deadline": "2026-12-08T19:50:00Z",
     "points": 10.0,
-    "status": "unsubmitted",
-    "score": null,
-    "grade": null,
+    "status": "graded",
+    "score": 10.0,
+    "grade": "10",
     "missing": false,
-    "submitted_at": null,
-    "submission_type": null,
+    "submitted_at": "2026-12-08T19:37:08Z",
+    "submission_type": "basic_lti_launch",
     "my_submission": "",
     "comments": []
    },
@@ -1493,7 +1493,7 @@
     "status": "unsubmitted",
     "score": null,
     "grade": null,
-    "missing": false,
+    "missing": true,
     "submitted_at": null,
     "submission_type": null,
     "my_submission": "",
@@ -1615,10 +1615,10 @@
  "needs_unassigned": false,
  "course_id": 38438,
  "overall": {
-  "current_score": 79.0,
+  "current_score": 79.59,
   "current_grade": "C+",
-  "final_score": 66.05,
-  "final_grade": "D"
+  "final_score": 67.05,
+  "final_grade": "D+"
  },
- "built_at": "2026-12-08T20:13:18.733904+00:00"
+ "built_at": "2026-12-08T20:25:05.059409+00:00"
 }
