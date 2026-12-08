@@ -428,12 +428,12 @@
     "lock_at": null,
     "deadline": "2026-12-09T06:59:59Z",
     "points": 30.0,
-    "status": "submitted",
+    "status": "unsubmitted",
     "score": null,
     "grade": null,
     "missing": false,
-    "submitted_at": "2026-12-08T06:56:51Z",
-    "submission_type": "online_upload",
+    "submitted_at": null,
+    "submission_type": null,
     "my_submission": "",
     "comments": []
    },
@@ -484,16 +484,16 @@
    "grade": {
     "canvas_id": 1539537,
     "name": "HRM 391 - Unit 3 Exam - Part 2 of 2 (Remotely Proctored)",
-    "due": "2026-12-09T06:59:59Z",
+    "due": null,
     "lock_at": "2026-12-09T06:59:59Z",
     "deadline": "2026-12-09T06:59:59Z",
     "points": 50.0,
-    "status": "graded",
-    "score": 30.0,
-    "grade": "30",
+    "status": "unsubmitted",
+    "score": null,
+    "grade": null,
     "missing": false,
-    "submitted_at": "2026-12-08T00:43:09Z",
-    "submission_type": "basic_lti_launch",
+    "submitted_at": null,
+    "submission_type": null,
     "my_submission": "",
     "comments": []
    },
@@ -515,12 +515,12 @@
    "note": "# HRM 391 Final Exam, due Thu 2026-12-17 11:59pm MT (Canvas Proctorio). Canvas module \"Final Exam | Open Dec. 9 - 17\": opens Wed 2026-12-09. Not published as an assignment yet (no Canvas link). 20% of the grade. Zack takes it; the agent never answers or submits exam content. [manual:proctored-final-exam-zack-takes]",
    "title": "HRM 391 Final Exam",
    "grade": {
-    "canvas_id": 1548204,
-    "name": "HRM 391 \u2014 Final Exam Practice",
+    "canvas_id": 1539377,
+    "name": "HRM 391 - Unit 3 Exam - Part 1 of 2 (Remotely Proctored)",
     "due": null,
-    "lock_at": "2026-12-18T06:59:59Z",
-    "deadline": "2026-12-18T06:59:59Z",
-    "points": 0.0,
+    "lock_at": "2026-12-09T06:59:59Z",
+    "deadline": "2026-12-09T06:59:59Z",
+    "points": 50.0,
     "status": "unsubmitted",
     "score": null,
     "grade": null,
@@ -544,10 +544,10 @@
  "needs_unassigned": false,
  "course_id": 37899,
  "overall": {
-  "current_score": 85.66,
+  "current_score": 86.49,
   "current_grade": "B",
-  "final_score": 64.2,
-  "final_grade": "D"
+  "final_score": 48.27,
+  "final_grade": "E"
  },
- "built_at": "2026-12-08T20:19:28.786345+00:00"
+ "built_at": "2026-12-08T20:13:18.673144+00:00"
 }

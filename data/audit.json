@@ -60,51 +60,8 @@
   }
  ],
  "missing_from_ledger": [],
- "date_drift": [
-  {
-   "course": "HRM 391",
-   "assignment": "HRM 391 - Unit 3 Exam - Part 1 of 2 (Remotely Proctored)",
-   "canvas_due": "2026-12-08",
-   "ledger_date": "2026-12-17",
-   "ledger_key": "HRM_FINAL_EXAM"
-  },
-  {
-   "course": "STRAT 392",
-   "assignment": "Strategy Journal 1",
-   "canvas_due": "2026-12-15",
-   "ledger_date": "2026-12-13",
-   "ledger_key": "STRATEGY_JOURNAL_1"
-  },
-  {
-   "course": "STRAT 392",
-   "assignment": "Strategy Journal 2",
-   "canvas_due": "2026-12-15",
-   "ledger_date": "2026-12-13",
-   "ledger_key": "STRATEGY_JOURNAL_2"
-  }
- ],
+ "date_drift": [],
  "zero_watch": [
-  {
-   "course": "HRM 391",
-   "assignment": "Student Information Questionnaire",
-   "due": "2026-09-05",
-   "points": 1.0,
-   "score": null
-  },
-  {
-   "course": "HRM 391",
-   "assignment": "Professional Perspective Interview",
-   "due": "2026-09-08",
-   "points": 1.0,
-   "score": null
-  },
-  {
-   "course": "HRM 391",
-   "assignment": "Unit 1 Mid-term Checkpoint",
-   "due": "2026-11-11",
-   "points": 1.0,
-   "score": null
-  },
   {
    "course": "ECON 110",
    "assignment": "Meet Your TA",
@@ -141,45 +98,29 @@
    "score": 0.0
   }
  ],
- "closing_soon": [
+ "closing_soon": [],
+ "ledger_gaps": [],
+ "testing_center_error": "testing-center-helper-missing (no school-healer/scripts/testing_center.py next to this repo)",
+ "exam_windows_source": "registry",
+ "canvas_errors": [
   {
-   "course": "PSE 390",
-   "assignment": "Participation Quiz 12.08",
-   "due": "2026-12-08",
-   "points": 3.0,
-   "canvas_id": 1511347,
-   "deadline_kind": "due",
-   "owner": "zack",
-   "covered": true,
-   "ledger_key": "PARTICIPATION_QUIZ_12_08",
-   "ledger_status": "blocked_inperson"
+   "hrm391-automation": "HTTP Error 401: Unauthorized"
   },
   {
-   "course": "PSE 390",
-   "assignment": "Participation Quiz 12.10",
-   "due": "2026-12-10",
-   "points": 3.0,
-   "canvas_id": 1511348,
-   "deadline_kind": "due",
-   "owner": "zack",
-   "covered": true,
-   "ledger_key": "PARTICIPATION_QUIZ_12_10",
-   "ledger_status": "blocked_inperson"
+   "is515-automation": "HTTP Error 401: Unauthorized"
   },
   {
-   "course": "REL C 333",
-   "assignment": "12/10 - Attendance Check",
-   "due": "2026-12-10",
-   "points": 10.0,
-   "canvas_id": 1466192,
-   "deadline_kind": "due",
-   "owner": "zack",
-   "covered": true,
-   "ledger_key": "12_10_ATTENDANCE_CHECK",
-   "ledger_status": "blocked_inperson"
+   "pse390-automation": "HTTP Error 401: Unauthorized"
+  },
+  {
+   "rel-c-333-automation": "HTTP Error 401: Unauthorized"
+  },
+  {
+   "strat392-automation": "HTTP Error 401: Unauthorized"
   }
  ],
- "ledger_gaps": [],
- "testing_center_error": "testing-center-no-chrome (could not reach a headless DevTools port)",
- "exam_windows_source": "registry"
+ "ledger_deadlines": {
+  "generated": "2026-12-08T13:13:18.621141-07:00",
+  "items": []
+ }
 }

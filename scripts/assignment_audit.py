@@ -585,11 +585,21 @@ def main():
                 row = best[1]
                 covered = True
                 rd = (row.get("date") or "")[:10]
-                if re.match(r"^\d{4}-\d{2}-\d{2}$", rd):
-                    delta = abs((datetime.date.fromisoformat(rd) - dd).days)
-                    if delta > 1 and pts >= 20:
+                status = str(row.get("status") or "")
+                # A graded row cannot drift: there is nothing left to act on.
+                # A ledger date EARLIER than the Canvas due date is the
+                # day-before convention (the runner must finish 24h early), so
+                # it is safe and must not be reported. Only a ledger date that
+                # is LATER than the due date, or wildly early (probably a
+                # typo), is worth a warning (2026-12-08: abs() flagged the
+                # deliberate early scheduling of the STRAT journals).
+                if re.match(r"^\d{4}-\d{2}-\d{2}$", rd) and status != "done" \
+                        and score is None:
+                    off = (datetime.date.fromisoformat(rd) - dd).days
+                    if pts >= 20 and (off > 1 or off < -14):
                         drift = {"course": label, "assignment": x.get("name"),
                                  "canvas_due": due, "ledger_date": rd,
+                                 "days_off": off,
                                  "ledger_key": row.get("key")}
             if drift:
                 findings["date_drift"].append(drift)

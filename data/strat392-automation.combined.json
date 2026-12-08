@@ -650,12 +650,12 @@
     "lock_at": null,
     "deadline": "2026-12-16T06:59:59Z",
     "points": 25.0,
-    "status": "submitted",
+    "status": "unsubmitted",
     "score": null,
     "grade": null,
     "missing": false,
-    "submitted_at": "2026-12-08T17:57:55Z",
-    "submission_type": "online_upload",
+    "submitted_at": null,
+    "submission_type": null,
     "my_submission": "",
     "comments": []
    },
@@ -669,9 +669,50 @@
    "optional_ec": false,
    "surface": true,
    "actionable": true
+  },
+  {
+   "key": "CANVAS_1524497",
+   "status": "missing_from_ledger",
+   "date": "2026-12-15",
+   "note": "# In Canvas but no ledger row; runner must add it",
+   "title": "Strategy Journal 2",
+   "grade": {
+    "canvas_id": 1524497,
+    "name": "Strategy Journal 2",
+    "due": "2026-12-16T06:59:59Z",
+    "lock_at": null,
+    "deadline": "2026-12-16T06:59:59Z",
+    "points": 25.0,
+    "status": "unsubmitted",
+    "score": null,
+    "grade": null,
+    "missing": false,
+    "submitted_at": null,
+    "submission_type": null,
+    "my_submission": "",
+    "comments": []
+   },
+   "drift": true
   }
  ],
- "unmatched_canvas": [],
+ "unmatched_canvas": [
+  {
+   "canvas_id": 1524497,
+   "name": "Strategy Journal 2",
+   "due": "2026-12-16T06:59:59Z",
+   "lock_at": null,
+   "deadline": "2026-12-16T06:59:59Z",
+   "points": 25.0,
+   "status": "unsubmitted",
+   "score": null,
+   "grade": null,
+   "missing": false,
+   "submitted_at": null,
+   "submission_type": null,
+   "my_submission": "",
+   "comments": []
+  }
+ ],
  "needs": null,
  "needs_unassigned": false,
  "course_id": 39131,
@@ -681,5 +722,5 @@
   "final_score": 82.29,
   "final_grade": "B-"
  },
- "built_at": "2026-12-08T20:19:28.810471+00:00"
+ "built_at": "2026-12-08T20:13:18.686755+00:00"
 }

@@ -1355,20 +1355,14 @@
     "lock_at": "2026-12-13T06:59:59Z",
     "deadline": "2026-12-13T06:59:59Z",
     "points": 10.0,
-    "status": "submitted",
+    "status": "unsubmitted",
     "score": null,
     "grade": null,
     "missing": false,
-    "submitted_at": "2026-12-08T18:02:03Z",
-    "submission_type": "online_url",
+    "submitted_at": null,
+    "submission_type": null,
     "my_submission": "",
-    "comments": [
-     {
-      "author": "Zack Hada",
-      "comment": "Week 14 post on X, public: assumptions belong next to the answer, not in a footnote.",
-      "created": "2026-12-08T18:02:03Z"
-     }
-    ]
+    "comments": []
    },
    "drift": false,
    "needs_zack": false,
@@ -1389,5 +1383,5 @@
   "final_score": 50.4,
   "final_grade": "E"
  },
- "built_at": "2026-12-08T20:19:28.970417+00:00"
+ "built_at": "2026-12-08T20:13:18.771530+00:00"
 }
