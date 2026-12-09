@@ -222,9 +222,9 @@
    "lock_at": null,
    "deadline": "2026-11-22T06:59:59Z",
    "points": 100.0,
-   "status": "submitted",
-   "score": null,
-   "grade": null,
+   "status": "graded",
+   "score": 100.0,
+   "grade": "100",
    "missing": false,
    "submitted_at": "2026-11-22T02:54:33Z",
    "submission_type": "online_upload",
@@ -347,8 +347,8 @@
  "overall": {
   "current_score": 85.66,
   "current_grade": "B",
-  "final_score": 64.2,
-  "final_grade": "D"
+  "final_score": 81.44,
+  "final_grade": "B-"
  },
  "source": "canvas-api"
 }
