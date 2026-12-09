@@ -592,10 +592,7 @@
    "drift": false,
    "needs_zack": false,
    "needs_excerpt": null,
-   "judge": {
-    "verdict": "manual",
-    "why": "In-class presentation to TA, sign-up required; Zack must present in person."
-   },
+   "judge": null,
    "optional_ec": false,
    "surface": false,
    "actionable": false
@@ -627,7 +624,7 @@
    "needs_excerpt": null,
    "judge": {
     "verdict": "manual",
-    "why": "Requires the student in person."
+    "why": "Name is Exam 2; exam names are manual by hard rule, even as a take-home with external_tool."
    },
    "optional_ec": false,
    "surface": true,
@@ -644,5 +641,5 @@
   "final_score": 54.17,
   "final_grade": "E"
  },
- "built_at": "2026-12-09T02:56:05.596013+00:00"
+ "built_at": "2026-12-09T03:49:36.877970+00:00"
 }
