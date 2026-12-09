@@ -69,7 +69,7 @@
    "status": "done",
    "date": "2026-09-09",
    "note": "# Choose Your Default Organization submitted 2026-09-09 via Canvas text entry (late, Ascent SE team)",
-   "title": "Choose Your Default Organization submitted 2026-09-09 via Canvas text entry",
+   "title": "Choose Default Org",
    "grade": {
     "canvas_id": 1489478,
     "name": "Choose Your Default Organization",
@@ -135,7 +135,7 @@
    "status": "done",
    "date": "2026-10-14",
    "note": "# Canvas 1505959, 10pt, submitted 2026-10-02 as 1 PDF (Observation Notebook #1 + 4 Default Org analyses), online_upload, on time, attempt 1, attachment 13958079",
-   "title": "submitted 2026-10-02 as 1 PDF (Observation Notebook #1 + 4 Default Org analyses), online_upload, on time, attempt 1, attachment 13958079",
+   "title": "Observation Notebook Entries",
    "grade": {
     "canvas_id": 1505959,
     "name": "Unit 1 Observation Notebook/Default Organization Entries",
@@ -165,7 +165,7 @@
    "status": "done",
    "date": "2026-10-21",
    "note": "# Canvas 1509308, 25pt group doc; submitted 2026-10-21T16:13:02Z (late 10.2h), attachment Breaking_Bread_Group19.docx. Reconciled from live Canvas.",
-   "title": "Canvas 1509308, group doc; submitted 2026-10-21T16:13:02Z (late 10.2h), attachment Breaking_Bread_Group19.docx. Reconciled from live Canvas.",
+   "title": "Breaking Bread Counts Toward Final Grade",
    "grade": {
     "canvas_id": 1509308,
     "name": "Breaking Bread - Counts toward final grade!",
@@ -225,7 +225,7 @@
    "status": "done",
    "date": "2026-11-04",
    "note": "# Canvas 1489036, 20pt Week 8 \"Hi there, what's your type?\" (Big 5 assessment + article takeaway + reflection, online_upload, graded Complete/Not Complete). Submitted 2026-11-03T05:10:41Z (on time, attempt 1), attachment Hi_There_Whats_Your_Type_Hada.docx. Reconciled from live Canvas 2026-11-02.",
-   "title": "Canvas 1489036, Week 8 \"Hi there, what's your type?\" (Big 5 assessment + article takeaway + reflection, online_upload, graded Complete/Not Complete). Submitted 2026-11-03T05:10:41Z (on time, attempt 1), attachment Hi_There_Whats_Your_Type_Hada.docx. Reconciled from live Canvas 2026-11-02.",
+   "title": "Hi There Whats Your Type",
    "grade": {
     "canvas_id": 1489036,
     "name": "\"Hi there, what's your type?\"",
@@ -255,7 +255,7 @@
    "status": "done",
    "date": "2026-11-10",
    "note": "# Canvas 1520006 / quiz 665896, 100pt Unit 2 Exam - Groups and Individuals (Remotely Proctored), due_at null + lock 2026-11-11T06:59:59Z. TAKEN 2026-11-06T22:40:38Z, graded 68/100 (verified live Canvas 2026-11-12). Was never its own row, which is why the dashboard had no record of it and the audit reported a false date drift against EXAM1.",
-   "title": "Canvas 1520006 / quiz 665896, Unit 2 Exam - Groups and Individuals (Remotely Proctored), due_at null + lock 2026-11-11T06:59:59Z. TAKEN 2026-11-06T22:40:38Z, graded 68/100 (verified live Canvas 2026-11-12). Was never its own row, which is why the dashboard had no record of it and the audit reported a false date drift against EXAM1.",
+   "title": "Exam2",
    "grade": {
     "canvas_id": 1520006,
     "name": "Unit 2 Exam - Groups and Individuals (Remotely Proctored)",
@@ -285,7 +285,7 @@
    "status": "done",
    "date": "2026-11-10",
    "note": "# Canvas 1518004, 30pt. Submitted 2026-11-10T18:25:38Z, attempt 1, on time (late=false), attachment HRM391_Unit2_Observation_Notebook_Hada.pdf. All four entries: team observation, construal trace, energy trace, working with difference.",
-   "title": "Canvas 1518004, . Submitted 2026-11-10T18:25:38Z, attempt 1, on time (late=false), attachment HRM391_Unit2_Observation_Notebook_Hada.pdf. All four entries: team observation, construal trace, energy trace, working with difference.",
+   "title": "Unit 2 Observation Notebook Default Orga",
    "grade": {
     "canvas_id": 1518004,
     "name": "Unit 2 Observation Notebook/Default Organization Entries",
@@ -315,7 +315,7 @@
    "status": "done",
    "date": "2026-11-11",
    "note": "# Canvas 1508956, 1pt graded survey, locked 2026-11-11 11:00am MT unsubmitted. ACCEPTED ZERO per Zack 2026-11-11 (missed, not a big test); no TA reopen. [accepted-zero]",
-   "title": "Canvas 1508956, graded survey, locked 2026-11-11 MT unsubmitted. ACCEPTED ZERO per Zack 2026-11-11 (missed, not a big test); no TA reopen. [accepted-zero]",
+   "title": "Mid Term Checkpoint",
    "grade": {
     "canvas_id": 1511530,
     "name": "Unit 1 Mid-term Checkpoint",
@@ -345,7 +345,7 @@
    "status": "done",
    "date": "2026-11-11",
    "note": "# Canvas 1511530, 1pt graded survey, same 2026-11-11 11:00am MT lock, unsubmitted. ACCEPTED ZERO per Zack 2026-11-11 (missed, not a big test); no TA reopen. [accepted-zero]",
-   "title": "Canvas 1511530, graded survey, same 2026-11-11 MT lock, unsubmitted. ACCEPTED ZERO per Zack 2026-11-11 (missed, not a big test); no TA reopen. [accepted-zero]",
+   "title": "Unit 1 Mid Term Checkpoint",
    "grade": {
     "canvas_id": 1508956,
     "name": "Unit 1 Mid-term Checkpoint",
@@ -375,8 +375,23 @@
    "status": "done",
    "date": "2026-11-21",
    "note": "# Canvas 1513919, 100pt group paper. Service completed Sun 2026-11-15 4:00-6:00pm at Cove Point Retirement (1988 N Cove Point Ln, Provo): Zack, Sam, Caleb, Kate and Oliver served; Grecia was ill and stayed home. Paper (project summary, participation record 10 service person-hours, all 33 concept entries) built by scripts/build_service_project_paper.py and submitted 2026-11-16T18:38:48Z, attempt 2, on time, attachment HRM391_Group19_Service_Project_Part2.docx (file 14422219, 46581 bytes, sha256 verified against the built doc). Details in GROUP_PROJECT_PLAN.md. Remaining: Part 3 Performance Evaluation is not published yet.",
-   "title": "Canvas 1513919, group paper. Service completed Sun 2026-11-15 - at Cove Point Retirement (1988 N Cove Point Ln, Provo): Zack, Sam, Caleb, Kate and Oliver served; Grecia was ill and stayed home. Paper (project summary, participation record 10 service person-hours, all 33 concept entries) built by scripts/build_service_project_paper.py and submitted 2026-11-16T18:38:48Z, attempt 2, on time, attachment HRM391_Group19_Service_Project_Part2.docx (file 14422219, 46581 bytes, sha256 verified against the built doc). Details in GROUP_PROJECT_PLAN.md. Remaining: Part 3 Performance Evaluation is not published yet.",
-   "grade": null,
+   "title": "Service Project Part 2 Group Analysis An",
+   "grade": {
+    "canvas_id": 1513919,
+    "name": "Service Project\u2014Part 2: Group Analysis and Individual Reflection",
+    "due": "2026-11-22T06:59:59Z",
+    "lock_at": null,
+    "deadline": "2026-11-22T06:59:59Z",
+    "points": 100.0,
+    "status": "submitted",
+    "score": null,
+    "grade": null,
+    "missing": false,
+    "submitted_at": "2026-11-22T02:54:33Z",
+    "submission_type": "online_upload",
+    "my_submission": "",
+    "comments": []
+   },
    "drift": false,
    "needs_zack": false,
    "needs_excerpt": null,
@@ -390,7 +405,7 @@
    "status": "done",
    "date": "2026-11-25",
    "note": "# Canvas 1525925 / quiz 667758, 20pt, 9 questions, untimed, due 2026-11-25T06:59:59Z. Submitted 2026-11-23T01:59:47Z, attempt 1, on time (late=false), state pending_review (essay answers graded by hand). Q1 Group 19. Five peers rated: Kate Welton 9/9, Grecia Cirilo 8/8, Oliver Lamprecht 10/10, Samuel Cope 9/9, Caleb Taylor 10/10, each with a short reason grounded in observed facts (Breaking Bread paragraphs, group chat, Nov 15 Cove Point service). Q7-Q9 left as \"No additional group member to evaluate\" (Group 19 has 6 members). No invented specifics. Attempt time 4 min.",
-   "title": "Canvas 1525925 / quiz 667758, , 9 questions, untimed",
+   "title": "Service Project Part 3 Peer Evaluation I",
    "grade": {
     "canvas_id": 1525925,
     "name": "Service Project Part 3: Peer Evaluation (Individual Submission)",
@@ -420,7 +435,7 @@
    "status": "done",
    "date": "2026-12-07",
    "note": "# Canvas 1537337, 30pt. Submitted 2026-12-08T06:56:51Z, attempt 3, late=false, attachment HRM391_Unit3_Observation_Notebook_Hada.pdf 4488 bytes (verified in submission_history). Three journal entries: power/influence/leadership, culture trace, organizational alignment, all grounded in Ascent Developer Solutions observations. Attempt 1 recorded an EMPTY attachment (Canvas file-drop no longer uploads); resubmitted with scripts/canvas_submit.py.",
-   "title": "Canvas 1537337, . Submitted 2026-12-08T06:56:51Z, attempt 3, late=false, attachment HRM391_Unit3_Observation_Notebook_Hada.pdf 4488 bytes (verified in submission_history). Three journal entries: power/influence/leadership, culture trace, organizational alignment, all grounded in Ascent Developer Solutions observations. Attempt 1 recorded an EMPTY attachment (Canvas file-drop no longer uploads); resubmitted with scripts/canvas_submit.py.",
+   "title": "Unit 3 Observation Notebook Default Orga",
    "grade": {
     "canvas_id": 1537337,
     "name": "Unit 3 Observation Notebook/Default Organization Entries",
@@ -450,7 +465,7 @@
    "status": "done",
    "date": "2026-12-07",
    "note": "# Canvas 1541641, 1pt, 1-question survey. Submitted 2026-12-05T03:33:41Z and GRADED 1/1 (verified live Canvas 2026-12-08). The row had drifted back to pending; it is not outstanding.",
-   "title": "1-question survey. Submitted 2026-12-05T03:33:41Z and GRADED 1/1 (verified live Canvas 2026-12-08). The row had drifted back to pending; it is not outstanding.",
+   "title": "Graduation Survey",
    "grade": {
     "canvas_id": 1541641,
     "name": "Graduation Survey",
@@ -480,7 +495,7 @@
    "status": "done",
    "date": "2026-12-09",
    "note": "# Canvas 1539537, 50pt, HRM 391 - Unit 3 Exam - Part 2 of 2 (Remotely Proctored) (proctored; drift-added 2026-12-01) [manual:proctored] (audited 2026-12-08: already graded in Canvas)",
-   "title": "HRM 391 - Unit 3 Exam - Part 2 of 2 (Remotely Proctored) (proctored; drift-added 2026-12-01)",
+   "title": "Hrm 391 Unit 3 Exam Part 2 Of 2 Remotely",
    "grade": {
     "canvas_id": 1539537,
     "name": "HRM 391 - Unit 3 Exam - Part 2 of 2 (Remotely Proctored)",
@@ -513,7 +528,7 @@
    "status": "blocked_inperson",
    "date": "2026-12-17",
    "note": "# HRM 391 Final Exam, due Thu 2026-12-17 11:59pm MT (Canvas Proctorio). Canvas module \"Final Exam | Open Dec. 9 - 17\": opens Wed 2026-12-09. Not published as an assignment yet (no Canvas link). 20% of the grade. Zack takes it; the agent never answers or submits exam content. [manual:proctored-final-exam-zack-takes]",
-   "title": "HRM 391 Final Exam",
+   "title": "Hrm Final Exam",
    "grade": {
     "canvas_id": 1548204,
     "name": "HRM 391 \u2014 Final Exam Practice",
@@ -549,5 +564,5 @@
   "final_score": 64.2,
   "final_grade": "D"
  },
- "built_at": "2026-12-08T20:29:49.696633+00:00"
+ "built_at": "2026-12-09T21:58:59.344287+00:00"
 }

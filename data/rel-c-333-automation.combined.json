@@ -96,7 +96,7 @@
    "status": "done",
    "date": "2026-09-13",
    "note": "# video uploaded 2026-09-11 (50MB .mov, 35s), Canvas workflow_state=submitted, submission 133117, attachment 13737819, on time, verified via submissions/self API",
-   "title": "video uploaded 2026-09-11 (50MB .mov, 35s), Canvas workflow_state=submitted, submission 133117, attachment 13737819, on time, verified via submissions/self API",
+   "title": "Get To Know You",
    "grade": {
     "canvas_id": 1464249,
     "name": "Get-to-Know-You Assignment",
@@ -132,7 +132,7 @@
    "status": "done",
    "date": "2026-09-15",
    "note": "# Canvas 1465865, LTI external_tool, in-class window 12:00-12:50pm MT; Zack attends [manual:attendance-check-credit-comes-from-being-in-the-room-during-] (audited 2026-10-21: already graded in Canvas)",
-   "title": "Canvas 1465865, LTI external_tool, in-class window - MT; Zack attends",
+   "title": "Attendance Check 0915",
    "grade": {
     "canvas_id": 1465865,
     "name": "9/15 - Attendance Check",
@@ -192,7 +192,7 @@
    "status": "done",
    "date": "2026-09-17",
    "note": "# Canvas 1465866, LTI external_tool, in-class window 12:00-12:50pm MT; Zack attends [manual:attendance-check-tied-to-physical-presence-in-that-class-mee] (audited 2026-10-21: already graded in Canvas)",
-   "title": "Canvas 1465866, LTI external_tool, in-class window - MT; Zack attends",
+   "title": "Attendance Check 0917",
    "grade": {
     "canvas_id": 1465866,
     "name": "9/17 - Attendance Check",
@@ -252,7 +252,7 @@
    "status": "done",
    "date": "2026-09-27",
    "note": "# Canvas 1467847, 10pt, online week respond to >=2 peers on Padlet (no in-class) (drift-added 2026-09-22)",
-   "title": "online week respond to >=2 peers on Padlet (no in-class)",
+   "title": "Online Week Padlet 0922",
    "grade": {
     "canvas_id": 1467847,
     "name": "9/22 & 24 - [ONLINE WEEK] Meaningfully respond to minimum of two peers on padlet in place of in-class attendance",
@@ -1512,7 +1512,7 @@
    "status": "done",
    "date": "2026-12-10",
    "note": "# Canvas 1468925, 100pt, A Profile of a Prophet Group Project (Zack's group: Elder Gerald Causse, in-class Oct 13 w/ Robert Cardon, Bree Cardon, Jamie Lewis; slides due Oct 12 11:59pm; in-class delivery is Zack's, cannot automate; research/slides automatable on request; no Canvas group, coordinate via Canvas Inbox; drift-added 2026-10-02) [manual:requires-in-class-group-presentation-by-zack-slides-are-sepa] (audited 2026-11-10: already graded in Canvas)",
-   "title": "A Profile of a Prophet Group Project (Zack's group: Elder Gerald Causse, in-class Oct 13 w/ Robert Cardon, Bree Cardon, Jamie Lewis; slides",
+   "title": "A Profile Of A Prophet Group Project",
    "grade": {
     "canvas_id": 1468925,
     "name": "A Profile of a Prophet Group Project",
@@ -1581,7 +1581,7 @@
    "status": "blocked_inperson",
    "date": "2026-12-17",
    "note": "# REL C 333 Become Project Part C Final Examination, due Thu 2026-12-17 5:00pm MT. Canvas 1466692, 100pt, remote online_upload (due_at/lock_at 2026-12-18T00:00:00Z). Final exam content, so Zack writes and submits it; the agent never does. [manual:final-exam-content-is-never-automated-per-hard-rule-zack-writes-and-submits]",
-   "title": "REL C 333 Become Project Part C Final Examination",
+   "title": "Become Project Part C Final Examination",
    "grade": {
     "canvas_id": 1466692,
     "name": "Become Project - Part C - Final Examination",
@@ -1620,5 +1620,5 @@
   "final_score": 67.05,
   "final_grade": "D+"
  },
- "built_at": "2026-12-08T20:29:49.750076+00:00"
+ "built_at": "2026-12-09T21:58:59.400434+00:00"
 }
