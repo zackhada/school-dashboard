@@ -261,9 +261,9 @@
   },
   {
    "key": "PARTICIPATION_QUIZ_12_08",
-   "status": "done",
+   "status": "blocked_inperson",
    "date": "2026-12-08",
-   "note": "# Canvas 1511347, 3pt, Participation Quiz 12.08 (in-class/participation; drift-added 2026-10-14) [manual:named-participation-quiz-participation-is-earned-in-class-no] (audited 2026-12-08: already graded in Canvas)"
+   "note": "# Canvas 1511347, 3pt, Participation Quiz 12.08 (in-class/participation; drift-added 2026-10-14) [manual:named-participation-quiz-participation-is-earned-in-class-no]"
   },
   {
    "key": "PARTICIPATION_QUIZ_12_10",

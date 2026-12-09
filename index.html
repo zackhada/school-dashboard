@@ -143,7 +143,10 @@ function statusOf(x){
   }
   return ['automated', 'todo'];
 }
-function words(s){ return norm(s).split(' ').filter(function(w){ return w.length > 2 && ['cengage','mindtap','class','pre','post'].indexOf(w) < 0; }); }
+// Course codes are not evidence: the ledger key repeats the course on every row,
+// so 'strat' (a prefix of 'strategy') attached the STRAT final exam to a reading
+// quiz and rendered the journal's name on the exam row (2026-12-09).
+function words(s){ return norm(s).split(' ').filter(function(w){ return w.length > 2 && ['cengage','mindtap','class','pre','post','strat','econ','fin','hrm','pse','rel','com','mcom'].indexOf(w) < 0; }); }
 function tokMatch(a,b){ if(a===b) return true; return a.length>=4 && b.length>=4 && (a.indexOf(b)===0 || b.indexOf(a)===0); }
 function overlapCount(tw,gw){ return tw.filter(function(a){ return gw.some(function(b){ return tokMatch(a,b); }); }).length; }
 function matchGrade(title, dueDay, grows){
@@ -151,9 +154,9 @@ function matchGrade(title, dueDay, grows){
   grows.forEach(function(g){
     var gday = g.due ? String(g.due).slice(0,10) : '';
     var overlap = overlapCount(tw, words(g.name));
-    // Learning Suite / MyEducator rows have no canvas_id; require a real name
-    // overlap so a shared due date cannot pair the wrong item.
-    if (overlap === 0 && g.canvas_id == null) return;
+    // A shared due date is never evidence on its own, with or without a
+    // canvas_id (2026-12-09: the STRAT final borrowed a 10/10 quiz grade).
+    if (overlap === 0) return;
     // Ledger dates are Mountain-local while Canvas due_at is UTC, so the
     // same deadline can be one calendar day apart. Exact day wins, +/-1 allowed.
     var dayBonus = 0;
