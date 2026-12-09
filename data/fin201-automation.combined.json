@@ -257,7 +257,10 @@
    "drift": false,
    "needs_zack": false,
    "needs_excerpt": null,
-   "judge": null,
+   "judge": {
+    "verdict": "manual",
+    "why": "Requires the student in person."
+   },
    "optional_ec": false,
    "surface": false,
    "actionable": false
@@ -334,5 +337,5 @@
  "needs_unassigned": false,
  "course_id": null,
  "overall": {},
- "built_at": "2026-12-09T11:29:14.195438+00:00"
+ "built_at": "2026-12-08T20:29:49.785589+00:00"
 }

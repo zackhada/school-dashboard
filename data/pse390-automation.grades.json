@@ -656,12 +656,12 @@
    "lock_at": "2026-12-08T22:30:00Z",
    "deadline": "2026-12-08T22:30:00Z",
    "points": 3.0,
-   "status": "graded",
-   "score": 3.0,
-   "grade": "3",
+   "status": "unsubmitted",
+   "score": null,
+   "grade": null,
    "missing": false,
-   "submitted_at": "2026-12-08T21:22:19Z",
-   "submission_type": "online_quiz",
+   "submitted_at": null,
+   "submission_type": null,
    "my_submission": "",
    "comments": []
   },
@@ -737,9 +737,9 @@
   }
  ],
  "overall": {
-  "current_score": 73.64,
+  "current_score": 73.33,
   "current_grade": "C",
-  "final_score": 51.21,
+  "final_score": 50.4,
   "final_grade": "E"
  },
  "source": "canvas-api"

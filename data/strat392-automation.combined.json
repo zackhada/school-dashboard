@@ -664,7 +664,7 @@
    "needs_excerpt": null,
    "judge": {
     "verdict": "manual",
-    "why": "Cumulative final exam taken in person during finals week."
+    "why": "Name is Final Exam; syllabus marks in-person cumulative final, no online submission"
    },
    "optional_ec": false,
    "surface": true,
@@ -681,5 +681,5 @@
   "final_score": 82.29,
   "final_grade": "B-"
  },
- "built_at": "2026-12-09T11:29:14.118140+00:00"
+ "built_at": "2026-12-08T20:29:49.708146+00:00"
 }

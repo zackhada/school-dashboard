@@ -475,7 +475,7 @@
    "needs_excerpt": null,
    "judge": {
     "verdict": "manual",
-    "why": "Named participation quiz; deleted upstream 404 stays manual, participation earned in class."
+    "why": "Named participation quiz; participation earned in class, deleted upstream 404"
    },
    "optional_ec": false,
    "surface": true,
@@ -835,7 +835,7 @@
    "needs_excerpt": null,
    "judge": {
     "verdict": "manual",
-    "why": "Named Participation Quiz; participation is earned in class, not online."
+    "why": "Named participation quiz; participation is earned in class regardless of quiz tool"
    },
    "optional_ec": false,
    "surface": true,
@@ -958,7 +958,7 @@
    "needs_excerpt": null,
    "judge": {
     "verdict": "manual",
-    "why": "Named Participation Quiz; participation is earned in class, not online."
+    "why": "Named participation quiz; participation is earned in class regardless of quiz tool"
    },
    "optional_ec": false,
    "surface": true,
@@ -1021,7 +1021,7 @@
    "needs_excerpt": null,
    "judge": {
     "verdict": "manual",
-    "why": "Named Participation Quiz; participation is earned in class, not online."
+    "why": "Named participation quiz; participation is earned in class regardless of quiz tool"
    },
    "optional_ec": false,
    "surface": true,
@@ -1054,7 +1054,7 @@
    "needs_excerpt": null,
    "judge": {
     "verdict": "manual",
-    "why": "Named Participation Quiz; participation is earned in class, not online."
+    "why": "Named participation quiz; participation is earned in class regardless of quiz tool"
    },
    "optional_ec": false,
    "surface": true,
@@ -1117,7 +1117,7 @@
    "needs_excerpt": null,
    "judge": {
     "verdict": "manual",
-    "why": "Named Participation Quiz; participation is earned in class, not online."
+    "why": "Named participation quiz; participation is earned in class"
    },
    "optional_ec": false,
    "surface": true,
@@ -1210,7 +1210,7 @@
    "needs_excerpt": null,
    "judge": {
     "verdict": "manual",
-    "why": "Named Participation Quiz; participation is earned in class, not online."
+    "why": "Named participation quiz; participation is earned in class regardless of quiz tool"
    },
    "optional_ec": false,
    "surface": true,
@@ -1278,10 +1278,10 @@
   },
   {
    "key": "PARTICIPATION_QUIZ_12_08",
-   "status": "done",
+   "status": "blocked_inperson",
    "date": "2026-12-08",
-   "note": "# Canvas 1511347, 3pt, Participation Quiz 12.08 (in-class/participation; drift-added 2026-10-14) [manual:named-participation-quiz-participation-is-earned-in-class-no] (audited 2026-12-08: already graded in Canvas)",
-   "title": "Participation Quiz 12.08 (in-class/participation; drift-added 2026-10-14)",
+   "note": "# Canvas 1511347, 3pt, Participation Quiz 12.08 (in-class/participation; drift-added 2026-10-14) [manual:named-participation-quiz-participation-is-earned-in-class-no]",
+   "title": "Participation Quiz 12.08",
    "grade": {
     "canvas_id": 1511347,
     "name": "Participation Quiz 12.08",
@@ -1289,21 +1289,24 @@
     "lock_at": "2026-12-08T22:30:00Z",
     "deadline": "2026-12-08T22:30:00Z",
     "points": 3.0,
-    "status": "graded",
-    "score": 3.0,
-    "grade": "3",
+    "status": "unsubmitted",
+    "score": null,
+    "grade": null,
     "missing": false,
-    "submitted_at": "2026-12-08T21:22:19Z",
-    "submission_type": "online_quiz",
+    "submitted_at": null,
+    "submission_type": null,
     "my_submission": "",
     "comments": []
    },
    "drift": false,
    "needs_zack": false,
    "needs_excerpt": null,
-   "judge": null,
+   "judge": {
+    "verdict": "manual",
+    "why": "Named participation quiz; participation is earned in class regardless of quiz tool"
+   },
    "optional_ec": false,
-   "surface": false,
+   "surface": true,
    "actionable": false
   },
   {
@@ -1333,7 +1336,7 @@
    "needs_excerpt": null,
    "judge": {
     "verdict": "manual",
-    "why": "Named Participation Quiz; participation is earned in class, not online."
+    "why": "Named participation quiz; participation is earned in class regardless of quiz tool"
    },
    "optional_ec": false,
    "surface": true,
@@ -1381,10 +1384,10 @@
  "needs_unassigned": false,
  "course_id": 38958,
  "overall": {
-  "current_score": 73.64,
+  "current_score": 73.33,
   "current_grade": "C",
-  "final_score": 51.21,
+  "final_score": 50.4,
   "final_grade": "E"
  },
- "built_at": "2026-12-09T11:29:14.193224+00:00"
+ "built_at": "2026-12-08T20:29:49.783476+00:00"
 }

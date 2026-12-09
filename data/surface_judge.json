@@ -1,7 +1,7 @@
 {
  "fallback_calls": 0,
  "fallback_reason": null,
- "generated_at": "2026-12-09T02:57:28.090559+00:00",
+ "generated_at": "2026-12-06T23:40:59.391459+00:00",
  "model": "opencode-go/deepseek-v4.1-flash",
  "models_used": {
   "opencode-go/deepseek-v4.1-flash": 7
@@ -17,15 +17,19 @@
     },
     "ECON_MEET_TA": {
      "verdict": "manual",
-     "why": "In-person TA lab in B090 JFSB; no online submission path, physical attendance required"
+     "why": "In-person TA lab in B090 JFSB; no online submission path, must attend in person"
     }
    }
   },
   "fin201-automation": {
    "detail": null,
-   "judged": 1,
+   "judged": 2,
    "verdicts": {
     "FIN_FINAL": {
+     "verdict": "manual",
+     "why": "Requires the student in person."
+    },
+    "FIN_MIDTERM_3": {
      "verdict": "manual",
      "why": "Requires the student in person."
     }
@@ -33,77 +37,93 @@
   },
   "hrm391-automation": {
    "detail": null,
-   "judged": 2,
+   "judged": 3,
    "verdicts": {
-    "HRM_FINAL_EXAM": {
+    "HRM_391_UNIT_3_EXAM_PART_2_OF_2_REMOTELY": {
+     "verdict": "manual",
+     "why": "Requires the student in person."
+    },
+    "HRM_REMAINING_EXAMS_AND_FINAL": {
      "verdict": "manual",
      "why": "Requires the student in person."
     },
     "PROF_PERSPECTIVE_INTERVIEW": {
      "verdict": "manual",
-     "why": "Requires bringing printed notes+summary to class for in-class peer check; physical artifact."
+     "why": "Requires printed notes+summary handed in and in-class peer check; physical artifact."
     }
    }
   },
   "is515-automation": {
    "detail": null,
-   "judged": 1,
+   "judged": 2,
    "verdicts": {
     "IS_EXAM2": {
      "verdict": "manual",
-     "why": "Name is Exam 2; exam names are manual by hard rule, even as a take-home with external_tool."
+     "why": "Requires the student in person."
+    },
+    "IS_PROJECT_PRESENT": {
+     "verdict": "manual",
+     "why": "In-class presentation to TA, sign-up required; Zack must present in person."
     }
    }
   },
   "pse390-automation": {
    "detail": null,
-   "judged": 8,
+   "judged": 9,
    "verdicts": {
     "PARTICIPATION_QUIZ_10_13_2": {
      "verdict": "manual",
-     "why": "Named participation quiz; deleted upstream 404 stays manual, participation earned in class."
+     "why": "Named participation quiz; participation earned in class, deleted upstream 404"
     },
     "PARTICIPATION_QUIZ_11_03": {
      "verdict": "manual",
-     "why": "Named Participation Quiz; participation is earned in class, not online."
+     "why": "Named participation quiz; participation is earned in class regardless of quiz tool"
     },
     "PARTICIPATION_QUIZ_11_12": {
      "verdict": "manual",
-     "why": "Named Participation Quiz; participation is earned in class, not online."
+     "why": "Named participation quiz; participation is earned in class regardless of quiz tool"
     },
     "PARTICIPATION_QUIZ_11_17": {
      "verdict": "manual",
-     "why": "Named Participation Quiz; participation is earned in class, not online."
+     "why": "Named participation quiz; participation is earned in class regardless of quiz tool"
     },
     "PARTICIPATION_QUIZ_11_19": {
      "verdict": "manual",
-     "why": "Named Participation Quiz; participation is earned in class, not online."
+     "why": "Named participation quiz; participation is earned in class regardless of quiz tool"
     },
     "PARTICIPATION_QUIZ_11_24": {
      "verdict": "manual",
-     "why": "Named Participation Quiz; participation is earned in class, not online."
+     "why": "Named participation quiz; participation is earned in class"
     },
     "PARTICIPATION_QUIZ_12_03": {
      "verdict": "manual",
-     "why": "Named Participation Quiz; participation is earned in class, not online."
+     "why": "Named participation quiz; participation is earned in class regardless of quiz tool"
+    },
+    "PARTICIPATION_QUIZ_12_08": {
+     "verdict": "manual",
+     "why": "Named participation quiz; participation is earned in class regardless of quiz tool"
     },
     "PARTICIPATION_QUIZ_12_10": {
      "verdict": "manual",
-     "why": "Named Participation Quiz; participation is earned in class, not online."
+     "why": "Named participation quiz; participation is earned in class regardless of quiz tool"
     }
    }
   },
   "rel-c-333-automation": {
    "detail": null,
-   "judged": 2,
+   "judged": 3,
    "verdicts": {
     "12_10_ATTENDANCE_CHECK": {
      "verdict": "manual",
-     "why": "Named attendance check; attendance recorded in the classroom."
+     "why": "Named attendance check; attendance is recorded in the classroom, so manual per hard rule."
+    },
+    "12_8_ATTENDANCE_CHECK": {
+     "verdict": "manual",
+     "why": "Named attendance check; attendance is recorded in the classroom, so manual per hard rule."
     },
     "BECOME_PROJECT_PART_C_FINAL_EXAMINATION": {
      "verdict": "manual",
-     "why": "Name is Final Examination; exams are manual per hard rule."
+     "why": "Named final examination; an item named as an exam is manual even with an online upload box."
     }
    }
   },
@@ -113,11 +133,11 @@
    "verdicts": {
     "SESSION1_WHAT_IS_STRATEGY": {
      "verdict": "manual",
-     "why": "No online submission; deliverable was bringing examples to Sep 8 class in person."
+     "why": "submission_types=none; deliverable was bringing examples to Sep 8 class, no online path"
     },
     "STRAT_FINAL_EXAM": {
      "verdict": "manual",
-     "why": "Cumulative final exam taken in person during finals week."
+     "why": "Name is Final Exam; syllabus marks in-person cumulative final, no online submission"
     }
    }
   }

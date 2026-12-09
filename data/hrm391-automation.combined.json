@@ -58,7 +58,7 @@
    "needs_excerpt": null,
    "judge": {
     "verdict": "manual",
-    "why": "Requires bringing printed notes+summary to class for in-class peer check; physical artifact."
+    "why": "Requires printed notes+summary handed in and in-class peer check; physical artifact."
    },
    "optional_ec": false,
    "surface": true,
@@ -500,7 +500,10 @@
    "drift": false,
    "needs_zack": false,
    "needs_excerpt": null,
-   "judge": null,
+   "judge": {
+    "verdict": "manual",
+    "why": "Requires the student in person."
+   },
    "optional_ec": false,
    "surface": false,
    "actionable": false
@@ -530,10 +533,7 @@
    "drift": false,
    "needs_zack": false,
    "needs_excerpt": null,
-   "judge": {
-    "verdict": "manual",
-    "why": "Requires the student in person."
-   },
+   "judge": null,
    "optional_ec": false,
    "surface": true,
    "actionable": true
@@ -546,8 +546,8 @@
  "overall": {
   "current_score": 85.66,
   "current_grade": "B",
-  "final_score": 81.44,
-  "final_grade": "B-"
+  "final_score": 64.2,
+  "final_grade": "D"
  },
- "built_at": "2026-12-09T11:29:14.106559+00:00"
+ "built_at": "2026-12-08T20:29:49.696633+00:00"
 }

@@ -72,7 +72,11 @@ def norm(s):
     return re.sub(r"[^a-z0-9]+", " ", str(s or "").lower()).strip()
 
 
-STOP = {"cengage", "mindtap", "class", "pre", "post"}
+# Course-code prefixes are not evidence of a match: the ledger key repeats the
+# course on every row, so "STRAT" matched "Strategy Journal 1" and attached that
+# 25-point journal to the syllabus-only final exam (2026-12-09).
+STOP = {"cengage", "mindtap", "class", "pre", "post",
+        "strat", "econ", "fin", "hrm", "pse", "rel", "com", "mcom"}
 
 
 def words(s):
@@ -101,6 +105,11 @@ def title_from(key, note):
                      ("Interview", "Professional Perspective Interview")]:
         if pat in n:
             return val
+    # A note is prose often enough that using it as the label produced
+    # "VRIO journal. SUBMITTED 2026-12-08T17:57:55Z, attempt 1, ..." under an
+    # assignment column. If what is left looks like a sentence, use the key.
+    if n.count(". ") >= 1 or len(n.split()) > 9:
+        n = ""
     pm = re.search(r"PARTICIPATION_QUIZ_([A-Z]{3})(\d{1,2})", key or "")
     if pm:
         return "Participation Quiz %s %s" % (pm.group(1).capitalize(), pm.group(2))
@@ -442,9 +451,25 @@ def build_repo(repo):
     # Global best-first assignment: highest score wins each Canvas row, so a
     # ledger row is never silently dropped in favour of another.
     gwords = [words(g.get("name")) for g in grades]
+    # An explicit "Canvas <id>" in the ledger note is the strongest evidence
+    # there is: force that pairing and take the row out of fuzzy matching
+    # (2026-12-09: the same note text could otherwise drift onto a neighbour).
+    by_canvas = {}
+    for gi, g in enumerate(grades):
+        cid = g.get("canvas_id")
+        if cid:
+            by_canvas[str(cid)] = gi
+    pinned, pinned_g = {}, set()
+    for i, (x, title) in enumerate(prepped):
+        m = re.search(r"\bCanvas\s+(\d{4,6})\b", str(x.get("note") or ""))
+        if m and m.group(1) in by_canvas:
+            gi = by_canvas[m.group(1)]
+            if gi not in pinned_g:
+                pinned[i] = gi
+                pinned_g.add(gi)
     pairs = []
     for i, (x, title) in enumerate(prepped):
-        if i in syllabus_only:
+        if i in syllabus_only or i in pinned:
             continue
         tw = words(str(title) + " " + str(x.get("key", "")))
         for gi, g in enumerate(grades):
@@ -475,7 +500,7 @@ def build_repo(repo):
             if score > 0:
                 pairs.append((score, i, gi))
     pairs.sort(key=lambda t: -t[0])
-    assign, used_g = {}, set()
+    assign, used_g = dict(pinned), set(pinned.values())
     for score, i, gi in pairs:
         if i in assign or gi in used_g:
             continue
