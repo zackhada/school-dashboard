@@ -1,15 +1,7 @@
 {
- "generated": "2026-12-08",
+ "generated": "2026-12-10",
  "missed": [],
  "exam_windows": [
-  {
-   "course": "HRM 391",
-   "test": "HRM 391 Exam 3 (Canvas, Proctorio) - BOTH parts",
-   "opens": "Dec 02, 2026 11:00 AM",
-   "closes": "Dec 08, 2026 11:59 PM",
-   "score": "",
-   "source": "registry"
-  },
   {
    "course": "HRM 391",
    "test": "HRM 391 Final Exam (Canvas, Proctorio)",
@@ -122,18 +114,6 @@
  "closing_soon": [
   {
    "course": "PSE 390",
-   "assignment": "Participation Quiz 12.08",
-   "due": "2026-12-08",
-   "points": 3.0,
-   "canvas_id": 1511347,
-   "deadline_kind": "due",
-   "owner": "zack",
-   "covered": true,
-   "ledger_key": "PARTICIPATION_QUIZ_12_08",
-   "ledger_status": "blocked_inperson"
-  },
-  {
-   "course": "PSE 390",
    "assignment": "Participation Quiz 12.10",
    "due": "2026-12-10",
    "points": 3.0,
@@ -155,13 +135,37 @@
    "covered": true,
    "ledger_key": "12_10_ATTENDANCE_CHECK",
    "ledger_status": "blocked_inperson"
+  },
+  {
+   "course": "ECON110",
+   "assignment": "course evaluation",
+   "due": "2026-12-11",
+   "points": null,
+   "deadline_kind": "ledger close 23:59",
+   "owner": "agent",
+   "covered": true,
+   "ledger_key": "ECON_COURSE_EVAL",
+   "ledger_status": "pending",
+   "source": "ledger",
+   "level": "WATCH",
+   "note": ""
   }
  ],
  "ledger_gaps": [],
  "testing_center_error": "testing-center-helper-missing (no school-healer/scripts/testing_center.py next to this repo)",
  "exam_windows_source": "registry",
  "ledger_deadlines": {
-  "generated": "2026-12-08T13:29:49.651016-07:00",
-  "items": []
+  "generated": "2026-12-09T20:07:14.949975-07:00",
+  "items": [
+   {
+    "repo": "econ110-automation",
+    "key": "ECON_COURSE_EVAL",
+    "title": "course evaluation",
+    "close": "2026-12-11T23:59-0700",
+    "close_local": "2026-12-11 23:59 MT",
+    "hours": 51.9,
+    "level": "WATCH"
+   }
+  ]
  }
 }
