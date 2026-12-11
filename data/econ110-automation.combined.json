@@ -1323,7 +1323,7 @@
   },
   {
    "key": "ECON_COURSE_EVAL",
-   "status": "pending",
+   "status": "done",
    "date": "2026-12-11",
    "note": "# course evaluation",
    "title": "course evaluation",
@@ -1354,5 +1354,5 @@
   "current_score": 68.18,
   "source": "learning-suite-points"
  },
- "built_at": "2026-12-10T03:07:15.096557+00:00"
+ "built_at": "2026-12-11T03:42:01.839567+00:00"
 }

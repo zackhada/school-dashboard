@@ -810,10 +810,10 @@
   },
   {
    "key": "PARTICIPATION_QUIZ_11_03",
-   "status": "blocked_inperson",
+   "status": "done",
    "date": "2026-11-03",
-   "note": "# Canvas 1511335, 3pt, Participation Quiz 11.03 (in-class/participation; drift-added 2026-10-20) [manual:named-participation-quiz-participation-is-earned-in-class-no]",
-   "title": "Participation Quiz 11.03",
+   "note": "# Canvas 1511335, 3pt, Participation Quiz 11.03 (in-class/participation; drift-added 2026-10-20) [manual:named-participation-quiz-participation-is-earned-in-class-no] (audited 2026-12-10: already graded in Canvas)",
+   "title": "Participation Quiz 11.03 (in-class/participation; drift-added 2026-10-20)",
    "grade": {
     "canvas_id": 1511335,
     "name": "Participation Quiz 11.03",
@@ -838,7 +838,7 @@
     "why": "Named participation quiz; participation is earned in class regardless of quiz tool"
    },
    "optional_ec": false,
-   "surface": true,
+   "surface": false,
    "actionable": false
   },
   {
@@ -933,10 +933,10 @@
   },
   {
    "key": "PARTICIPATION_QUIZ_11_12",
-   "status": "blocked_inperson",
+   "status": "done",
    "date": "2026-11-12",
-   "note": "# Canvas 1511340, 3pt, Participation Quiz 11.12 (in-class/participation; drift-added 2026-10-14) [manual:named-participation-quiz-participation-is-earned-in-class-no]",
-   "title": "Participation Quiz 11.12",
+   "note": "# Canvas 1511340, 3pt, Participation Quiz 11.12 (in-class/participation; drift-added 2026-10-14) [manual:named-participation-quiz-participation-is-earned-in-class-no] (audited 2026-12-10: already graded in Canvas)",
+   "title": "Participation Quiz 11.12 (in-class/participation; drift-added 2026-10-14)",
    "grade": {
     "canvas_id": 1511340,
     "name": "Participation Quiz 11.12",
@@ -961,7 +961,7 @@
     "why": "Named participation quiz; participation is earned in class regardless of quiz tool"
    },
    "optional_ec": false,
-   "surface": true,
+   "surface": false,
    "actionable": false
   },
   {
@@ -996,10 +996,10 @@
   },
   {
    "key": "PARTICIPATION_QUIZ_11_17",
-   "status": "blocked_inperson",
+   "status": "done",
    "date": "2026-11-17",
-   "note": "# Canvas 1511341, 3pt, Participation Quiz 11.17 (in-class/participation; drift-added 2026-10-14) [manual:named-participation-quiz-participation-is-earned-in-class-no]",
-   "title": "Participation Quiz 11.17",
+   "note": "# Canvas 1511341, 3pt, Participation Quiz 11.17 (in-class/participation; drift-added 2026-10-14) [manual:named-participation-quiz-participation-is-earned-in-class-no] (audited 2026-12-10: already graded in Canvas)",
+   "title": "Participation Quiz 11.17 (in-class/participation; drift-added 2026-10-14)",
    "grade": {
     "canvas_id": 1511341,
     "name": "Participation Quiz 11.17",
@@ -1024,15 +1024,15 @@
     "why": "Named participation quiz; participation is earned in class regardless of quiz tool"
    },
    "optional_ec": false,
-   "surface": true,
+   "surface": false,
    "actionable": false
   },
   {
    "key": "PARTICIPATION_QUIZ_11_19",
-   "status": "blocked_inperson",
+   "status": "done",
    "date": "2026-11-19",
-   "note": "# Canvas 1511342, 3pt, Participation Quiz 11.19 (in-class/participation; drift-added 2026-10-14) [manual:named-participation-quiz-participation-is-earned-in-class-no]",
-   "title": "Participation Quiz 11.19",
+   "note": "# Canvas 1511342, 3pt, Participation Quiz 11.19 (in-class/participation; drift-added 2026-10-14) [manual:named-participation-quiz-participation-is-earned-in-class-no] (audited 2026-12-10: already graded in Canvas)",
+   "title": "Participation Quiz 11.19 (in-class/participation; drift-added 2026-10-14)",
    "grade": {
     "canvas_id": 1511342,
     "name": "Participation Quiz 11.19",
@@ -1057,7 +1057,7 @@
     "why": "Named participation quiz; participation is earned in class regardless of quiz tool"
    },
    "optional_ec": false,
-   "surface": true,
+   "surface": false,
    "actionable": false
   },
   {
@@ -1185,10 +1185,10 @@
   },
   {
    "key": "PARTICIPATION_QUIZ_12_03",
-   "status": "blocked_inperson",
+   "status": "done",
    "date": "2026-12-03",
-   "note": "# Canvas 1511346, 3pt, Participation Quiz 12.03 (in-class/participation; drift-added 2026-10-14) [manual:named-participation-quiz-participation-is-earned-in-class-no]",
-   "title": "Participation Quiz 12.03",
+   "note": "# Canvas 1511346, 3pt, Participation Quiz 12.03 (in-class/participation; drift-added 2026-10-14) [manual:named-participation-quiz-participation-is-earned-in-class-no] (audited 2026-12-10: already graded in Canvas)",
+   "title": "Participation Quiz 12.03 (in-class/participation; drift-added 2026-10-14)",
    "grade": {
     "canvas_id": 1511346,
     "name": "Participation Quiz 12.03",
@@ -1213,7 +1213,7 @@
     "why": "Named participation quiz; participation is earned in class regardless of quiz tool"
    },
    "optional_ec": false,
-   "surface": true,
+   "surface": false,
    "actionable": false
   },
   {
@@ -1389,5 +1389,5 @@
   "final_score": 50.4,
   "final_grade": "E"
  },
- "built_at": "2026-12-10T03:07:15.062824+00:00"
+ "built_at": "2026-12-11T03:42:01.759292+00:00"
 }

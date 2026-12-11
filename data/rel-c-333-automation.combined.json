@@ -1545,10 +1545,10 @@
   },
   {
    "key": "12_10_ATTENDANCE_CHECK",
-   "status": "blocked_inperson",
+   "status": "done",
    "date": "2026-12-10",
-   "note": "# Canvas 1466192, 10pt, 12/10 - Attendance Check (in-class/participation; drift-added 2026-10-08) [manual:named-attendance-check-attendance-is-recorded-in-the-classro]",
-   "title": "12/10 - Attendance Check",
+   "note": "# Canvas 1466192, 10pt, 12/10 - Attendance Check (in-class/participation; drift-added 2026-10-08) [manual:named-attendance-check-attendance-is-recorded-in-the-classro] (audited 2026-12-10: already graded in Canvas)",
+   "title": "12/10 - Attendance Check (in-class/participation; drift-added 2026-10-08)",
    "grade": {
     "canvas_id": 1466192,
     "name": "12/10 - Attendance Check",
@@ -1566,14 +1566,14 @@
     "comments": []
    },
    "drift": false,
-   "needs_zack": true,
-   "needs_excerpt": "In person (remaining):\n- Attendance Checks (10pts each) on 12/1, 12/3, 12/8, 12/10: in-class LTI checks TTh 12:00-12:50pm, Fox, MARB 109.\n- Pre-class study and Padlet sharing (10pts each) are remote and the agent does them.",
+   "needs_zack": false,
+   "needs_excerpt": null,
    "judge": {
     "verdict": "manual",
     "why": "Named attendance check; attendance is recorded in the classroom, so manual per hard rule."
    },
    "optional_ec": false,
-   "surface": true,
+   "surface": false,
    "actionable": false
   },
   {
@@ -1612,7 +1612,7 @@
  ],
  "unmatched_canvas": [],
  "needs": "In person (remaining):\n- Attendance Checks (10pts each) on 12/1, 12/3, 12/8, 12/10: in-class LTI checks TTh 12:00-12:50pm, Fox, MARB 109.\n- Pre-class study and Padlet sharing (10pts each) are remote and the agent does them.",
- "needs_unassigned": false,
+ "needs_unassigned": true,
  "course_id": 38438,
  "overall": {
   "current_score": 79.59,
@@ -1620,5 +1620,5 @@
   "final_score": 67.05,
   "final_grade": "D+"
  },
- "built_at": "2026-12-10T03:07:15.040728+00:00"
+ "built_at": "2026-12-11T03:42:01.694132+00:00"
 }

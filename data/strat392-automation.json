@@ -141,9 +141,9 @@
   },
   {
    "key": "STRAT_FINAL_EXAM",
-   "status": "blocked_inperson",
-   "date": "2026-12-14",
-   "note": "# STRAT 392 Final Exam, due date per the university final exam schedule (finals week Dec 14-18). 210 pts, 30% of the grade, cumulative with emphasis on Sessions 14-27. Exact slot not posted in Canvas yet; last class is Tue Dec 15. Confirm room/time with the TA/professor. Zack takes it in person. [manual:in-person-final-exam-syllabus-date]"
+   "status": "pending",
+   "date": "2026-12-16",
+   "note": "# Canvas quiz 676254 \"STRAT 392 Final Examination - Fall 2026 (V3) (Remotely Proctored)\", 210 pts, 50 questions, 1 attempt, NO time limit, due 2026-12-18T06:59:59Z (Thu Dec 17 11:59pm MT), no unlock/lock window, no access code, no IP filter. REMOTE proctored, NOT an in-person sitting: the earlier 'in person' reading came from the syllabus line 'date and location follow the university final exam schedule' and was wrong (verified live Canvas 2026-12-10). Zack can take it from out of state, so the Dec 13 departure is not a blocker. Proctorio needs a webcam, the extension in Chrome, and stable internet. Single attempt, cumulative, multiple choice plus free response plus case questions."
   },
   {
    "key": "STRAT_MIDTERM",
