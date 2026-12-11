@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10",
+ "generated": "2026-12-11",
  "missed": [],
  "exam_windows": [
   {
@@ -7,14 +7,6 @@
    "test": "HRM 391 Final Exam (Canvas, Proctorio)",
    "opens": "Dec 09, 2026 12:00 AM",
    "closes": "Dec 17, 2026 11:59 PM",
-   "score": "",
-   "source": "registry"
-  },
-  {
-   "course": "ECON 110",
-   "test": "ECON 110 Final Exam (Dec 10, 6:00pm MT; location to confirm)",
-   "opens": "Dec 10, 2026 06:00 PM",
-   "closes": "Dec 10, 2026 06:00 PM",
    "score": "",
    "source": "registry"
   },
@@ -36,9 +28,9 @@
   },
   {
    "course": "STRAT 392",
-   "test": "STRAT 392 Final Exam (date per university schedule)",
-   "opens": "Dec 14, 2026 08:00 AM",
-   "closes": "Dec 18, 2026 05:00 PM",
+   "test": "STRAT 392 Final Exam: remotely proctored Canvas quiz, due Dec 17 11:59pm MT",
+   "opens": "Dec 10, 2026 12:00 AM",
+   "closes": "Dec 18, 2026 06:59 AM",
    "score": "",
    "source": "registry"
   },
@@ -51,7 +43,16 @@
    "source": "registry"
   }
  ],
- "missing_from_ledger": [],
+ "missing_from_ledger": [
+  {
+   "course": "STRAT 392",
+   "assignment": "STRAT 392 Final Examination - Fall 2026 (V3) (Remotely Proctored)",
+   "due": "2026-12-17",
+   "points": 210.0,
+   "canvas_id": 1550812,
+   "deadline_kind": "due"
+  }
+ ],
  "date_drift": [],
  "zero_watch": [
   {
@@ -111,61 +112,22 @@
    "score": 0.0
   }
  ],
- "closing_soon": [
+ "closing_soon": [],
+ "ledger_gaps": [
   {
-   "course": "PSE 390",
-   "assignment": "Participation Quiz 12.10",
-   "due": "2026-12-10",
-   "points": 3.0,
-   "canvas_id": 1511348,
-   "deadline_kind": "due",
-   "owner": "zack",
-   "covered": true,
-   "ledger_key": "PARTICIPATION_QUIZ_12_10",
-   "ledger_status": "blocked_inperson"
-  },
-  {
-   "course": "REL C 333",
-   "assignment": "12/10 - Attendance Check",
-   "due": "2026-12-10",
-   "points": 10.0,
-   "canvas_id": 1466192,
-   "deadline_kind": "due",
-   "owner": "zack",
-   "covered": true,
-   "ledger_key": "12_10_ATTENDANCE_CHECK",
-   "ledger_status": "blocked_inperson"
-  },
-  {
-   "course": "ECON110",
-   "assignment": "course evaluation",
-   "due": "2026-12-11",
-   "points": null,
-   "deadline_kind": "ledger close 23:59",
-   "owner": "agent",
-   "covered": true,
-   "ledger_key": "ECON_COURSE_EVAL",
-   "ledger_status": "pending",
-   "source": "ledger",
-   "level": "WATCH",
-   "note": ""
+   "course": "STRAT 392",
+   "assignment": "STRAT 392 Final Examination - Fall 2026 (V3) (Remotely Proctored)",
+   "due": "2026-12-17",
+   "points": 210.0,
+   "canvas_id": 1550812,
+   "state": "unsubmitted",
+   "score": null
   }
  ],
- "ledger_gaps": [],
  "testing_center_error": "testing-center-helper-missing (no school-healer/scripts/testing_center.py next to this repo)",
  "exam_windows_source": "registry",
  "ledger_deadlines": {
-  "generated": "2026-12-09T20:07:14.949975-07:00",
-  "items": [
-   {
-    "repo": "econ110-automation",
-    "key": "ECON_COURSE_EVAL",
-    "title": "course evaluation",
-    "close": "2026-12-11T23:59-0700",
-    "close_local": "2026-12-11 23:59 MT",
-    "hours": 51.9,
-    "level": "WATCH"
-   }
-  ]
+  "generated": "2026-12-10T22:55:05.104544-07:00",
+  "items": []
  }
 }
