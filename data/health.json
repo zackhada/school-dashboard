@@ -1,7 +1,11 @@
 {
- "generated": "2026-12-11T05:54Z",
+ "generated": "2026-12-12T05:54Z",
  "healer": {
   "recent": [
+   {
+    "at": "2026-12-11T08:40:24Z",
+    "conclusion": "success"
+   },
    {
     "at": "2026-12-10T07:06:52Z",
     "conclusion": "success"
@@ -17,10 +21,6 @@
    {
     "at": "2026-12-06T23:38:39Z",
     "conclusion": "success"
-   },
-   {
-    "at": "2026-12-05T23:27:37Z",
-    "conclusion": "success"
    }
   ],
   "consecutive_failures": 0,
@@ -31,8 +31,8 @@
  "selftest": {
   "ok": true,
   "host": "spare",
-  "ts": "2026-12-10T21:13:24-07:00",
-  "age_hours": 1.7,
+  "ts": "2026-12-11T21:08:50-07:00",
+  "age_hours": 1.8,
   "problems": [],
   "fixed": []
  },
@@ -44,13 +44,13 @@
  "stale_queued_runs": 0,
  "stale_repos": [],
  "heartbeat": {
-  "ts": "2026-12-10T21:56:05-07:00",
-  "age_hours": 1.0,
+  "ts": "2026-12-11T22:00:48-07:00",
+  "age_hours": 0.9,
   "free_gb": "16",
   "bridge": true,
   "guard": "up",
   "quiet_hours": true,
-  "expected_asleep": true
+  "expected_asleep": false
  },
  "errors": [],
  "healthy": true

@@ -114,6 +114,12 @@
    "status": "done",
    "date": "2026-12-07",
    "note": "# Canvas 1541641, 1pt, 1-question survey. Submitted 2026-12-05T03:33:41Z and GRADED 1/1 (verified live Canvas 2026-12-08). The row had drifted back to pending; it is not outstanding."
+  },
+  {
+   "key": "HRM_391_FINAL_EXAMINATION_CLOSED_PROCTOR",
+   "status": "blocked_inperson",
+   "date": "2026-12-11",
+   "note": "# Canvas 1552860, 117pt, HRM 391 \u2014 Final Examination CLOSED (Proctorio Version) (proctored; drift-added 2026-12-11) [manual:proctored]"
   }
  ],
  "source": "progress.txt"

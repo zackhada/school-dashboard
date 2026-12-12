@@ -524,6 +524,21 @@
    "actionable": false
   },
   {
+   "key": "HRM_391_FINAL_EXAMINATION_CLOSED_PROCTOR",
+   "status": "blocked_inperson",
+   "date": "2026-12-11",
+   "note": "# Canvas 1552860, 117pt, HRM 391 \u2014 Final Examination CLOSED (Proctorio Version) (proctored; drift-added 2026-12-11) [manual:proctored]",
+   "title": "HRM 391 \u2014 Final Examination CLOSED (Proctorio Version)",
+   "grade": null,
+   "drift": false,
+   "needs_zack": false,
+   "needs_excerpt": null,
+   "judge": null,
+   "optional_ec": false,
+   "surface": true,
+   "actionable": true
+  },
+  {
    "key": "HRM_FINAL_EXAM",
    "status": "blocked_inperson",
    "date": "2026-12-17",
@@ -564,5 +579,5 @@
   "final_score": 64.2,
   "final_grade": "D"
  },
- "built_at": "2026-12-11T05:55:05.157029+00:00"
+ "built_at": "2026-12-12T05:54:11.823839+00:00"
 }
