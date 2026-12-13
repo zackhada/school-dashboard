@@ -540,9 +540,9 @@
   },
   {
    "key": "HRM_FINAL_EXAM",
-   "status": "blocked_inperson",
+   "status": "blocked_needs_zack",
    "date": "2026-12-17",
-   "note": "# HRM 391 Final Exam, due Thu 2026-12-17 11:59pm MT (Canvas Proctorio). Canvas module \"Final Exam | Open Dec. 9 - 17\": opens Wed 2026-12-09. Not published as an assignment yet (no Canvas link). 20% of the grade. Zack takes it; the agent never answers or submits exam content. [manual:proctored-final-exam-zack-takes]",
+   "note": "# Canvas 1555962 \"Final Examination (Replacement - NOT Proctorio)\", 117pt, due 2026-12-17 11:59pm MT. SUBMITTED 2026-12-11T23:33:06Z (4:33pm MT) but the recorded attempt is EMPTY: results page shows \"(no answer)\" on all 41 questions, 0/117, attempt time = the full 2h limit (auto-submit), score 0 entered 2s after submission. Verified 2026-12-12 by downloading the results view and comparing against the graded Unit 3 Part 2 exam (which shows real answers). The Proctorio version 1552860 closed 2026-12-11 12:30pm unsubmitted and still sits in the same 20% Final Exam group. Zack must retake or get a TA/instructor reset; the agent never touches exam content.",
    "title": "Hrm Final Exam",
    "grade": {
     "canvas_id": 1548204,
@@ -579,5 +579,5 @@
   "final_score": 64.2,
   "final_grade": "D"
  },
- "built_at": "2026-12-12T05:54:11.823839+00:00"
+ "built_at": "2026-12-13T04:30:59.837182+00:00"
 }

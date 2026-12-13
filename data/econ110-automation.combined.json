@@ -1296,9 +1296,9 @@
   },
   {
    "key": "ECON_FINAL",
-   "status": "blocked_inperson",
+   "status": "done",
    "date": "2026-12-10",
-   "note": "# ECON 110 Final Exam, due Thu 2026-12-10 6:00pm MST per the Learning Suite gradebook (225 pts, comprehensive). LS says it is administered by the Testing Center. Testing Center /my-exams has NOT posted an ECON 110 final row yet (only Midterm 1/2 as of 2026-12-06); the syllabus outline says finals week Dec 12-17 with a $5 late fee after 2pm on the last day. Treat Dec 10 6:00pm as the safe deadline and confirm the posted window at testing.byu.edu before then. [manual:requires-the-student-in-person]",
+   "note": "# ECON 110 Final Exam, 225 pts, paper exam in MARB 207 (MARB 221 on Thu). Window Sat Dec 12 - Thu Dec 17, 8:00am-5:00pm, last exam handed out 4:00pm. TAKEN by Zack in finals week (confirmed 2026-12-12). Learning Suite announcement 2026-12-11: \"All grades except the Final have now been recorded.\" Grade posts by hand after the window closes.",
    "title": "Econ Final",
    "grade": {
     "name": "Final Exam",
@@ -1318,15 +1318,15 @@
     "why": "Requires the student in person."
    },
    "optional_ec": false,
-   "surface": true,
-   "actionable": true
+   "surface": false,
+   "actionable": false
   },
   {
    "key": "ECON_COURSE_EVAL",
    "status": "done",
    "date": "2026-12-11",
-   "note": "# course evaluation",
-   "title": "course evaluation",
+   "note": "# Course Evaluation, 10pt, scored 10/10 in Learning Suite (grades snapshot 2026-12-12). Was still pending in the ledger after grading.",
+   "title": "Econ Course Eval",
    "grade": {
     "name": "Course Evaluation",
     "due": "2026-12-11T23:59:00",
@@ -1354,5 +1354,5 @@
   "current_score": 68.18,
   "source": "learning-suite-points"
  },
- "built_at": "2026-12-12T05:54:11.913368+00:00"
+ "built_at": "2026-12-13T04:30:59.930064+00:00"
 }

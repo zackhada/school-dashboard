@@ -87,9 +87,9 @@
   },
   {
    "key": "FIN_FINAL",
-   "status": "blocked_inperson",
+   "status": "done",
    "date": "2026-12-17",
-   "note": "# FIN 201 Final Exam, due Thu 2026-12-17 8:00pm MT at the Testing Center. Opens Sat 2026-12-12 8:00am, no late fee window. 400 of 1200 points. Test 1 45%, Test 2 56%, Test 3 48% (taken Fri 2026-11-13), so the final is the last 400 points. [manual:requires-the-student-in-person]"
+   "note": "# FIN 201 Final Exam, Testing Center. TAKEN Sat 2026-12-12 1:14pm MT, scored 28/40 = 70% (testing.byu.edu /personal-report, read 2026-12-12). Window was Dec 12 8:00am - Dec 17 8:00pm, no late fee. Series: Test 1 45%, Test 2 56%, Test 3 48%, Final 70%."
   }
  ],
  "source": "progress.txt"

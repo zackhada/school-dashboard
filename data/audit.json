@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12",
+ "generated": "2026-12-13",
  "missed": [],
  "exam_windows": [
   {
@@ -122,6 +122,15 @@
  "closing_soon": [],
  "ledger_gaps": [
   {
+   "course": "HRM 391",
+   "assignment": "HRM 391 - Unit 3 Exam - Part 1 of 2 (Remotely Proctored)",
+   "due": "2026-12-08",
+   "points": 50.0,
+   "canvas_id": 1539377,
+   "state": "graded",
+   "score": 42.5
+  },
+  {
    "course": "STRAT 392",
    "assignment": "STRAT 392 Final Examination - Fall 2026 (V3) (Remotely Proctored)",
    "due": "2026-12-17",
@@ -134,7 +143,7 @@
  "testing_center_error": "testing-center-helper-missing (no school-healer/scripts/testing_center.py next to this repo)",
  "exam_windows_source": "registry",
  "ledger_deadlines": {
-  "generated": "2026-12-11T22:54:11.779011-07:00",
+  "generated": "2026-12-12T21:30:59.787489-07:00",
   "items": []
  }
 }
