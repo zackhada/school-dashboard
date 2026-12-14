@@ -244,7 +244,7 @@
    "end": "2026-12-17T23:59:00",
    "location": "Canvas, Proctorio",
    "status": "upcoming",
-   "note": "Window is Dec 9 - Dec 17 11:59pm MT (Canvas module \"Final Exam | Open Dec. 9 - 17\" plus the \"Key Dates this Semester\" page), so Dec 9-12 is available and sitting it before the 13th is confirmed feasible. NOT a corrected Dec 12 start. Format from the course's own study guide: 100 points, seven major questions, short written responses in separate answer fields, 120 minutes, closed-book, proctored, completed independently, Summit Home Services case supplied inside the exam. Proctorio verified installed and working on Zack's Chrome (extension 1.5.26177.67; he took a Proctorio exam 20 minutes earlier). STILL NOT PUBLISHED: as of Dec 7 06:00pm MT there is no final exam quiz or assignment in Canvas at all (checked assignments + quizzes endpoints), so no attempt can be started until it appears. Dry run available: Canvas 1548204 \"HRM 391 - Final Exam Practice\" (0 points, Proctorio external tool, closes Dec 17) to confirm the proctoring flow. Prep files downloaded to hrm391/final_exam_prep/. Zack takes the final; the agent never answers or submits exam content.",
+   "note": "Canvas 1555962 \"Final Examination (Replacement - NOT Proctorio)\", 117pt, due 2026-12-17 11:59pm MT. The attempt submitted 2026-12-11T23:33:06Z recorded EMPTY (0/117, \"(no answer)\" on all 41 questions, auto-submitted at the 2h limit). Zack needs a retake or a TA/instructor reset before Dec 17; the agent never touches exam content. The Proctorio version 1552860 closed Dec 11 and still sits in the same 20% Final Exam group.",
    "source": "Canvas API courses/37899 modules + assignments + quizzes + files 14645609/14645610, read 2026-12-07",
    "kind": "exam"
   },
@@ -290,14 +290,14 @@
   {
    "id": "strat-final",
    "course": "STRAT 392",
-   "title": "STRAT 392 Final Exam: remotely proctored Canvas quiz, due Dec 17 11:59pm MT",
+   "title": "STRAT 392 Final Exam: remotely proctored Canvas quiz (taken)",
    "points": 210,
    "start": "2026-12-10T00:00:00",
    "end": "2026-12-18T06:59:59",
    "location": "Canvas, Proctorio (remote)",
-   "status": "pending",
-   "note": "210 pts, 50 questions, 1 attempt, no time limit, no availability window. Not an in-person sitting, so the Dec 13 departure does not block it. Verified live Canvas 2026-12-10.",
-   "source": "strat392 Canvas syllabus body, Final Exam (210 points)",
+   "status": "done",
+   "note": "Canvas quiz 676254, 210 pts, 50 questions, 1 attempt, no time limit. TAKEN BY ZACK 2026-12-14, submitted 2026-12-14T17:46:24Z (10:46am MT), attempt 1, not late, graded 168/210 (80%). The agent did not touch the exam content.",
+   "source": "Canvas quiz 676254, verified 2026-12-14",
    "kind": "exam"
   },
   {
