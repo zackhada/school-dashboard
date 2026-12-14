@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13",
+ "generated": "2026-12-14",
  "missed": [],
  "exam_windows": [
   {
@@ -119,7 +119,32 @@
    "score": 0.0
   }
  ],
- "closing_soon": [],
+ "closing_soon": [
+  {
+   "course": "IS 515",
+   "assignment": "Exam 2",
+   "due": "2026-12-17",
+   "points": 100.0,
+   "canvas_id": 1452629,
+   "deadline_kind": "due",
+   "owner": "zack",
+   "covered": true,
+   "ledger_key": "IS_EXAM2",
+   "ledger_status": "blocked_inperson"
+  },
+  {
+   "course": "STRAT 392",
+   "assignment": "STRAT 392 Final Examination - Fall 2026 (V3) (Remotely Proctored)",
+   "due": "2026-12-17",
+   "points": 210.0,
+   "canvas_id": 1550812,
+   "deadline_kind": "due",
+   "owner": "agent",
+   "covered": false,
+   "ledger_key": null,
+   "ledger_status": null
+  }
+ ],
  "ledger_gaps": [
   {
    "course": "HRM 391",
@@ -143,7 +168,7 @@
  "testing_center_error": "testing-center-helper-missing (no school-healer/scripts/testing_center.py next to this repo)",
  "exam_windows_source": "registry",
  "ledger_deadlines": {
-  "generated": "2026-12-12T21:30:59.787489-07:00",
+  "generated": "2026-12-13T20:48:05.385161-07:00",
   "items": []
  }
 }
