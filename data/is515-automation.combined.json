@@ -602,9 +602,9 @@
   },
   {
    "key": "IS_EXAM2",
-   "status": "blocked_inperson",
+   "status": "done",
    "date": "2026-12-17",
-   "note": "# Canvas 1452629, Exam 2, 100pts, due 2026-12-18T06:59:59Z (Dec 17 11:59pm MT), timed comprehensive take-home, NOT collaborative. Locked until Dec 12. Zack takes manually in a quiet window after Dec 12. [manual:named-exam-hard-rule-makes-any-exam-manual-despite-take-home]",
+   "note": "# Canvas 1452629, Exam 2, 100pts, due 2026-12-18T06:59:59Z. Attempt 1 submitted 2026-12-15T04:28:50Z (Dec 14 8:28pm PST), graded 2026-12-15T04:28:51Z, score 88.9/100, on time (late=false), elapsed 1h31m (50% pacing). All 11 modules completed: Tables, Counting and Summing, Lookups, Text, Megaformulas, Data Cleaning, VBA-Prism, VBA-CountEven, Misc Calculations, Challenge, Financial Formulas.",
    "title": "Is Exam2",
    "grade": {
     "canvas_id": 1452629,
@@ -630,8 +630,8 @@
     "why": "Requires the student in person."
    },
    "optional_ec": false,
-   "surface": true,
-   "actionable": true
+   "surface": false,
+   "actionable": false
   }
  ],
  "unmatched_canvas": [],
@@ -644,5 +644,5 @@
   "final_score": 54.17,
   "final_grade": "E"
  },
- "built_at": "2026-12-14T18:00:46.945083+00:00"
+ "built_at": "2026-12-15T10:06:32.197310+00:00"
 }
