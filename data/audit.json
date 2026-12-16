@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15",
+ "generated": "2026-12-16",
  "missed": [],
  "exam_windows": [
   {
@@ -125,7 +125,7 @@
  "testing_center_error": "testing-center-helper-missing (no school-healer/scripts/testing_center.py next to this repo)",
  "exam_windows_source": "registry",
  "ledger_deadlines": {
-  "generated": "2026-12-15T03:06:32.058473-07:00",
+  "generated": "2026-12-15T22:58:38.170149-07:00",
   "items": []
  }
 }
