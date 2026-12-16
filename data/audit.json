@@ -48,7 +48,7 @@
  "zero_watch": [
   {
    "course": "HRM 391",
-   "assignment": "HRM 391 \u2014 Final Examination CLOSED (Proctorio Version) (Remotely Proctored)",
+   "assignment": "HRM 391 \u2014 Final Examination CLOSED (Proctorio Version)",
    "due": "2026-12-11",
    "points": 117.0,
    "score": null
@@ -125,7 +125,7 @@
  "testing_center_error": "testing-center-helper-missing (no school-healer/scripts/testing_center.py next to this repo)",
  "exam_windows_source": "registry",
  "ledger_deadlines": {
-  "generated": "2026-12-15T22:58:38.170149-07:00",
+  "generated": "2026-12-16T14:06:54.342517-07:00",
   "items": []
  }
 }
