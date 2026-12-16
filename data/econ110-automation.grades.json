@@ -1,9 +1,9 @@
 {
  "repo": "zackhada/econ110-automation",
  "source": "learning-suite",
- "url": "https://learningsuite.byu.edu/.zTdw/cid-1YPOkgOMQjjk/student/home/assignments",
+ "url": "https://learningsuite.byu.edu/.TYao/cid-1YPOkgOMQjjk/student/home/assignments",
  "overall": {
-  "current_score": 68.18,
+  "current_score": 59.77,
   "source": "learning-suite-points"
  },
  "rows": [
@@ -51,8 +51,8 @@
    "name": "Course Evaluation",
    "due": "2026-12-11T23:59:00",
    "points": 10.0,
-   "score": null,
-   "status": "not_graded",
+   "score": 10.0,
+   "status": "graded",
    "missing": false,
    "submission_type": "learning_suite",
    "comments": []
@@ -71,8 +71,8 @@
    "name": "Christensen Quiz --",
    "due": "2026-12-09T15:00:00",
    "points": 5.0,
-   "score": null,
-   "status": "not_graded",
+   "score": 5.0,
+   "status": "graded",
    "missing": false,
    "submission_type": "learning_suite",
    "comments": []
@@ -381,8 +381,8 @@
    "name": "Mankiw Bonus #11 (Extra Credit)",
    "due": "2026-12-04T23:59:00",
    "points": 6.0,
-   "score": null,
-   "status": "not_graded",
+   "score": 6.0,
+   "status": "graded",
    "missing": false,
    "submission_type": "learning_suite",
    "comments": []
@@ -391,8 +391,8 @@
    "name": "Bonus: Check Answers #11 (Extra Credit)",
    "due": "2026-12-08T23:59:00",
    "points": 2.0,
-   "score": null,
-   "status": "not_graded",
+   "score": 0.0,
+   "status": "graded",
    "missing": false,
    "submission_type": "learning_suite",
    "comments": []
@@ -401,8 +401,8 @@
    "name": "TA Passoff #11 (Extra Credit)",
    "due": "2026-12-08T23:59:00",
    "points": 2.0,
-   "score": null,
-   "status": "not_graded",
+   "score": 0.0,
+   "status": "graded",
    "missing": false,
    "submission_type": "learning_suite",
    "comments": []
@@ -921,8 +921,8 @@
    "name": "12/7",
    "due": "2026-12-07T23:59:00",
    "points": 5.0,
-   "score": null,
-   "status": "not_graded",
+   "score": 0.0,
+   "status": "graded",
    "missing": false,
    "submission_type": "learning_suite",
    "comments": []
@@ -931,8 +931,8 @@
    "name": "12/7-Accuracy",
    "due": "2026-12-07T23:59:00",
    "points": 10.0,
-   "score": null,
-   "status": "not_graded",
+   "score": 0.0,
+   "status": "graded",
    "missing": false,
    "submission_type": "learning_suite",
    "comments": []
@@ -941,8 +941,8 @@
    "name": "12/9",
    "due": "2026-12-09T23:59:00",
    "points": 5.0,
-   "score": null,
-   "status": "not_graded",
+   "score": 0.0,
+   "status": "graded",
    "missing": false,
    "submission_type": "learning_suite",
    "comments": []
@@ -951,8 +951,8 @@
    "name": "12/9-Accuracy",
    "due": "2026-12-09T23:59:00",
    "points": 10.0,
-   "score": null,
-   "status": "not_graded",
+   "score": 0.0,
+   "status": "graded",
    "missing": false,
    "submission_type": "learning_suite",
    "comments": []
@@ -1101,28 +1101,28 @@
    "name": "Naked Economics: Essay 2",
    "due": "2026-12-08T23:59:00",
    "points": 20.0,
-   "score": null,
-   "status": "not_graded",
+   "score": 20.0,
+   "status": "graded",
    "missing": false,
    "submission_type": "learning_suite",
    "comments": []
   },
   {
-   "name": "Writing Assignments",
+   "name": "Writing Assignments (10% of Course grade)",
    "due": "2026-12-09T23:59:00",
    "points": 100.0,
-   "score": null,
-   "status": "not_graded",
+   "score": 98.95,
+   "status": "graded",
    "missing": false,
    "submission_type": "learning_suite",
    "comments": []
   },
   {
-   "name": "In-class",
+   "name": "In-class (15% of Course grade)",
    "due": "2026-12-09T23:59:00",
    "points": 100.0,
-   "score": null,
-   "status": "not_graded",
+   "score": 84.66,
+   "status": "graded",
    "missing": false,
    "submission_type": "learning_suite",
    "comments": []
@@ -1131,8 +1131,8 @@
    "name": "Mankiw Bonus (Extra Credit)",
    "due": "2026-12-09T23:59:00",
    "points": 110.0,
-   "score": null,
-   "status": "not_graded",
+   "score": 54.0,
+   "status": "graded",
    "missing": false,
    "submission_type": "learning_suite",
    "comments": []
@@ -1141,8 +1141,8 @@
    "name": "Baseline score (Extra Credit)",
    "due": "2026-12-09T23:59:00",
    "points": 1000.0,
-   "score": null,
-   "status": "not_graded",
+   "score": 462.0,
+   "status": "graded",
    "missing": false,
    "submission_type": "learning_suite",
    "comments": []
@@ -1163,16 +1163,6 @@
    "points": 200.0,
    "score": 150.0,
    "status": "graded",
-   "missing": false,
-   "submission_type": "learning_suite",
-   "comments": []
-  },
-  {
-   "name": "Final Exam",
-   "due": "2026-12-10T18:00:00",
-   "points": 225.0,
-   "score": null,
-   "status": "not_graded",
    "missing": false,
    "submission_type": "learning_suite",
    "comments": []

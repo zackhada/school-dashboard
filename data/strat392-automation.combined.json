@@ -673,7 +673,22 @@
    "date": "2026-12-14",
    "note": "# Canvas quiz 676254 \"STRAT 392 Final Examination - Fall 2026 (V3) (Remotely Proctored)\", 210 pts, 50 questions, 1 attempt, NO time limit, due 2026-12-18T06:59:59Z (Thu Dec 17 11:59pm MT). TAKEN BY ZACK 2026-12-14, submitted 2026-12-14T17:46:24Z (10:46am MT), attempt 1, not late, graded 168/210 (80%) on 2026-12-14T17:46:24Z. Remotely proctored (Proctorio) from out of state; the agent did not touch the exam content.",
    "title": "Strat Final Exam",
-   "grade": null,
+   "grade": {
+    "canvas_id": 1550812,
+    "name": "STRAT 392 Final Examination - Fall 2026 (V3) (Remotely Proctored)",
+    "due": "2026-12-18T06:59:59Z",
+    "lock_at": null,
+    "deadline": "2026-12-18T06:59:59Z",
+    "points": 210.0,
+    "status": "graded",
+    "score": 168.0,
+    "grade": "168",
+    "missing": false,
+    "submitted_at": "2026-12-14T17:46:24Z",
+    "submission_type": "online_quiz",
+    "my_submission": "",
+    "comments": []
+   },
    "drift": false,
    "needs_zack": false,
    "needs_excerpt": null,
@@ -691,10 +706,10 @@
  "needs_unassigned": false,
  "course_id": 39131,
  "overall": {
-  "current_score": 91.86,
-  "current_grade": "A-",
-  "final_score": 82.29,
+  "current_score": 87.97,
+  "current_grade": "B+",
+  "final_score": 81.59,
   "final_grade": "B-"
  },
- "built_at": "2026-12-16T21:06:54.408646+00:00"
+ "built_at": "2026-12-16T23:36:45.652484+00:00"
 }

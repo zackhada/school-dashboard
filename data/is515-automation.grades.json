@@ -296,9 +296,9 @@
    "lock_at": null,
    "deadline": "2026-12-01T06:59:59Z",
    "points": 25.0,
-   "status": "submitted",
-   "score": null,
-   "grade": null,
+   "status": "graded",
+   "score": 25.0,
+   "grade": "25",
    "missing": false,
    "submitted_at": "2026-12-08T16:12:44Z",
    "submission_type": "online_upload",
@@ -323,12 +323,12 @@
    "lock_at": "2026-12-18T06:59:59Z",
    "deadline": "2026-12-18T06:59:59Z",
    "points": 100.0,
-   "status": "unsubmitted",
-   "score": null,
-   "grade": null,
+   "status": "graded",
+   "score": 88.9,
+   "grade": "88.9",
    "missing": false,
-   "submitted_at": null,
-   "submission_type": null,
+   "submitted_at": "2026-12-15T04:28:50Z",
+   "submission_type": "external_tool",
    "my_submission": "",
    "comments": []
   }
@@ -336,8 +336,8 @@
  "overall": {
   "current_score": 90.29,
   "current_grade": "A-",
-  "final_score": 54.17,
-  "final_grade": "E"
+  "final_score": 90.29,
+  "final_grade": "A-"
  },
  "source": "canvas-api"
 }

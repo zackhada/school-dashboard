@@ -794,14 +794,20 @@
    "lock_at": null,
    "deadline": "2026-12-04T06:59:59Z",
    "points": 0.0,
-   "status": "submitted",
-   "score": null,
-   "grade": null,
+   "status": "graded",
+   "score": 0.0,
+   "grade": "0",
    "missing": false,
    "submitted_at": "2026-12-04T02:42:59Z",
    "submission_type": "online_upload",
    "my_submission": "",
-   "comments": []
+   "comments": [
+    {
+     "author": "EVAN FOX",
+     "comment": "Zach - This paper was flagged as AI generated out of ReportLab. Happy to have an open conversation this week if you wish to dispute this.\u00a0",
+     "created": "2026-12-09T19:04:00Z"
+    }
+   ]
   },
   {
    "canvas_id": 1466639,
@@ -810,10 +816,10 @@
    "lock_at": null,
    "deadline": "2026-12-08T18:59:59Z",
    "points": 10.0,
-   "status": "unsubmitted",
-   "score": null,
-   "grade": null,
-   "missing": true,
+   "status": "graded",
+   "score": 10.0,
+   "grade": "10",
+   "missing": false,
    "submitted_at": null,
    "submission_type": null,
    "my_submission": "",
@@ -842,10 +848,10 @@
    "lock_at": "2026-12-10T19:50:00Z",
    "deadline": "2026-12-10T19:50:00Z",
    "points": 10.0,
-   "status": "unsubmitted",
-   "score": null,
-   "grade": null,
-   "missing": false,
+   "status": "graded",
+   "score": 0.0,
+   "grade": "0",
+   "missing": true,
    "submitted_at": null,
    "submission_type": null,
    "my_submission": "",
@@ -880,14 +886,20 @@
    "lock_at": "2026-12-18T00:00:00Z",
    "deadline": "2026-12-18T00:00:00Z",
    "points": 100.0,
-   "status": "unsubmitted",
+   "status": "submitted",
    "score": null,
    "grade": null,
    "missing": false,
-   "submitted_at": null,
-   "submission_type": null,
+   "submitted_at": "2026-12-12T23:52:22Z",
+   "submission_type": "online_upload",
    "my_submission": "",
-   "comments": []
+   "comments": [
+    {
+     "author": "Zack Hada",
+     "comment": "Final reflection submitted.",
+     "created": "2026-12-12T23:52:22Z"
+    }
+   ]
   },
   {
    "canvas_id": 1468128,
@@ -1131,9 +1143,9 @@
   }
  ],
  "overall": {
-  "current_score": 79.59,
+  "current_score": 78.95,
   "current_grade": "C+",
-  "final_score": 67.05,
+  "final_score": 69.77,
   "final_grade": "D+"
  },
  "source": "canvas-api"

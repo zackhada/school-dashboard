@@ -360,6 +360,22 @@
    "comments": []
   },
   {
+   "canvas_id": 1550812,
+   "name": "STRAT 392 Final Examination - Fall 2026 (V3) (Remotely Proctored)",
+   "due": "2026-12-18T06:59:59Z",
+   "lock_at": null,
+   "deadline": "2026-12-18T06:59:59Z",
+   "points": 210.0,
+   "status": "graded",
+   "score": 168.0,
+   "grade": "168",
+   "missing": false,
+   "submitted_at": "2026-12-14T17:46:24Z",
+   "submission_type": "online_quiz",
+   "my_submission": "",
+   "comments": []
+  },
+  {
    "canvas_id": 1500517,
    "name": "Dual Advantage",
    "due": null,
@@ -409,9 +425,9 @@
   }
  ],
  "overall": {
-  "current_score": 91.86,
-  "current_grade": "A-",
-  "final_score": 82.29,
+  "current_score": 87.97,
+  "current_grade": "B+",
+  "final_score": 81.59,
   "final_grade": "B-"
  },
  "source": "canvas-api"
