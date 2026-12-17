@@ -58,7 +58,7 @@
    "needs_excerpt": null,
    "judge": {
     "verdict": "manual",
-    "why": "Printed notes+summary must be brought to class for in-class peer check"
+    "why": "Requires bringing printed notes and summary to class for in-person peer check."
    },
    "optional_ec": false,
    "surface": true,
@@ -579,5 +579,5 @@
   "final_score": 63.79,
   "final_grade": "D"
  },
- "built_at": "2026-12-17T17:56:35.376018+00:00"
+ "built_at": "2026-12-17T21:32:27.456319+00:00"
 }
