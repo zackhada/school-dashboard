@@ -1,7 +1,7 @@
 {
  "fallback_calls": 0,
  "fallback_reason": null,
- "generated_at": "2026-12-16T23:36:05.907286+00:00",
+ "generated_at": "2026-12-17T21:31:20.393892+00:00",
  "model": "opencode-go/deepseek-v4.1-flash",
  "models_used": {
   "opencode-go/deepseek-v4.1-flash": 4
@@ -13,7 +13,7 @@
    "verdicts": {
     "ECON_MEET_TA": {
      "verdict": "manual",
-     "why": "In-person TA lab in B090 JFSB; no online submission path, requires physical presence"
+     "why": "In-person TA lab in B090 JFSB; no online submission path."
     }
    }
   },
@@ -32,7 +32,7 @@
     },
     "PROF_PERSPECTIVE_INTERVIEW": {
      "verdict": "manual",
-     "why": "Printed notes+summary must be brought to class for in-class peer check"
+     "why": "Requires bringing printed notes and summary to class for in-person peer check."
     }
    }
   },
@@ -47,11 +47,11 @@
    "verdicts": {
     "PARTICIPATION_QUIZ_10_13_2": {
      "verdict": "manual",
-     "why": "Named Participation Quiz; participation is earned in class, deleted upstream 404"
+     "why": "Named participation quiz; participation is earned in class, and item is deleted upstream (404)"
     },
     "PARTICIPATION_QUIZ_11_24": {
      "verdict": "manual",
-     "why": "Requires the student in person."
+     "why": "Named Participation Quiz; participation is earned in class, not an online submission"
     }
    }
   },
@@ -66,7 +66,7 @@
    "verdicts": {
     "SESSION1_WHAT_IS_STRATEGY": {
      "verdict": "manual",
-     "why": "No online submission; deliverable was bringing examples to Sep 8 class in person"
+     "why": "No online submission; deliverable was bringing examples to the Sep 8 class."
     }
    }
   }
