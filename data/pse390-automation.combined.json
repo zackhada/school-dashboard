@@ -475,7 +475,7 @@
    "needs_excerpt": null,
    "judge": {
     "verdict": "manual",
-    "why": "Named participation quiz; participation earned in class, deleted upstream 404"
+    "why": "Named Participation Quiz; participation is earned in class, deleted upstream 404"
    },
    "optional_ec": false,
    "surface": true,
@@ -833,10 +833,7 @@
    "drift": false,
    "needs_zack": false,
    "needs_excerpt": null,
-   "judge": {
-    "verdict": "manual",
-    "why": "Named participation quiz; participation is earned in class regardless of quiz tool"
-   },
+   "judge": null,
    "optional_ec": false,
    "surface": false,
    "actionable": false
@@ -956,10 +953,7 @@
    "drift": false,
    "needs_zack": false,
    "needs_excerpt": null,
-   "judge": {
-    "verdict": "manual",
-    "why": "Named participation quiz; participation is earned in class regardless of quiz tool"
-   },
+   "judge": null,
    "optional_ec": false,
    "surface": false,
    "actionable": false
@@ -1019,10 +1013,7 @@
    "drift": false,
    "needs_zack": false,
    "needs_excerpt": null,
-   "judge": {
-    "verdict": "manual",
-    "why": "Named participation quiz; participation is earned in class regardless of quiz tool"
-   },
+   "judge": null,
    "optional_ec": false,
    "surface": false,
    "actionable": false
@@ -1052,10 +1043,7 @@
    "drift": false,
    "needs_zack": false,
    "needs_excerpt": null,
-   "judge": {
-    "verdict": "manual",
-    "why": "Named participation quiz; participation is earned in class regardless of quiz tool"
-   },
+   "judge": null,
    "optional_ec": false,
    "surface": false,
    "actionable": false
@@ -1117,7 +1105,7 @@
    "needs_excerpt": null,
    "judge": {
     "verdict": "manual",
-    "why": "Named participation quiz; participation is earned in class"
+    "why": "Requires the student in person."
    },
    "optional_ec": false,
    "surface": true,
@@ -1208,10 +1196,7 @@
    "drift": false,
    "needs_zack": false,
    "needs_excerpt": null,
-   "judge": {
-    "verdict": "manual",
-    "why": "Named participation quiz; participation is earned in class regardless of quiz tool"
-   },
+   "judge": null,
    "optional_ec": false,
    "surface": false,
    "actionable": false
@@ -1301,10 +1286,7 @@
    "drift": false,
    "needs_zack": false,
    "needs_excerpt": null,
-   "judge": {
-    "verdict": "manual",
-    "why": "Named participation quiz; participation is earned in class regardless of quiz tool"
-   },
+   "judge": null,
    "optional_ec": false,
    "surface": false,
    "actionable": false
@@ -1334,10 +1316,7 @@
    "drift": false,
    "needs_zack": false,
    "needs_excerpt": null,
-   "judge": {
-    "verdict": "manual",
-    "why": "Named participation quiz; participation is earned in class regardless of quiz tool"
-   },
+   "judge": null,
    "optional_ec": false,
    "surface": false,
    "actionable": false
@@ -1389,5 +1368,5 @@
   "final_score": 56.6,
   "final_grade": "E"
  },
- "built_at": "2026-12-16T23:36:45.806424+00:00"
+ "built_at": "2026-12-17T00:20:11.734458+00:00"
 }

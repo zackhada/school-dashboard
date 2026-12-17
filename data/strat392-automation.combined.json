@@ -692,10 +692,7 @@
    "drift": false,
    "needs_zack": false,
    "needs_excerpt": null,
-   "judge": {
-    "verdict": "manual",
-    "why": "Name is Final Exam; syllabus marks in-person cumulative final, no online submission"
-   },
+   "judge": null,
    "optional_ec": false,
    "surface": false,
    "actionable": false
@@ -711,5 +708,5 @@
   "final_score": 81.59,
   "final_grade": "B-"
  },
- "built_at": "2026-12-16T23:36:45.652484+00:00"
+ "built_at": "2026-12-17T00:20:11.588616+00:00"
 }

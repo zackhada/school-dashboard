@@ -1469,10 +1469,7 @@
    "drift": false,
    "needs_zack": false,
    "needs_excerpt": null,
-   "judge": {
-    "verdict": "manual",
-    "why": "Named attendance check; attendance is recorded in the classroom, so manual per hard rule."
-   },
+   "judge": null,
    "optional_ec": false,
    "surface": false,
    "actionable": false
@@ -1568,10 +1565,7 @@
    "drift": false,
    "needs_zack": false,
    "needs_excerpt": null,
-   "judge": {
-    "verdict": "manual",
-    "why": "Named attendance check; attendance is recorded in the classroom, so manual per hard rule."
-   },
+   "judge": null,
    "optional_ec": false,
    "surface": false,
    "actionable": false
@@ -1607,10 +1601,7 @@
    "drift": false,
    "needs_zack": false,
    "needs_excerpt": null,
-   "judge": {
-    "verdict": "manual",
-    "why": "Named final examination; an item named as an exam is manual even with an online upload box."
-   },
+   "judge": null,
    "optional_ec": false,
    "surface": false,
    "actionable": false
@@ -1626,5 +1617,5 @@
   "final_score": 69.77,
   "final_grade": "D+"
  },
- "built_at": "2026-12-16T23:36:45.739789+00:00"
+ "built_at": "2026-12-17T00:20:11.673586+00:00"
 }

@@ -592,10 +592,7 @@
    "drift": false,
    "needs_zack": false,
    "needs_excerpt": null,
-   "judge": {
-    "verdict": "manual",
-    "why": "In-class presentation to TA, sign-up required; Zack must present in person."
-   },
+   "judge": null,
    "optional_ec": false,
    "surface": false,
    "actionable": false
@@ -625,10 +622,7 @@
    "drift": false,
    "needs_zack": false,
    "needs_excerpt": null,
-   "judge": {
-    "verdict": "manual",
-    "why": "Requires the student in person."
-   },
+   "judge": null,
    "optional_ec": false,
    "surface": false,
    "actionable": false
@@ -644,5 +638,5 @@
   "final_score": 90.29,
   "final_grade": "A-"
  },
- "built_at": "2026-12-16T23:36:45.822459+00:00"
+ "built_at": "2026-12-17T00:20:11.744043+00:00"
 }
