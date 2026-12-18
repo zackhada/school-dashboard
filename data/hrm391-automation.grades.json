@@ -360,11 +360,6 @@
    "comments": []
   }
  ],
- "overall": {
-  "current_score": 79.9,
-  "current_grade": "C+",
-  "final_score": 63.79,
-  "final_grade": "D"
- },
+ "overall": {},
  "source": "canvas-api"
 }

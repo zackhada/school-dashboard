@@ -640,9 +640,9 @@
    "lock_at": "2026-12-18T06:59:59Z",
    "deadline": "2026-12-06T06:59:59Z",
    "points": 75.0,
-   "status": "submitted",
-   "score": null,
-   "grade": null,
+   "status": "graded",
+   "score": 74.0,
+   "grade": "74",
    "missing": false,
    "submitted_at": "2026-12-01T21:38:30Z",
    "submission_type": "online_upload",
@@ -734,13 +734,24 @@
    "submission_type": null,
    "my_submission": "",
    "comments": []
+  },
+  {
+   "canvas_id": 1559378,
+   "name": "Participation and Engagement Grade 2nd half ",
+   "due": null,
+   "lock_at": null,
+   "deadline": null,
+   "points": 30.0,
+   "status": "graded",
+   "score": 15.0,
+   "grade": "15",
+   "missing": false,
+   "submitted_at": null,
+   "submission_type": null,
+   "my_submission": "",
+   "comments": []
   }
  ],
- "overall": {
-  "current_score": 70.95,
-  "current_grade": "C-",
-  "final_score": 56.6,
-  "final_grade": "E"
- },
+ "overall": {},
  "source": "canvas-api"
 }

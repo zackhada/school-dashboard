@@ -333,11 +333,6 @@
    "comments": []
   }
  ],
- "overall": {
-  "current_score": 90.29,
-  "current_grade": "A-",
-  "final_score": 90.29,
-  "final_grade": "A-"
- },
+ "overall": {},
  "source": "canvas-api"
 }

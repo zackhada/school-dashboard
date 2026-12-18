@@ -1,9 +1,9 @@
 {
  "repo": "zackhada/econ110-automation",
  "source": "learning-suite",
- "url": "https://learningsuite.byu.edu/.opCu/cid-1YPOkgOMQjjk/student/home/assignments",
+ "url": "https://learningsuite.byu.edu/.dLti/cid-1YPOkgOMQjjk/student/home/assignments",
  "overall": {
-  "current_score": 59.77,
+  "current_score": 61.13,
   "source": "learning-suite-points"
  },
  "rows": [
@@ -1162,6 +1162,16 @@
    "due": "2026-11-06T21:00:00",
    "points": 200.0,
    "score": 150.0,
+   "status": "graded",
+   "missing": false,
+   "submission_type": "learning_suite",
+   "comments": []
+  },
+  {
+   "name": "In Class Final Exam",
+   "due": "2026-12-14T00:00:00",
+   "points": 355.0,
+   "score": 250.0,
    "status": "graded",
    "missing": false,
    "submission_type": "learning_suite",
