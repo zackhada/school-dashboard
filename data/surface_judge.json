@@ -1,7 +1,7 @@
 {
  "fallback_calls": 0,
  "fallback_reason": null,
- "generated_at": "2026-12-17T21:31:20.393892+00:00",
+ "generated_at": "2026-12-18T21:19:40.248682+00:00",
  "model": "opencode-go/deepseek-v4.1-flash",
  "models_used": {
   "opencode-go/deepseek-v4.1-flash": 4
@@ -13,7 +13,7 @@
    "verdicts": {
     "ECON_MEET_TA": {
      "verdict": "manual",
-     "why": "In-person TA lab in B090 JFSB; no online submission path."
+     "why": "In-person TA lab in B090 JFSB with no online submission path; requires student's physical presence."
     }
    }
   },
@@ -32,7 +32,7 @@
     },
     "PROF_PERSPECTIVE_INTERVIEW": {
      "verdict": "manual",
-     "why": "Requires bringing printed notes and summary to class for in-person peer check."
+     "why": "Requires printed notes and summary brought to class for in-person peer check; no online submission path."
     }
    }
   },
@@ -47,18 +47,13 @@
    "verdicts": {
     "PARTICIPATION_QUIZ_10_13_2": {
      "verdict": "manual",
-     "why": "Named participation quiz; participation is earned in class, and item is deleted upstream (404)"
+     "why": "Name is a participation quiz; participation is in-class, so manual even though no tool is listed."
     },
     "PARTICIPATION_QUIZ_11_24": {
      "verdict": "manual",
-     "why": "Named Participation Quiz; participation is earned in class, not an online submission"
+     "why": "Name is a participation quiz; participation is earned in class, so manual regardless of submission type."
     }
    }
-  },
-  "rel-c-333-automation": {
-   "detail": "no ambiguous rows",
-   "judged": null,
-   "verdicts": {}
   },
   "strat392-automation": {
    "detail": null,
@@ -66,7 +61,7 @@
    "verdicts": {
     "SESSION1_WHAT_IS_STRATEGY": {
      "verdict": "manual",
-     "why": "No online submission; deliverable was bringing examples to the Sep 8 class."
+     "why": "submission_types=none; deliverable was bringing examples to in-person class, no online path"
     }
    }
   }
