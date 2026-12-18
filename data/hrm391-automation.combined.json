@@ -58,7 +58,7 @@
    "needs_excerpt": null,
    "judge": {
     "verdict": "manual",
-    "why": "Requires bringing printed notes and summary to class for in-person peer check."
+    "why": "Requires printed notes and summary brought to class for in-person peer check; no online submission path."
    },
    "optional_ec": false,
    "surface": true,
@@ -573,11 +573,6 @@
  "needs": null,
  "needs_unassigned": false,
  "course_id": 37899,
- "overall": {
-  "current_score": 79.9,
-  "current_grade": "C+",
-  "final_score": 63.79,
-  "final_grade": "D"
- },
- "built_at": "2026-12-18T17:43:46.591681+00:00"
+ "overall": {},
+ "built_at": "2026-12-18T22:11:28.200074+00:00"
 }

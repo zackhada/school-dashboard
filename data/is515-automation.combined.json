@@ -632,11 +632,6 @@
  "needs": null,
  "needs_unassigned": false,
  "course_id": 38674,
- "overall": {
-  "current_score": 90.29,
-  "current_grade": "A-",
-  "final_score": 90.29,
-  "final_grade": "A-"
- },
- "built_at": "2026-12-18T17:43:46.720808+00:00"
+ "overall": {},
+ "built_at": "2026-12-18T22:11:28.383387+00:00"
 }

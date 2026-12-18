@@ -469,13 +469,28 @@
    "date": "2026-10-13",
    "note": "# Canvas 1509632 404 deleted upstream (drift-checked 2026-10-13; left blocked, never attempt) [manual:participation-quiz-type-deleted-upstream-404-remains-manual-]",
    "title": "Canvas 1509632 404 deleted upstream",
-   "grade": null,
+   "grade": {
+    "canvas_id": 1559378,
+    "name": "Participation and Engagement Grade 2nd half ",
+    "due": null,
+    "lock_at": null,
+    "deadline": null,
+    "points": 30.0,
+    "status": "graded",
+    "score": 15.0,
+    "grade": "15",
+    "missing": false,
+    "submitted_at": null,
+    "submission_type": null,
+    "my_submission": "",
+    "comments": []
+   },
    "drift": false,
    "needs_zack": false,
    "needs_excerpt": null,
    "judge": {
     "verdict": "manual",
-    "why": "Named participation quiz; participation is earned in class, and item is deleted upstream (404)"
+    "why": "Name is a participation quiz; participation is in-class, so manual even though no tool is listed."
    },
    "optional_ec": false,
    "surface": true,
@@ -1105,7 +1120,7 @@
    "needs_excerpt": null,
    "judge": {
     "verdict": "manual",
-    "why": "Named Participation Quiz; participation is earned in class, not an online submission"
+    "why": "Name is a participation quiz; participation is earned in class, so manual regardless of submission type."
    },
    "optional_ec": false,
    "surface": true,
@@ -1244,9 +1259,9 @@
     "lock_at": "2026-12-18T06:59:59Z",
     "deadline": "2026-12-06T06:59:59Z",
     "points": 75.0,
-    "status": "submitted",
-    "score": null,
-    "grade": null,
+    "status": "graded",
+    "score": 74.0,
+    "grade": "74",
     "missing": false,
     "submitted_at": "2026-12-01T21:38:30Z",
     "submission_type": "online_upload",
@@ -1362,11 +1377,6 @@
  "needs": null,
  "needs_unassigned": false,
  "course_id": 38958,
- "overall": {
-  "current_score": 70.95,
-  "current_grade": "C-",
-  "final_score": 56.6,
-  "final_grade": "E"
- },
- "built_at": "2026-12-18T17:43:46.713092+00:00"
+ "overall": {},
+ "built_at": "2026-12-18T22:11:28.373007+00:00"
 }
