@@ -1,44 +1,12 @@
 {
- "generated": "2026-12-17",
+ "generated": "2026-12-18",
  "missed": [],
  "exam_windows": [
-  {
-   "course": "HRM 391",
-   "test": "HRM 391 Final Exam (Canvas, Proctorio)",
-   "opens": "Dec 09, 2026 12:00 AM",
-   "closes": "Dec 17, 2026 11:59 PM",
-   "score": "",
-   "source": "registry"
-  },
-  {
-   "course": "FIN 201",
-   "test": "FIN 201 Final Exam (Testing Center)",
-   "opens": "Dec 12, 2026 08:00 AM",
-   "closes": "Dec 17, 2026 08:00 PM",
-   "score": "",
-   "source": "registry"
-  },
-  {
-   "course": "IS 515",
-   "test": "IS 515 Exam 2 (take-home, non-collaborative)",
-   "opens": "Dec 12, 2026 12:00 AM",
-   "closes": "Dec 17, 2026 11:59 PM",
-   "score": "",
-   "source": "registry"
-  },
   {
    "course": "STRAT 392",
    "test": "STRAT 392 Final Exam: remotely proctored Canvas quiz (taken)",
    "opens": "Dec 10, 2026 12:00 AM",
    "closes": "Dec 18, 2026 06:59 AM",
-   "score": "",
-   "source": "registry"
-  },
-  {
-   "course": "REL C 333",
-   "test": "REL C 333 Become Project Part C - Final Examination",
-   "opens": "Dec 17, 2026 05:00 PM",
-   "closes": "Dec 17, 2026 05:00 PM",
    "score": "",
    "source": "registry"
   }
@@ -122,6 +90,10 @@
    "score": 42.5
   }
  ],
- "testing_center_error": "testing-center-no-chrome (could not reach a headless DevTools port)",
- "exam_windows_source": "registry"
+ "testing_center_error": "testing-center-helper-missing (no school-healer/scripts/testing_center.py next to this repo)",
+ "exam_windows_source": "registry",
+ "ledger_deadlines": {
+  "generated": "2026-12-17T22:27:54.148837-07:00",
+  "items": []
+ }
 }
