@@ -92,8 +92,13 @@
  ],
  "testing_center_error": "testing-center-helper-missing (no school-healer/scripts/testing_center.py next to this repo)",
  "exam_windows_source": "registry",
+ "canvas_errors": [
+  {
+   "rel-c-333-automation": "HTTP Error 403: Forbidden"
+  }
+ ],
  "ledger_deadlines": {
-  "generated": "2026-12-17T22:27:54.148837-07:00",
+  "generated": "2026-12-18T10:43:46.529877-07:00",
   "items": []
  }
 }
