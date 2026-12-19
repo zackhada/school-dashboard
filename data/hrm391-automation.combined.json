@@ -58,7 +58,7 @@
    "needs_excerpt": null,
    "judge": {
     "verdict": "manual",
-    "why": "Requires printed notes and summary brought to class for in-person peer check; no online submission path."
+    "why": "Requires bringing printed notes and summary to class for in-person peer check; physical artifact."
    },
    "optional_ec": false,
    "surface": true,
@@ -574,5 +574,5 @@
  "needs_unassigned": false,
  "course_id": 37899,
  "overall": {},
- "built_at": "2026-12-19T17:08:34.227839+00:00"
+ "built_at": "2026-12-19T21:29:05.198913+00:00"
 }
