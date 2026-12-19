@@ -1,16 +1,7 @@
 {
- "generated": "2026-12-18",
+ "generated": "2026-12-19",
  "missed": [],
- "exam_windows": [
-  {
-   "course": "STRAT 392",
-   "test": "STRAT 392 Final Exam: remotely proctored Canvas quiz (taken)",
-   "opens": "Dec 10, 2026 12:00 AM",
-   "closes": "Dec 18, 2026 06:59 AM",
-   "score": "",
-   "source": "registry"
-  }
- ],
+ "exam_windows": [],
  "missing_from_ledger": [],
  "date_drift": [],
  "zero_watch": [
@@ -90,11 +81,15 @@
    "score": 42.5
   }
  ],
- "testing_center_error": "testing-center-no-chrome (could not reach a headless DevTools port)",
+ "testing_center_error": "testing-center-helper-missing (no school-healer/scripts/testing_center.py next to this repo)",
  "exam_windows_source": "registry",
  "canvas_errors": [
   {
    "rel-c-333-automation": "HTTP Error 403: Forbidden"
   }
- ]
+ ],
+ "ledger_deadlines": {
+  "generated": "2026-12-18T22:16:30.470721-07:00",
+  "items": []
+ }
 }
