@@ -490,7 +490,7 @@
    "needs_excerpt": null,
    "judge": {
     "verdict": "manual",
-    "why": "Name is a Participation Quiz; participation is earned in class, so manual regardless of tool box."
+    "why": "Named participation quiz; participation is earned in class, so manual per rule."
    },
    "optional_ec": false,
    "surface": true,
@@ -1120,7 +1120,7 @@
    "needs_excerpt": null,
    "judge": {
     "verdict": "manual",
-    "why": "Name is a Participation Quiz; participation is earned in class, so manual regardless of tool box."
+    "why": "Named participation quiz; participation is earned in class, so manual per rule."
    },
    "optional_ec": false,
    "surface": true,
@@ -1378,5 +1378,5 @@
  "needs_unassigned": false,
  "course_id": 38958,
  "overall": {},
- "built_at": "2026-12-20T17:21:38.202810+00:00"
+ "built_at": "2026-12-20T21:45:57.660866+00:00"
 }
