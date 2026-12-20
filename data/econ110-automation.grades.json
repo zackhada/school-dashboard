@@ -1,9 +1,9 @@
 {
  "repo": "zackhada/econ110-automation",
  "source": "learning-suite",
- "url": "https://learningsuite.byu.edu/.DEPc/cid-1YPOkgOMQjjk/student/home/assignments",
+ "url": "https://learningsuite.byu.edu/.TfQZ/cid-1YPOkgOMQjjk/student/home/assignments",
  "overall": {
-  "current_score": 61.13,
+  "current_score": 69.86,
   "source": "learning-suite-points"
  },
  "rows": [
@@ -1111,7 +1111,7 @@
    "name": "Writing Assignments (10% of Course grade)",
    "due": "2026-12-09T23:59:00",
    "points": 100.0,
-   "score": 98.95,
+   "score": 99.47,
    "status": "graded",
    "missing": false,
    "submission_type": "learning_suite",
@@ -1141,7 +1141,7 @@
    "name": "Baseline score (Extra Credit)",
    "due": "2026-12-09T23:59:00",
    "points": 1000.0,
-   "score": 462.0,
+   "score": 703.8,
    "status": "graded",
    "missing": false,
    "submission_type": "learning_suite",
