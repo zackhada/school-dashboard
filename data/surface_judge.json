@@ -1,10 +1,10 @@
 {
  "fallback_calls": 0,
  "fallback_reason": null,
- "generated_at": "2026-12-20T20:44:54.440361+00:00",
+ "generated_at": "2026-12-21T23:49:51.908120+00:00",
  "model": "opencode-go/deepseek-v4.1-flash",
  "models_used": {
-  "opencode-go/deepseek-v4.1-flash": 4
+  "opencode-go/deepseek-v4.1-flash": 1
  },
  "repos": {
   "econ110-automation": {
@@ -13,7 +13,7 @@
    "verdicts": {
     "ECON_MEET_TA": {
      "verdict": "manual",
-     "why": "In-person TA lab in B090 JFSB with no online submission path"
+     "why": "In-person TA lab in B090 JFSB; no online submission path, requires student's body in the room."
     }
    }
   },
@@ -21,49 +21,6 @@
    "detail": "no ambiguous rows",
    "judged": null,
    "verdicts": {}
-  },
-  "hrm391-automation": {
-   "detail": null,
-   "judged": 2,
-   "verdicts": {
-    "HRM_391_FINAL_EXAMINATION_CLOSED_PROCTOR": {
-     "verdict": "manual",
-     "why": "Requires the student in person."
-    },
-    "PROF_PERSPECTIVE_INTERVIEW": {
-     "verdict": "manual",
-     "why": "Requires bringing printed notes/summary to class for in-class peer check"
-    }
-   }
-  },
-  "is515-automation": {
-   "detail": "no ambiguous rows",
-   "judged": null,
-   "verdicts": {}
-  },
-  "pse390-automation": {
-   "detail": null,
-   "judged": 2,
-   "verdicts": {
-    "PARTICIPATION_QUIZ_10_13_2": {
-     "verdict": "manual",
-     "why": "Named participation quiz; participation is earned in class, so manual per rule."
-    },
-    "PARTICIPATION_QUIZ_11_24": {
-     "verdict": "manual",
-     "why": "Named participation quiz; participation is earned in class, so manual per rule."
-    }
-   }
-  },
-  "strat392-automation": {
-   "detail": null,
-   "judged": 1,
-   "verdicts": {
-    "SESSION1_WHAT_IS_STRATEGY": {
-     "verdict": "manual",
-     "why": "Deliverable was bringing examples to Sep 8 class; no online submission exists"
-    }
-   }
   }
  }
 }
