@@ -1,19 +1,19 @@
 {
  "fallback_calls": 0,
  "fallback_reason": null,
- "generated_at": "2026-12-27T21:36:14.391784+00:00",
+ "generated_at": "2026-12-29T01:16:27.939170+00:00",
  "model": "opencode-go/deepseek-v4.1-flash",
  "models_used": {
-  "opencode-go/deepseek-v4.1-flash": 2
+  "opencode-go/deepseek-v4.1-flash": 1
  },
  "repos": {
   "econ110-automation": {
-   "detail": "no verdict array in model output",
+   "detail": null,
    "judged": 1,
    "verdicts": {
     "ECON_MEET_TA": {
      "verdict": "manual",
-     "why": "In-person TA lab in B090 JFSB; no online submission path and submission_types empty"
+     "why": "In-person TA lab in B090 JFSB with no online submission path; requires student's body in the room."
     }
    }
   },
