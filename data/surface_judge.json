@@ -1,7 +1,7 @@
 {
  "fallback_calls": 0,
  "fallback_reason": null,
- "generated_at": "2026-12-31T22:51:34.763353+00:00",
+ "generated_at": "2027-01-01T22:53:21.156893+00:00",
  "model": "opencode-go/deepseek-v4.1-flash",
  "models_used": {
   "opencode-go/deepseek-v4.1-flash": 1
@@ -13,7 +13,7 @@
    "verdicts": {
     "ECON_MEET_TA": {
      "verdict": "manual",
-     "why": "In-person TA lab in B090 JFSB with no online submission path; requires student's presence."
+     "why": "Note: in-person TA lab in B090 JFSB with no online submission path; requires student presence in person"
     }
    }
   },
