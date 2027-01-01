@@ -121,7 +121,7 @@
    "needs_excerpt": null,
    "judge": {
     "verdict": "manual",
-    "why": "In-person TA lab in B090 JFSB with no online submission path; requires student's presence."
+    "why": "Note: in-person TA lab in B090 JFSB with no online submission path; requires student presence in person"
    },
    "optional_ec": false,
    "surface": true,
@@ -1342,5 +1342,5 @@
   "current_score": 69.86,
   "source": "learning-suite-points"
  },
- "built_at": "2027-01-01T19:54:32.087628+00:00"
+ "built_at": "2027-01-01T23:51:39.105595+00:00"
 }
