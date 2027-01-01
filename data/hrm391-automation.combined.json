@@ -568,5 +568,9 @@
  "needs_unassigned": false,
  "course_id": 37899,
  "overall": {},
+<<<<<<< Updated upstream
  "built_at": "2027-01-01T01:58:27.467567+00:00"
+=======
+ "built_at": "2027-01-01T01:58:47.368677+00:00"
+>>>>>>> Stashed changes
 }
